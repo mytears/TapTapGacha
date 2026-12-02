@@ -1339,7 +1339,31 @@
     ]
   }
 ];
-  const CARDS = [...characters,...expandedCharacters,...youngElves,...items];
+  const PROFESSIONS = {
+    mage:{name:'마법사',icon:'mage'}, archer:{name:'궁수',icon:'archer'},
+    warrior:{name:'전사',icon:'warrior'}, cook:{name:'요리사',icon:'cook'},
+    royal:{name:'왕족',icon:'royal'}, rogue:{name:'도적',icon:'rogue'},
+    healer:{name:'사제 · 치유사',icon:'healer'}, scholar:{name:'학자',icon:'scholar'},
+    artisan:{name:'장인',icon:'artisan'}, bard:{name:'음유시인 · 예술가',icon:'bard'},
+    merchant:{name:'상인',icon:'merchant'}, ranger:{name:'정찰자 · 길잡이',icon:'ranger'},
+    other:{name:'기타',icon:'other'}
+  };
+  // Explicit assignments keep a character's profession independent of story wording.
+  const professionGroups = {
+    warrior:[1,2,3,4,5,7,8,9,10,35,63,64,68,70,73,83,84,88,89,93,94,101,105,117,120,132,139,143,149,153,155,159,164,169],
+    mage:[14,19,20,21,22,23,24,25,26,27,28,29,30,57,59,79,87,90,114,125,135,140,144,148,150,154,163,166],
+    archer:[13,69,133,138,152,162], cook:[67,96,109,121,145],
+    royal:[15,65,75,85,95,98,99,100,110,130,160,170],
+    rogue:[41,42,43,44,45,46,47,48,49,50,115],
+    healer:[17,32,33,34,36,37,38,39,40,112,123,134,165],
+    scholar:[51,52,53,54,55,56,58,60,104,108,118,119,126],
+    artisan:[61,62,66,102,113,122,129,146,147],
+    bard:[71,72,74,76,78,80,107,127,128,158,168], merchant:[77,103],
+    ranger:[12,18,106,111,124,131,136,137,142,151,156,157,161,167],
+    other:[6,11,16,31,81,82,86,91,92,97,116,141]
+  };
+  const professionById = Object.fromEntries(Object.entries(professionGroups).flatMap(([profession,ids])=>ids.map(id=>[`c${String(id).padStart(3,'0')}`,profession])));
+  const CARDS = [...characters,...expandedCharacters,...youngElves].map(card=>({...card,profession:professionById[card.id]||'other'})).concat(items);
   const BY_ID = Object.fromEntries(CARDS.map(card=>[card.id,card]));
   const random = () => { if(root.crypto?.getRandomValues) { const x=new Uint32Array(1); root.crypto.getRandomValues(x); return x[0]/4294967296; } return Math.random(); };
   function drawCard(rng=random) {
@@ -1350,7 +1374,7 @@
     return pool[Math.min(pool.length-1, Math.floor(rng()*pool.length))];
   }
   function drawTen(rng=random) { return Array.from({length:10},()=>drawCard(rng)); }
-  const api={RARITIES,CARDS,BY_ID,drawCard,drawTen};
+  const api={RARITIES,PROFESSIONS,CARDS,BY_ID,drawCard,drawTen};
   root.GachaCatalog=api;
   if(typeof module!=='undefined') module.exports=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

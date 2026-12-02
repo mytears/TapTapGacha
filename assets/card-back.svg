@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 500" fill="none">
+  <defs>
+    <linearGradient id="ink" x2="1" y2="1"><stop stop-color="#173f3d"/><stop offset=".5" stop-color="#071e27"/><stop offset="1" stop-color="#284b45"/></linearGradient>
+    <linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#b18447"/><stop offset=".28" stop-color="#fff1bd"/><stop offset=".54" stop-color="#c39854"/><stop offset=".78" stop-color="#f5d795"/><stop offset="1" stop-color="#98703c"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#76c9a7" stop-opacity=".25"/><stop offset="1" stop-color="#4b9d91" stop-opacity="0"/></radialGradient>
+    <pattern id="weave" width="28" height="28" patternUnits="userSpaceOnUse"><path d="m14 0 14 14-14 14L0 14Z M7 14h14M14 7v14" stroke="#b3c4a4" stroke-opacity=".11" stroke-width=".7"/><circle cx="14" cy="14" r="2" stroke="#d0b775" stroke-opacity=".18"/></pattern>
+    <g id="corner" stroke="url(#gold)"><path d="M27 100V27h73M34 86V34h52M24 61c38 0 37 44 14 43-18-1-9-30 6-18M61 24c0 38 44 37 43 14-1-18-30-9-18 6"/><path d="m40 40 7 13-7 13-7-13Zm13-7 13 7-13 7-13-7Z" fill="#c8a46a" fill-opacity=".3"/><circle cx="27" cy="27" r="4" fill="#efdaaa"/></g>
+    <g id="petal"><path d="M175 158c-31 31-34 62 0 92 34-30 31-61 0-92Z"/><path d="M175 167v75M175 197l-12-12m12 32 19-19" stroke-opacity=".5"/></g>
+    <g id="star"><path d="m0-8 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#fce5ac"/></g>
+  </defs>
+  <rect width="350" height="500" rx="12" fill="url(#ink)"/>
+  <rect x="8" y="8" width="334" height="484" rx="8" fill="url(#weave)" stroke="url(#gold)" stroke-width="2"/>
+  <rect x="17" y="17" width="316" height="466" rx="5" stroke="url(#gold)" stroke-opacity=".5"/>
+  <ellipse cx="175" cy="250" rx="168" ry="220" fill="url(#halo)"/>
+  <use href="#corner"/><use href="#corner" transform="translate(350 0) scale(-1 1)"/><use href="#corner" transform="translate(0 500) scale(1 -1)"/><use href="#corner" transform="translate(350 500) scale(-1 -1)"/>
+  <g stroke="url(#gold)">
+    <path d="m175 43 126 207-126 207L49 250Z" stroke-opacity=".7"/><path d="m175 71 108 179-108 179L67 250Z" stroke-opacity=".35"/>
+    <path d="M175 69c-130 91-130 271 0 362 130-91 130-271 0-362Z" stroke-opacity=".45"/>
+    <circle cx="175" cy="250" r="116" stroke-width="1.5"/><circle cx="175" cy="250" r="109" stroke-dasharray="1 8" stroke-width="3"/><circle cx="175" cy="250" r="100" stroke-opacity=".55"/>
+    <use href="#petal"/><use href="#petal" transform="rotate(45 175 250)"/><use href="#petal" transform="rotate(90 175 250)"/><use href="#petal" transform="rotate(135 175 250)"/><use href="#petal" transform="rotate(180 175 250)"/><use href="#petal" transform="rotate(225 175 250)"/><use href="#petal" transform="rotate(270 175 250)"/><use href="#petal" transform="rotate(315 175 250)"/>
+    <circle cx="175" cy="250" r="43" fill="#123330" stroke-width="2"/><circle cx="175" cy="250" r="36" stroke-opacity=".5"/>
+    <path d="m175 218 7 22 25 10-25 10-7 22-7-22-25-10 25-10Z" fill="url(#gold)"/><path d="m175 231 10 19-10 19-10-19Z" fill="#183a36"/>
+    <path d="M96 118q79-57 158 0M96 382q79 57 158 0M36 174q24 76 0 152M314 174q-24 76 0 152" stroke-opacity=".55"/>
+    <path d="m175 43 6 12-6 12-6-12Zm0 390 6 12-6 12-6-12ZM37 242l8 8-8 8-8-8Zm276 0 8 8-8 8-8-8Z" fill="url(#gold)"/>
+  </g>
+  <use href="#star" x="175" y="103"/><use href="#star" x="175" y="397"/><use href="#star" x="63" y="145"/><use href="#star" x="287" y="145"/><use href="#star" x="63" y="355"/><use href="#star" x="287" y="355"/>
+  <text x="175" y="471" fill="#ead29b" font-family="Georgia,serif" font-size="9" letter-spacing="3" text-anchor="middle">TAP TAP GACHA</text>
+</svg>

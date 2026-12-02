@@ -1,6 +1,6 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
-const {CARDS,RARITIES,drawCard,drawTen}=require('../js/catalog.js');
+const {CARDS,RARITIES,PROFESSIONS,BY_ID,drawCard,drawTen}=require('../js/catalog.js');
 test('220 unique cards, 170 characters with 85 men and 85 women, 50 items',()=>{
   assert.equal(CARDS.length,220);assert.equal(new Set(CARDS.map(c=>c.id)).size,220);
   assert.equal(CARDS.filter(c=>c.type==='character').length,170);
@@ -49,4 +49,17 @@ test('10 independent results with duplicates allowed; lowest and highest ends ar
 test('every member of every rarity pool can be selected',()=>{
   let start=0;
   for(const r of RARITIES){const pool=CARDS.filter(c=>c.rarity===r.id);pool.forEach((card,i)=>{const values=[(start+r.probability/2)/100,(i+.5)/pool.length];assert.equal(drawCard(()=>values.shift()).id,card.id);});start+=r.probability;}
+});
+
+test('every character has a valid profession with an available SVG icon',()=>{
+  const html=require('node:fs').readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
+  for(const card of CARDS.filter(c=>c.type==='character')){
+    const profession=PROFESSIONS[card.profession];
+    assert.ok(profession,`${card.id} has a profession`);
+    assert.ok(html.includes(`id="icon-${profession.icon}"`),`${card.id} has an icon`);
+  }
+  for(const [id,expected] of Object.entries({c023:'mage',c013:'archer',c001:'warrior',c067:'cook',c170:'royal',c047:'rogue',c038:'healer',c053:'scholar',c102:'artisan',c168:'bard',c103:'merchant',c167:'ranger',c006:'other'})){
+    assert.equal(BY_ID[id].profession,expected);
+  }
+  assert.ok(CARDS.filter(c=>c.type==='item').every(c=>!c.profession));
 });

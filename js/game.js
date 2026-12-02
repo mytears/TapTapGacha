@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const {CARDS,BY_ID,RARITIES,drawTen}=GachaCatalog;
+  const {CARDS,BY_ID,RARITIES,PROFESSIONS,drawTen}=GachaCatalog;
   const CHARACTER_COUNT=CARDS.filter(c=>c.type==='character').length;
   const ITEM_COUNT=CARDS.filter(c=>c.type==='item').length;
   const $=id=>document.getElementById(id);
@@ -34,6 +34,8 @@
   let view='summon', collectionMode='inventory',typeFilter='all',rarityFilter='all',sort='rarity',search='';
   let busy=false,unread=0,toastTimer,detailTimer,detailReady=true,detailCard=null,audioContext;
   let storageFailed=false;
+  let dealSequence=0,dealAnimations=[];
+  const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
   const motionReduced=()=>state.reduced||matchMedia('(prefers-reduced-motion: reduce)').matches;
   function persist() {
     try {localStorage.setItem(STORAGE,JSON.stringify(state));storageFailed=false;return true;}
@@ -46,12 +48,40 @@
       audioContext ||= new (window.AudioContext||window.webkitAudioContext)();
       if(audioContext.state==='suspended') audioContext.resume();
       const start=audioContext.currentTime;
-      const notes=kind==='reveal'?rank(rarity)>=3?[523.25,659.25,783.99,1046.5]:[523.25,659.25]:kind==='summon'?[261.63,329.63,392,523.25]:[740];
-      notes.forEach((freq,i)=>{const osc=audioContext.createOscillator(),gain=audioContext.createGain();osc.type='sine';osc.frequency.value=freq;gain.gain.setValueAtTime(0,start+i*.11);gain.gain.linearRampToValueAtTime(.055,start+i*.11+.012);gain.gain.exponentialRampToValueAtTime(.001,start+i*.11+.55);osc.connect(gain);gain.connect(audioContext.destination);osc.start(start+i*.11);osc.stop(start+i*.11+.6);});
+      const tone=(freq,offset=0,duration=.6,volume=.055,wave='sine',endFreq=freq)=>{
+        const osc=audioContext.createOscillator(),gain=audioContext.createGain(),at=start+offset;
+        osc.type=wave;osc.frequency.setValueAtTime(freq,at);
+        if(endFreq!==freq)osc.frequency.exponentialRampToValueAtTime(endFreq,at+duration);
+        gain.gain.setValueAtTime(0,at);gain.gain.linearRampToValueAtTime(volume,at+.012);gain.gain.exponentialRampToValueAtTime(.001,at+duration-.05);
+        osc.connect(gain);gain.connect(audioContext.destination);osc.start(at);osc.stop(at+duration);
+        osc.onended=()=>{osc.disconnect();gain.disconnect();};
+      };
+      if(kind==='charge'){
+        const ssr=rarity==='SSR';tone(ssr?65.41:98,0,ssr?1.05:.7,.035,'triangle',ssr?261.63:196);
+        [392,523.25,783.99].forEach((f,i)=>tone(f,i*.15,.35,.012));return;
+      }
+      if(kind==='reveal'&&rank(rarity)>=3){
+        if(rarity==='E'){
+          [523.25,659.25,783.99,1046.5].forEach((f,i)=>tone(f,i*.11,.7,.05));
+          tone(1567.98,.38,.85,.018);
+        } else if(rarity==='SR'){
+          [392,493.88,587.33,783.99,987.77,1174.66,1567.98].forEach((f,i)=>{tone(f,i*.075,1,.036);tone(f*2,i*.075,1.1,.008);});
+          [196,392,493.88,587.33].forEach(f=>tone(f,.35,1.3,.019,'triangle'));
+          tone(2349.32,.66,1.2,.014);
+        } else {
+          [261.63,392,523.25,659.25,783.99,1046.5,1318.51,1567.98,2093].forEach((f,i)=>{tone(f,i*.065,1.25,.032);tone(f*2,i*.065,1.4,.009);});
+          [130.81,261.63,329.63,392,523.25].forEach(f=>tone(f,.28,1.8,.018,'triangle'));
+          [1046.5,1318.51,1567.98,2093].forEach((f,i)=>tone(f,.8+i*.065,1.25,.022));
+        }
+        return;
+      }
+      const notes=kind==='reveal'?[523.25,659.25]:kind==='summon'?[261.63,329.63,392,523.25]:[740];
+      notes.forEach((freq,i)=>tone(freq,i*.11));
     } catch {/* Audio is optional on browsers without Web Audio. */}
   }
   function updateSettingsUI(){
     document.body.classList.toggle('reduced-motion',state.reduced);
+    if(motionReduced())dealAnimations.forEach(animation=>animation.finish());
     document.querySelectorAll('.sound-toggle').forEach(b=>{b.innerHTML=icon(state.sound?'sound':'mute');b.setAttribute('aria-label',state.sound?'소리 끄기':'소리 켜기');b.title=state.sound?'소리 끄기':'소리 켜기';});
   }
   function updateCounts(){
@@ -66,10 +96,11 @@
   }
   function cardFace(card,{isNew=false,copies=false,locked=false,hd=false}={}){
     const r=tier(card.rarity);
+    const profession=card.type==='character'?PROFESSIONS[card.profession]:{name:card.category,icon:'treasure'};
     const art=hd?card.art:`assets/thumbs/${card.id}.webp`;
-    return `<img class="card-art" src="${art}" alt="" loading="${hd?'eager':'lazy'}" decoding="async"><span class="card-rarity">${r.id}</span><span class="card-type-icon" aria-hidden="true">${card.type==='character'?'⚔':'◇'}</span>${isNew?'<span class="card-new">NEW</span>':''}${locked?'<span class="lock-label"><b>✧</b>미발견</span>':''}<div class="card-info"><p class="card-title">${card.title}</p><p class="card-name">${card.name}</p><p class="card-stars" aria-hidden="true">${'✦ '.repeat(r.stars)}</p></div>${copies?`<span class="card-copy">×${state.owned[card.id]?.count||0}</span>`:''}${state.favorites.includes(card.id)?'<span class="card-favorite" aria-label="즐겨찾기">♥</span>':''}`;
+    return `<img class="card-art" src="${art}" alt="" loading="${hd?'eager':'lazy'}" decoding="async">${locked?'<span class="card-veil" aria-hidden="true"></span>':''}<span class="card-rarity" aria-label="${r.name}">${r.id}</span><span class="card-type-icon" role="img" aria-label="${profession.name}" title="${profession.name}">${icon(profession.icon)}</span>${isNew?'<span class="card-new">NEW</span>':''}${locked?'<span class="lock-label"><b>✧</b>미수집</span>':''}<div class="card-info"><p class="card-title">${card.title}</p><p class="card-name">${card.name}</p><p class="card-stars" aria-hidden="true">${'✦ '.repeat(r.stars)}</p></div>${copies?`<span class="card-copy">×${state.owned[card.id]?.count||0}</span>`:''}${state.favorites.includes(card.id)?'<span class="card-favorite" aria-label="즐겨찾기">♥</span>':''}`;
   }
-  const cardBack=()=>'<div class="card-back"><img src="assets/emblem.svg" alt=""><span>TAP TAP GACHA</span></div>';
+  const cardBack=()=>'<div class="card-back"><img src="assets/card-back.svg" alt=""></div>';
   function showView(next){
     if(busy) return;
     sound();view=next;
@@ -101,10 +132,27 @@
     });
     state.total+=10;state.draws++;unread+=10;persist();updateCounts();showView('draw');renderDraw();
   }
-  function renderDraw(){
+  async function renderDraw(){
     if(!state.pending)return;
-    $('drawGrid').innerHTML=state.pending.map((entry,i)=>{const card=BY_ID[entry.id];return `<button class="draw-slot game-card tier-${card.rarity}${entry.revealed?' is-revealed':''}" style="--rarity:${tier(card.rarity).color};--delay:${i*.075}s" data-draw="${i}" aria-label="${entry.revealed?`${tier(card.rarity).name} ${card.name} 상세 보기`:`${i+1}번째 카드 공개`}"><span class="card-inner">${cardBack()}<span class="card-front" aria-hidden="${!entry.revealed}">${cardFace(card,{isNew:entry.isNew})}</span></span></button>`;}).join('');
+    const sequence=++dealSequence;
+    dealAnimations.forEach(animation=>animation.cancel());dealAnimations=[];
+    busy=false;$('revealAllButton').disabled=false;
+    $('drawGrid').innerHTML=state.pending.map((entry,i)=>{const card=BY_ID[entry.id];return `<button class="draw-slot game-card tier-${card.rarity}${entry.revealed?' is-revealed':''}" style="--rarity:${tier(card.rarity).color}" data-draw="${i}" aria-label="${entry.revealed?`${tier(card.rarity).name} ${card.name} 상세 보기`:`${i+1}번째 카드 공개`}"><span class="card-inner">${cardBack()}<span class="card-front" aria-hidden="${!entry.revealed}">${cardFace(card,{isNew:entry.isNew})}</span></span></button>`;}).join('');
     finishDrawUI();
+    if(motionReduced()||state.pending.some(entry=>entry.revealed))return;
+    busy=true;$('revealAllButton').disabled=true;
+    const grid=$('drawGrid'),bounds=grid.getBoundingClientRect(),slots=[...grid.children];
+    slots.forEach((slot,i)=>{
+      slot.disabled=true;slot.style.zIndex=String(i+1);
+      const rect=slot.getBoundingClientRect(),x=bounds.left+bounds.width/2-rect.left-rect.width/2,y=bounds.top+bounds.height/2-rect.top-rect.height/2;
+      const stack=`translate(${x+(i-4.5)*1.6}px,${y+(i-4.5)*-1.4}px) scale(.8) rotate(${(i-4.5)*2}deg)`;
+      dealAnimations.push(slot.animate([{transform:stack,opacity:0},{transform:stack,opacity:1,offset:.16},{transform:stack,opacity:1,offset:.34},{transform:'translate(0,0) scale(1) rotate(0deg)',opacity:1}],{duration:1150,delay:i*45,easing:'cubic-bezier(.22,.7,.26,1)',fill:'both'}));
+    });
+    try {await Promise.all(dealAnimations.map(animation=>animation.finished));}catch {/* A rerender cancels the previous deal. */}
+    if(sequence!==dealSequence)return;
+    dealAnimations.forEach(animation=>animation.cancel());dealAnimations=[];
+    slots.forEach(slot=>{slot.disabled=false;slot.style.zIndex='';});
+    busy=false;$('revealAllButton').disabled=false;
   }
   function finishDrawUI(){
     const revealed=state.pending?.filter(e=>e.revealed).length||0;
@@ -113,6 +161,7 @@
     $('drawTitle').textContent=finished?'새로운 인연을 만났습니다':'운명의 문이 열렸습니다';
     $('drawHint').textContent=finished?'모든 카드가 인벤토리에 담겼어요. 카드를 눌러 자세히 살펴보세요.':'카드를 탭해 새로운 인연을 만나보세요';
     $('revealAllButton').hidden=finished;$('drawDoneButton').hidden=!finished;$('drawAgainButton').hidden=!finished;
+    $('drawDoneButton').disabled=busy;$('drawAgainButton').disabled=busy;
   }
   function markRevealed(index){
     const entry=state.pending?.[index];if(!entry || entry.revealed)return;
@@ -129,31 +178,44 @@
   }
   async function revealAll(){
     if(busy||!state.pending)return;busy=true;$('revealAllButton').disabled=true;
-    for(let i=0;i<10;i++)if(!state.pending[i].revealed){markRevealed(i);sound('reveal',BY_ID[state.pending[i].id].rarity);await new Promise(resolve=>setTimeout(resolve,motionReduced()?10:135));}
+    for(let i=0;i<10;i++)if(!state.pending[i].revealed){
+      const r=tier(BY_ID[state.pending[i].id].rarity),slot=$('drawGrid').querySelector(`[data-draw="${i}"]`),special=rank(r.id)>=4;
+      if(special&&!motionReduced()){
+        slot.classList.add('is-charging');sound('charge',r.id);await wait(r.id==='SSR'?1050:700);slot.classList.remove('is-charging');
+      }
+      markRevealed(i);sound('reveal',r.id);
+      if(special&&!motionReduced()){slot.classList.add('reveal-burst');setTimeout(()=>slot.classList.remove('reveal-burst'),1800);}
+      await wait(motionReduced()?10:special?900:rank(r.id)>=3?350:135);
+    }
     busy=false;$('revealAllButton').disabled=false;finishDrawUI();
   }
   function openDetail(card,animate=false,isNew=false){
     clearTimeout(detailTimer);detailCard=card;detailReady=!animate;
     const r=tier(card.rarity),owned=state.owned[card.id],favorite=state.favorites.includes(card.id);
-    $('detailContent').innerHTML=`<div class="detail-layout" style="--rarity:${r.color}"><div class="detail-card-wrap ${animate?'revealing':'unveiled'} tier-glow-${r.id}" style="--rarity:${r.color}"><div class="detail-flipper ${animate?'':'still'}">${animate?cardBack():''}<div class="game-card tier-${r.id}" style="--rarity:${r.color}">${cardFace(card,{hd:true})}</div></div></div><div class="detail-text ${animate?'pending':''}"><p class="detail-category">${card.type==='character'?card.faction:'TREASURES OF THE FOREST'}</p><span class="detail-rarity">${r.id} · ${r.name}</span><h2>${card.name}${isNew?'<span class="detail-new">NEW</span>':''}</h2><p class="detail-subtitle">${card.title}</p><p class="detail-description">${card.description}</p><div class="detail-meta"><span>${card.type==='character'?[card.gender,card.race||"캐릭터",card.ageGroup].filter(Boolean).join(" · "):`${card.category} · 아이템`}</span><span>${owned?`보유 ${owned.count.toLocaleString('ko-KR')}장`:'아직 발견하지 못했어요'}</span></div><div class="detail-actions"><button class="gold-button" id="detailContinue" ${animate?'disabled':''}>${animate?'계속 보기':'돌아가기'}</button>${owned?`<button class="favorite-button" id="favoriteButton" aria-label="${favorite?'즐겨찾기 해제':'즐겨찾기 추가'}" aria-pressed="${favorite}">${favorite?'♥':'♡'}</button>`:''}</div></div></div>`;
+    const locked=!owned,special=animate&&rank(r.id)>=4&&!motionReduced();
+    $('detailContent').innerHTML=`<div class="detail-layout" style="--rarity:${r.color}"><div class="detail-card-wrap ${animate?'revealing':locked?'':'unveiled'} ${locked?'':'tier-glow-'+r.id}" style="--rarity:${r.color}"><div class="reveal-aura" aria-hidden="true"><i class="aura-ring"></i><i class="aura-ring outer"></i><i class="aura-stars"></i></div><div class="detail-shaker ${special?'is-charging':''}"><div class="detail-flipper ${animate?'':'still'}">${animate?cardBack():''}<div class="game-card tier-${r.id}${locked?' is-locked':''}" style="--rarity:${r.color}">${cardFace(card,{hd:true,locked})}</div></div></div></div><div class="detail-text ${animate?'pending':''}"><p class="detail-category">${card.type==='character'?card.faction:'TREASURES OF THE FOREST'}</p><span class="detail-rarity">${r.id} · ${r.name}</span><h2>${card.name}${isNew?'<span class="detail-new">NEW</span>':''}</h2><p class="detail-subtitle">${card.title}</p><p class="detail-description">${locked?'아직 만나지 못한 인연이에요. 소환으로 획득하면 온전한 모습과 이야기가 공개됩니다.':card.description}</p><div class="detail-meta"><span>${card.type==='character'?card.gender:card.category}</span><span>${owned?`보유 ${owned.count.toLocaleString('ko-KR')}장`:'아직 발견하지 못했어요'}</span></div><div class="detail-actions"><button class="gold-button" id="detailContinue" ${animate?'disabled':''}>${animate?'계속 보기':'돌아가기'}</button>${owned?`<button class="favorite-button" id="favoriteButton" aria-label="${favorite?'즐겨찾기 해제':'즐겨찾기 추가'}" aria-pressed="${favorite}">${favorite?'♥':'♡'}</button>`:''}</div></div></div>`;
     $('revealParticles').innerHTML='';
     $('detailDialog').showModal();
     if(animate){
+      if(special){$('detailContent').querySelector('.detail-card-wrap').classList.add('charging');sound('charge',r.id);}
       detailTimer=setTimeout(()=>{
         if(!$('detailDialog').open)return;
+        $('detailContent').querySelector('.detail-shaker').classList.remove('is-charging');
+        $('detailContent').querySelector('.detail-card-wrap').classList.remove('charging');
         $('detailContent').querySelector('.detail-flipper').classList.add('is-flipped');
         detailTimer=setTimeout(()=>{
           if(!$('detailDialog').open)return;
           sound('reveal',r.id);$('detailContent').querySelector('.detail-card-wrap').classList.add('unveiled');$('detailContent').querySelector('.detail-text').classList.remove('pending');
           if(rank(r.id)>=3 && !motionReduced())particles(r);
           detailReady=true;$('detailContinue').disabled=false;$('detailContinue').focus({preventScroll:true});
-        },motionReduced()?20:550);
-      },motionReduced()?20:250);
+        },motionReduced()?20:480);
+      },motionReduced()?20:special?(r.id==='SSR'?1250:900):250);
     }
   }
   function particles(r){
-    const count=r.id==='SSR'?44:r.id==='SR'?28:16;
-    $('revealParticles').innerHTML=Array.from({length:count},(_,i)=>{const angle=i/count*Math.PI*2,dist=110+Math.random()*220;return `<i class="particle" style="--rarity:${r.color};--x:${Math.cos(angle)*dist}px;--y:${Math.sin(angle)*dist}px;animation-delay:${Math.random()*.22}s"></i>`;}).join('');
+    const count=r.id==='SSR'?84:r.id==='SR'?54:16;
+    const wrap=$('detailContent').querySelector('.detail-card-wrap').getBoundingClientRect(),dialog=$('detailDialog').getBoundingClientRect();
+    $('revealParticles').innerHTML=Array.from({length:count},(_,i)=>{const angle=i/count*Math.PI*2,dist=100+Math.random()*260,color=r.id==='SSR'?['#ffe8a9','#ffb3e4','#b9dfff','#ffffff'][i%4]:r.color;return `<i class="particle ${i%3===0?'sparkle':''}" style="left:${wrap.left+wrap.width/2-dialog.left}px;top:${wrap.top+wrap.height/2-dialog.top}px;--rarity:${color};--x:${Math.cos(angle)*dist}px;--y:${Math.sin(angle)*dist}px;animation-delay:${Math.random()*.35}s"></i>`;}).join('');
   }
   function closeDetail(){clearTimeout(detailTimer);$('detailDialog').close();$('revealParticles').innerHTML='';detailReady=true;}
   function renderCollection(){
@@ -163,8 +225,8 @@
     $('collectionSubtitle').textContent=codex?`${CHARACTER_COUNT}명의 동료와 ${ITEM_COUNT}가지 보물. 새봄의 엘프 20종이 찾아왔어요.`:'숲에서 만난 모든 인연을 이곳에.';
     $('rarityFilters').innerHTML=`<button class="rarity-chip ${rarityFilter==='all'?'active':''}" data-rarity="all">전체 등급</button>`+RARITIES.map(r=>`<button class="rarity-chip ${rarityFilter===r.id?'active':''}" data-rarity="${r.id}" style="--rarity:${r.color}"><i class="rarity-dot"></i>${r.id} <span>${r.name}</span></button>`).join('');
     document.querySelectorAll('[data-type]').forEach(b=>b.classList.toggle('active',b.dataset.type===typeFilter));
-    let list=CARDS.filter(c=>(codex||state.owned[c.id])&&(typeFilter==='all'||(typeFilter==='favorite'?state.favorites.includes(c.id):c.type===typeFilter))&&(rarityFilter==='all'||c.rarity===rarityFilter)&&(!search||`${c.name} ${c.title} ${c.faction} ${c.description} ${c.race||""} ${c.ageGroup||""} ${c.edition||""} ${(c.tags||[]).join(" ")}`.toLowerCase().includes(search)));
-    list.sort((a,b)=>sort==='name'?a.name.localeCompare(b.name,'ko'):sort==='recent'?(state.owned[b.id]?.last||0)-(state.owned[a.id]?.last||0)||a.id.localeCompare(b.id):rank(b.rarity)-rank(a.rarity)||a.id.localeCompare(b.id));
+    let list=CARDS.filter(c=>(codex||state.owned[c.id])&&(typeFilter==='all'||(typeFilter==='favorite'?state.favorites.includes(c.id):c.type===typeFilter))&&(rarityFilter==='all'||c.rarity===rarityFilter)&&(!search||`${c.name} ${c.title} ${PROFESSIONS[c.profession]?.name||''} ${c.faction} ${c.description} ${c.race||""} ${c.ageGroup||""} ${c.edition||""} ${(c.tags||[]).join(" ")}`.toLowerCase().includes(search)));
+    list.sort((a,b)=>sort==='name'?a.name.localeCompare(b.name,'ko'):sort==='recent'?(state.owned[b.id]?.last||0)-(state.owned[a.id]?.last||0)||a.id.localeCompare(b.id):sort==='count'?(state.owned[b.id]?.count||0)-(state.owned[a.id]?.count||0)||rank(b.rarity)-rank(a.rarity)||a.id.localeCompare(b.id):rank(b.rarity)-rank(a.rarity)||a.id.localeCompare(b.id));
     $('collectionGrid').innerHTML=list.map(c=>`<button class="game-card tier-${c.rarity} ${!state.owned[c.id]?'is-locked':''}" style="--rarity:${tier(c.rarity).color}" data-card="${c.id}" aria-label="${tier(c.rarity).name} ${c.name}, ${state.owned[c.id]?`보유 ${state.owned[c.id].count}장`:'미발견'}">${cardFace(c,{copies:!!state.owned[c.id],locked:!state.owned[c.id]})}</button>`).join('');
     $('collectionGrid').hidden=!list.length;$('emptyState').hidden=!!list.length;
     const filtered=search||typeFilter!=='all'||rarityFilter!=='all';
@@ -172,11 +234,15 @@
     $('emptyState').querySelector('p').textContent=filtered?'다른 이름이나 등급으로 찾아보세요.':'첫 소환으로 나만의 컬렉션을 시작해 보세요.';
     $('filteredCount').textContent=`${list.length}개의 카드`;updateCounts();
   }
+  function ratesTable(){
+    return `<table class="rates-table"><thead><tr><th scope="col">등급</th><th scope="col">종류</th><th scope="col">획득 확률</th></tr></thead><tbody>${RARITIES.map(r=>`<tr><td><span class="rarity-badge" style="--rarity:${r.color}">${r.id}</span> ${r.name}</td><td>${CARDS.filter(c=>c.rarity===r.id).length}종</td><td>${r.probability.toFixed(1)}%</td></tr>`).join('')}</tbody></table><p class="rates-note">각 카드는 독립 추첨되며, 같은 등급 안의 모든 카드는 동일 확률입니다. 중복 획득이 가능하며, 보장 등급이나 천장은 없습니다.</p>`;
+  }
   function showRates(){
-    sound();$('infoContent').innerHTML=`<p class="eyebrow">SUMMON PROBABILITIES</p><h2>소환 확률 안내</h2><p class="info-intro">카드 한 장마다 아래 확률로 등급이 결정됩니다.<br>10회 소환의 모든 카드는 각각 독립적으로 추첨합니다.</p><table class="rates-table"><thead><tr><th>등급</th><th>종류</th><th>등장 확률</th></tr></thead><tbody>${RARITIES.map(r=>`<tr><td style="color:${r.color}"><strong>${r.id}</strong> ${r.name}</td><td>${CARDS.filter(c=>c.rarity===r.id).length}종</td><td>${r.probability.toFixed(1)}%</td></tr>`).join('')}</tbody></table><p class="rates-note">같은 등급 안의 모든 캐릭터·아이템은 동일한 확률로 등장합니다. 중복 획득이 가능하며, 보장 등급이나 천장 시스템은 없습니다. 모든 소환은 무료입니다.</p>`;$('infoDialog').showModal();
+    sound();$('infoContent').innerHTML=`<p class="eyebrow">SUMMON PROBABILITIES</p><h2>소환 확률 안내</h2><p class="info-intro">카드 한 장마다 아래 확률로 등급이 결정됩니다.<br>10회 소환의 모든 카드는 각각 독립적으로 추첨합니다.</p>${ratesTable()}`;
+    if(!$('infoDialog').open)$('infoDialog').showModal();
   }
   function showSettings(){
-    $('infoContent').innerHTML=`<p class="eyebrow">MAKE YOURSELF AT HOME</p><h2>숲의 작은 설정</h2><div class="settings-row"><span>효과음<small>소환과 카드 공개의 작은 선율</small></span><button id="settingSound" class="switch ${state.sound?'on':''}" aria-pressed="${state.sound}">${state.sound?'켜짐':'꺼짐'}</button></div><div class="settings-row"><span>움직임 줄이기<small>배경과 카드의 애니메이션을 줄여요</small></span><button id="settingMotion" class="switch ${state.reduced?'on':''}" aria-pressed="${state.reduced}">${state.reduced?'켜짐':'꺼짐'}</button></div><div class="settings-row"><span>나의 모험 기록<small>총 ${state.draws.toLocaleString('ko-KR')}번 소환 · ${state.total.toLocaleString('ko-KR')}장 획득</small></span><span>✧</span></div><div class="backup-actions"><button id="exportButton" class="outline-button">기록 내보내기</button><button id="importButton" class="outline-button">기록 불러오기</button><input type="file" id="importFile" accept="application/json,.json" hidden></div><p class="settings-note">기록은 현재 브라우저에 저장됩니다. 기기를 바꾸거나 브라우저 데이터를 지우기 전 기록을 내보내 주세요. 불러오면 현재 기록을 백업 파일의 기록으로 교체합니다.<br>탭탭가챠 · HTML EDITION 1.2</p>`;
+    $('infoContent').innerHTML=`<p class="eyebrow">MAKE YOURSELF AT HOME</p><h2>숲의 작은 설정</h2><div class="settings-row"><span>효과음<small>소환과 카드 공개의 작은 선율</small></span><button id="settingSound" class="switch ${state.sound?'on':''}" aria-pressed="${state.sound}">${state.sound?'켜짐':'꺼짐'}</button></div><div class="settings-row"><span>움직임 줄이기<small>배경과 카드의 애니메이션을 줄여요</small></span><button id="settingMotion" class="switch ${state.reduced?'on':''}" aria-pressed="${state.reduced}">${state.reduced?'켜짐':'꺼짐'}</button></div><div class="settings-row"><span>나의 모험 기록<small>총 ${state.draws.toLocaleString('ko-KR')}번 소환 · ${state.total.toLocaleString('ko-KR')}장 획득</small></span><span>✧</span></div><section class="settings-rates" aria-labelledby="settingsRatesTitle"><h3 id="settingsRatesTitle">등급별 획득 확률</h3>${ratesTable()}</section><div class="backup-actions"><button id="exportButton" class="outline-button">기록 내보내기</button><button id="importButton" class="outline-button">기록 불러오기</button><input type="file" id="importFile" accept="application/json,.json" hidden></div><p class="settings-note">기록은 현재 브라우저에 저장됩니다. 기기를 바꾸거나 브라우저 데이터를 지우기 전 기록을 내보내 주세요. 불러오면 현재 기록을 백업 파일의 기록으로 교체합니다.<br>탭탭가챠 · HTML EDITION 1.2</p>`;
     if(!$('infoDialog').open)$('infoDialog').showModal();
   }
   function exportSave(){
@@ -185,6 +251,7 @@
   }
   async function importSave(file){
     if(!file)return;
+    if(busy){toast('카드 연출이 끝난 뒤 기록을 불러와 주세요.');return;}
     if(file.size>2*1024*1024){toast('저장 파일이 너무 큽니다. 탭탭가챠 백업 파일을 선택해 주세요.');return;}
     try {
       const next=sanitize(JSON.parse(await file.text()));
@@ -208,7 +275,7 @@
   $('homeButton').addEventListener('click',()=>{if(busy)return;sound();$('gameScreen').hidden=true;$('titleScreen').hidden=false;document.body.classList.remove('in-draw','in-collection');$('startButton').focus();});
   $('summonButton').addEventListener('click',()=>{if(state.pending){showView('draw');renderDraw();}else draw();});
   $('drawAgainButton').addEventListener('click',draw);
-  $('drawDoneButton').addEventListener('click',()=>{state.pending=null;persist();showView('summon');});
+  $('drawDoneButton').addEventListener('click',()=>{if(busy)return;state.pending=null;persist();showView('summon');});
   $('revealAllButton').addEventListener('click',revealAll);
   $('drawGrid').addEventListener('click',e=>{const b=e.target.closest('[data-draw]');if(b)reveal(Number(b.dataset.draw));});
   $('collectionGrid').addEventListener('click',e=>{const b=e.target.closest('[data-card]');if(b){sound();openDetail(BY_ID[b.dataset.card]);}});

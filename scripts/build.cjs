@@ -3,7 +3,7 @@ const path=require('node:path');
 const {CARDS}=require('../js/catalog.js');
 const root=path.resolve(__dirname,'..');
 const out=path.join(root,'dist');
-const files=['index.html','styles.css','compact.css','js/catalog.js','js/game.js','sw.js','manifest.webmanifest','assets/emblem.svg','assets/icon-192.png','assets/icon-512.png','assets/forest.webp',...CARDS.flatMap(c=>[`assets/cards/${c.id}.webp`,`assets/thumbs/${c.id}.webp`])];
+const files=['index.html','styles.css','compact.css','js/catalog.js','js/game.js','sw.js','manifest.webmanifest','assets/emblem.svg','assets/card-back.svg','assets/icon-192.png','assets/icon-512.png','assets/forest.webp',...CARDS.flatMap(c=>[`assets/cards/${c.id}.webp`,`assets/thumbs/${c.id}.webp`])];
 (async()=>{
   for(const file of files){await fs.access(path.join(root,file));}
   for(const file of files){const dest=path.join(out,file);await fs.mkdir(path.dirname(dest),{recursive:true});await fs.copyFile(path.join(root,file),dest);}
