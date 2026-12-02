@@ -108,3 +108,12 @@ dialog{padding:0;color:var(--ivory);border:1px solid #d8bd8055;background:#102c2
   .collection-grid .card-copy{font-size:9px;right:5px;bottom:5px}
   .rarity-badge{font-size:14px;min-width:38px}
 }
+
+/* Fit the entire card, including its frame, into the available draw area. */
+.draw-grid{flex:1;align-items:center}
+.draw-grid>.draw-slot.game-card{width:100%;height:100%;max-width:none;max-height:none;aspect-ratio:.7;align-self:center}
+
+.bonus-progress{font-size:10px;line-height:1.6;color:#f1d198;margin:12px 0 0}
+.guaranteed-label{position:absolute;z-index:7;top:45px;left:8px;padding:3px 5px;background:#f7d591;color:#18342b;border:1px solid #fff0be;border-radius:3px;font-size:9px;font-weight:800;pointer-events:none}
+@media(max-height:520px) and (orientation:landscape){.bonus-progress{font-size:8px;margin-top:5px}.guaranteed-label{top:34px;font-size:7px;left:6px}}
+@media(orientation:portrait) and (max-width:700px){.guaranteed-label{top:24px;font-size:6px;left:4px;padding:2px}}

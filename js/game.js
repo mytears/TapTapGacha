@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const {CARDS,BY_ID,RARITIES,PROFESSIONS,drawTen}=GachaCatalog;
+  const {CARDS,BY_ID,RARITIES,PROFESSIONS,drawSummon}=GachaCatalog;
   const CHARACTER_COUNT=CARDS.filter(c=>c.type==='character').length;
   const ITEM_COUNT=CARDS.filter(c=>c.type==='item').length;
   const $=id=>document.getElementById(id);
@@ -22,7 +22,7 @@
     next.favorites=Array.isArray(value.favorites)?[...new Set(value.favorites.filter(id=>BY_ID[id] && next.owned[id]))]:[];
     next.sound=value.sound===true; next.reduced=value.reduced===true;
     if(Array.isArray(value.pending) && value.pending.length===10 && value.pending.every(e=>e && BY_ID[e.id] && next.owned[e.id])) {
-      next.pending=value.pending.map(e=>({id:e.id,isNew:e.isNew===true,revealed:e.revealed===true}));
+      next.pending=value.pending.map(e=>({id:e.id,isNew:e.isNew===true,revealed:e.revealed===true,guaranteed:e.guaranteed===true&&BY_ID[e.id].rarity==='SR'}));
     }
     return next;
   }
@@ -87,6 +87,7 @@
   function updateCounts(){
     const unique=Object.keys(state.owned).length;
     $('ownedCount').textContent=unique;
+    $('bonusProgress').textContent=`SR 확정까지 ${100-state.draws*10%100}장 · 100장마다 10장 중 SR 1장 확정`;
     $('progressText').textContent=`수집한 카드 ${unique} / ${CARDS.length}`;
     $('totalCardCount').textContent=`/ ${CARDS.length}`;
     $('progressFill').style.width=`${unique/CARDS.length*100}%`;
@@ -125,20 +126,31 @@
     if(state.pending && !state.pending.every(e=>e.revealed)){showView('draw');renderDraw();return;}
     sound('summon');
     const now=Date.now();
-    state.pending=drawTen().map(card=>{
+    const {cards,guaranteedIndex}=drawSummon(state.draws+1);
+    state.pending=cards.map((card,index)=>{
       const old=state.owned[card.id];const isNew=!old;
       state.owned[card.id]={count:(old?.count||0)+1,last:now,first:old?.first||now};
-      return {id:card.id,isNew,revealed:false};
+      return {id:card.id,isNew,revealed:false,guaranteed:index===guaranteedIndex};
     });
     state.total+=10;state.draws++;unread+=10;persist();updateCounts();showView('draw');renderDraw();
+  }
+  function sizeDrawGrid(){
+    const grid=$('drawGrid'),width=grid.clientWidth,height=grid.clientHeight;
+    if(!width||!height)return;
+    const style=getComputedStyle(grid),columnGap=parseFloat(style.columnGap)||0,rowGap=parseFloat(style.rowGap)||0;
+    const columns=Math.ceil((state.pending?.length||10)/2);
+    const cardWidth=Math.max(1,Math.min(185,(width-columnGap*(columns-1))/columns,(height-rowGap)/2*.7));
+    grid.style.gridTemplateColumns=`repeat(${columns},${cardWidth}px)`;
+    grid.style.gridTemplateRows=`repeat(2,${cardWidth/.7}px)`;
   }
   async function renderDraw(){
     if(!state.pending)return;
     const sequence=++dealSequence;
     dealAnimations.forEach(animation=>animation.cancel());dealAnimations=[];
     busy=false;$('revealAllButton').disabled=false;
-    $('drawGrid').innerHTML=state.pending.map((entry,i)=>{const card=BY_ID[entry.id];return `<button class="draw-slot game-card tier-${card.rarity}${entry.revealed?' is-revealed':''}" style="--rarity:${tier(card.rarity).color}" data-draw="${i}" aria-label="${entry.revealed?`${tier(card.rarity).name} ${card.name} 상세 보기`:`${i+1}번째 카드 공개`}"><span class="card-inner">${cardBack()}<span class="card-front" aria-hidden="${!entry.revealed}">${cardFace(card,{isNew:entry.isNew})}</span></span></button>`;}).join('');
+    $('drawGrid').innerHTML=state.pending.map((entry,i)=>{const card=BY_ID[entry.id];return `<button class="draw-slot game-card tier-${card.rarity}${entry.revealed?' is-revealed':''}" style="--rarity:${tier(card.rarity).color}" data-draw="${i}" aria-label="${entry.revealed?`${tier(card.rarity).name} ${card.name} 상세 보기`:`${i+1}번째 카드 공개`}">${entry.guaranteed?'<span class="guaranteed-label">SR 확정</span>':''}<span class="card-inner">${cardBack()}<span class="card-front" aria-hidden="${!entry.revealed}">${cardFace(card,{isNew:entry.isNew})}</span></span></button>`;}).join('');
     finishDrawUI();
+    sizeDrawGrid();
     if(motionReduced()||state.pending.some(entry=>entry.revealed))return;
     busy=true;$('revealAllButton').disabled=true;
     const grid=$('drawGrid'),bounds=grid.getBoundingClientRect(),slots=[...grid.children];
@@ -146,7 +158,15 @@
       slot.disabled=true;slot.style.zIndex=String(i+1);
       const rect=slot.getBoundingClientRect(),x=bounds.left+bounds.width/2-rect.left-rect.width/2,y=bounds.top+bounds.height/2-rect.top-rect.height/2;
       const stack=`translate(${x+(i-4.5)*1.6}px,${y+(i-4.5)*-1.4}px) scale(.8) rotate(${(i-4.5)*2}deg)`;
-      dealAnimations.push(slot.animate([{transform:stack,opacity:0},{transform:stack,opacity:1,offset:.16},{transform:stack,opacity:1,offset:.34},{transform:'translate(0,0) scale(1) rotate(0deg)',opacity:1}],{duration:1150,delay:i*45,easing:'cubic-bezier(.22,.7,.26,1)',fill:'both'}));
+      // All ten finish arriving at 300 ms, hold together for 1000 ms,
+      // then fan out with a small stagger over the remaining 850 ms.
+      dealAnimations.push(slot.animate([
+        {transform:stack,opacity:0},
+        {transform:stack,opacity:0,offset:i*15/2150},
+        {transform:stack,opacity:1,offset:.14},
+        {transform:stack,opacity:1,offset:(1300+i*15)/2150,easing:'cubic-bezier(.22,.7,.26,1)'},
+        {transform:'translate(0,0) scale(1) rotate(0deg)',opacity:1}
+      ],{duration:2150,fill:'both'}));
     });
     try {await Promise.all(dealAnimations.map(animation=>animation.finished));}catch {/* A rerender cancels the previous deal. */}
     if(sequence!==dealSequence)return;
@@ -156,10 +176,11 @@
   }
   function finishDrawUI(){
     const revealed=state.pending?.filter(e=>e.revealed).length||0;
-    const finished=revealed===10;
-    $('revealCounter').textContent=`${revealed} / 10 공개`;
+    const total=state.pending?.length||10;
+    const finished=revealed===total;
+    $('revealCounter').textContent=`${revealed} / ${total} 공개`;
     $('drawTitle').textContent=finished?'새로운 인연을 만났습니다':'운명의 문이 열렸습니다';
-    $('drawHint').textContent=finished?'모든 카드가 인벤토리에 담겼어요. 카드를 눌러 자세히 살펴보세요.':'카드를 탭해 새로운 인연을 만나보세요';
+    $('drawHint').textContent=finished?'모든 카드가 인벤토리에 담겼어요. 카드를 눌러 자세히 살펴보세요.':state.pending?.some(e=>e.guaranteed)?'100장 소환 달성! 이번 10장에는 SR 확정 카드가 포함되어 있어요.':'카드를 탭해 새로운 인연을 만나보세요';
     $('revealAllButton').hidden=finished;$('drawDoneButton').hidden=!finished;$('drawAgainButton').hidden=!finished;
     $('drawDoneButton').disabled=busy;$('drawAgainButton').disabled=busy;
   }
@@ -178,7 +199,7 @@
   }
   async function revealAll(){
     if(busy||!state.pending)return;busy=true;$('revealAllButton').disabled=true;
-    for(let i=0;i<10;i++)if(!state.pending[i].revealed){
+    for(let i=0;i<state.pending.length;i++)if(!state.pending[i].revealed){
       const r=tier(BY_ID[state.pending[i].id].rarity),slot=$('drawGrid').querySelector(`[data-draw="${i}"]`),special=rank(r.id)>=4;
       if(special&&!motionReduced()){
         slot.classList.add('is-charging');sound('charge',r.id);await wait(r.id==='SSR'?1050:700);slot.classList.remove('is-charging');
@@ -193,7 +214,7 @@
     clearTimeout(detailTimer);detailCard=card;detailReady=!animate;
     const r=tier(card.rarity),owned=state.owned[card.id],favorite=state.favorites.includes(card.id);
     const locked=!owned,special=animate&&rank(r.id)>=4&&!motionReduced();
-    $('detailContent').innerHTML=`<div class="detail-layout" style="--rarity:${r.color}"><div class="detail-card-wrap ${animate?'revealing':locked?'':'unveiled'} ${locked?'':'tier-glow-'+r.id}" style="--rarity:${r.color}"><div class="reveal-aura" aria-hidden="true"><i class="aura-ring"></i><i class="aura-ring outer"></i><i class="aura-stars"></i></div><div class="detail-shaker ${special?'is-charging':''}"><div class="detail-flipper ${animate?'':'still'}">${animate?cardBack():''}<div class="game-card tier-${r.id}${locked?' is-locked':''}" style="--rarity:${r.color}">${cardFace(card,{hd:true,locked})}</div></div></div></div><div class="detail-text ${animate?'pending':''}"><p class="detail-category">${card.type==='character'?card.faction:'TREASURES OF THE FOREST'}</p><span class="detail-rarity">${r.id} · ${r.name}</span><h2>${card.name}${isNew?'<span class="detail-new">NEW</span>':''}</h2><p class="detail-subtitle">${card.title}</p><p class="detail-description">${locked?'아직 만나지 못한 인연이에요. 소환으로 획득하면 온전한 모습과 이야기가 공개됩니다.':card.description}</p><div class="detail-meta"><span>${card.type==='character'?card.gender:card.category}</span><span>${owned?`보유 ${owned.count.toLocaleString('ko-KR')}장`:'아직 발견하지 못했어요'}</span></div><div class="detail-actions"><button class="gold-button" id="detailContinue" ${animate?'disabled':''}>${animate?'계속 보기':'돌아가기'}</button>${owned?`<button class="favorite-button" id="favoriteButton" aria-label="${favorite?'즐겨찾기 해제':'즐겨찾기 추가'}" aria-pressed="${favorite}">${favorite?'♥':'♡'}</button>`:''}</div></div></div>`;
+    $('detailContent').innerHTML=`<div class="detail-layout" style="--rarity:${r.color}"><div class="detail-card-wrap ${animate?'revealing':locked?'':'unveiled'} ${locked?'':'tier-glow-'+r.id}" style="--rarity:${r.color}"><div class="reveal-aura" aria-hidden="true"><i class="aura-ring"></i><i class="aura-ring outer"></i><i class="aura-stars"></i></div><div class="detail-shaker ${special?'is-charging':''}"><div class="detail-flipper ${animate?'':'still'}">${animate?cardBack():''}<div class="game-card tier-${r.id}${locked?' is-locked':''}" style="--rarity:${r.color}">${cardFace(card,{hd:true,locked})}</div></div></div></div><div class="detail-text ${animate?'pending':''}"><p class="detail-category">${card.type==='character'?card.faction:'TREASURES OF THE FOREST'}</p><span class="detail-rarity">${r.id} · ${r.name}</span><h2>${card.name}${isNew?'<span class="detail-new">NEW</span>':''}</h2><p class="detail-subtitle">${card.title}</p><p class="detail-description">${locked?'아직 만나지 못한 인연이에요. 소환으로 획득하면 온전한 모습과 이야기가 공개됩니다.':card.description}</p><div class="detail-meta"><span>${card.type==='character'?card.gender:card.category}</span><span>${owned?`보유 ${owned.count.toLocaleString('ko-KR')}장`:'아직 발견하지 못했어요'}</span></div><div class="detail-actions"><button class="gold-button" id="detailContinue" ${animate?'disabled':''}>닫기</button>${owned?`<button class="favorite-button" id="favoriteButton" aria-label="${favorite?'즐겨찾기 해제':'즐겨찾기 추가'}" aria-pressed="${favorite}">${favorite?'♥':'♡'}</button>`:''}</div></div></div>`;
     $('revealParticles').innerHTML='';
     $('detailDialog').showModal();
     if(animate){
@@ -213,9 +234,9 @@
     }
   }
   function particles(r){
-    const count=r.id==='SSR'?84:r.id==='SR'?54:16;
+    const count=r.id==='SSR'?144:r.id==='SR'?96:48;
     const wrap=$('detailContent').querySelector('.detail-card-wrap').getBoundingClientRect(),dialog=$('detailDialog').getBoundingClientRect();
-    $('revealParticles').innerHTML=Array.from({length:count},(_,i)=>{const angle=i/count*Math.PI*2,dist=100+Math.random()*260,color=r.id==='SSR'?['#ffe8a9','#ffb3e4','#b9dfff','#ffffff'][i%4]:r.color;return `<i class="particle ${i%3===0?'sparkle':''}" style="left:${wrap.left+wrap.width/2-dialog.left}px;top:${wrap.top+wrap.height/2-dialog.top}px;--rarity:${color};--x:${Math.cos(angle)*dist}px;--y:${Math.sin(angle)*dist}px;animation-delay:${Math.random()*.35}s"></i>`;}).join('');
+    $('revealParticles').innerHTML=Array.from({length:count},(_,i)=>{const angle=i/count*Math.PI*2,dist=100+Math.random()*300,color=r.id==='SSR'?['#ffe8a9','#ffb3e4','#b9dfff','#ffffff'][i%4]:r.color;return `<i class="particle ${i%3===0?'sparkle':''}" style="left:${wrap.left+wrap.width/2-dialog.left}px;top:${wrap.top+wrap.height/2-dialog.top}px;--rarity:${color};--x:${Math.cos(angle)*dist}px;--y:${Math.sin(angle)*dist}px;animation-duration:${1.7+Math.random()*.8}s;animation-delay:${i%3*.22+Math.random()*.18}s"></i>`;}).join('');
   }
   function closeDetail(){clearTimeout(detailTimer);$('detailDialog').close();$('revealParticles').innerHTML='';detailReady=true;}
   function renderCollection(){
@@ -235,10 +256,10 @@
     $('filteredCount').textContent=`${list.length}개의 카드`;updateCounts();
   }
   function ratesTable(){
-    return `<table class="rates-table"><thead><tr><th scope="col">등급</th><th scope="col">종류</th><th scope="col">획득 확률</th></tr></thead><tbody>${RARITIES.map(r=>`<tr><td><span class="rarity-badge" style="--rarity:${r.color}">${r.id}</span> ${r.name}</td><td>${CARDS.filter(c=>c.rarity===r.id).length}종</td><td>${r.probability.toFixed(1)}%</td></tr>`).join('')}</tbody></table><p class="rates-note">각 카드는 독립 추첨되며, 같은 등급 안의 모든 카드는 동일 확률입니다. 중복 획득이 가능하며, 보장 등급이나 천장은 없습니다.</p>`;
+    return `<table class="rates-table"><thead><tr><th scope="col">등급</th><th scope="col">종류</th><th scope="col">획득 확률</th></tr></thead><tbody>${RARITIES.map(r=>`<tr><td><span class="rarity-badge" style="--rarity:${r.color}">${r.id}</span> ${r.name}</td><td>${CARDS.filter(c=>c.rarity===r.id).length}종</td><td>${r.probability.toFixed(1)}%</td></tr>`).join('')}</tbody></table><p class="rates-note">위 확률은 기본 추첨 확률입니다. 누적 100장마다(10회 소환 10번) 해당 10장 중 낮은 등급 한 장이 SR로 확정됩니다. 자연 추첨 SR은 유지되며, 모두 SR인 경우에는 10장 모두 유지됩니다. 총 획득 수는 항상 10장입니다. 같은 등급 안의 카드는 동일 확률입니다.</p>`;
   }
   function showRates(){
-    sound();$('infoContent').innerHTML=`<p class="eyebrow">SUMMON PROBABILITIES</p><h2>소환 확률 안내</h2><p class="info-intro">카드 한 장마다 아래 확률로 등급이 결정됩니다.<br>10회 소환의 모든 카드는 각각 독립적으로 추첨합니다.</p>${ratesTable()}`;
+    sound();$('infoContent').innerHTML=`<p class="eyebrow">SUMMON PROBABILITIES</p><h2>소환 확률 안내</h2><p class="info-intro">카드 한 장마다 아래 확률로 등급이 결정됩니다.<br>기본 추첨 후, 100장마다 SR 확정이 적용됩니다.</p>${ratesTable()}`;
     if(!$('infoDialog').open)$('infoDialog').showModal();
   }
   function showSettings(){
@@ -304,6 +325,7 @@
   $('detailDialog').addEventListener('close',()=>{clearTimeout(detailTimer);$('revealParticles').innerHTML='';detailReady=true;});
   $('dismissRotate').addEventListener('click',()=>$('rotateHint').setAttribute('hidden',''));
   $('fireflies').innerHTML=Array.from({length:25},(_,i)=>`<i class="firefly" style="left:${8+Math.random()*84}%;top:${15+Math.random()*75}%;animation-delay:${-Math.random()*10}s;animation-duration:${5+Math.random()*8}s;width:${i%4===0?4:2}px;height:${i%4===0?4:2}px"></i>`).join('');
+  new ResizeObserver(sizeDrawGrid).observe($('drawGrid'));
   updateSettingsUI();updateCounts();
   if('serviceWorker' in navigator && location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();

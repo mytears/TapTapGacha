@@ -1374,7 +1374,24 @@
     return pool[Math.min(pool.length-1, Math.floor(rng()*pool.length))];
   }
   function drawTen(rng=random) { return Array.from({length:10},()=>drawCard(rng)); }
-  const api={RARITIES,PROFESSIONS,CARDS,BY_ID,drawCard,drawTen};
+  function drawSummon(drawNumber,rng=random) {
+    const cards=drawTen(rng);
+    let guaranteedIndex=-1;
+    if(Number.isSafeInteger(drawNumber)&&drawNumber>0&&drawNumber%10===0){
+      // Keep natural SR results and upgrade the lowest non-SR result.
+      // If all ten are already SR, the guarantee is already satisfied.
+      const rank=id=>RARITIES.findIndex(r=>r.id===id);
+      cards.forEach((card,index)=>{
+        if(card.rarity!=='SR'&&(guaranteedIndex<0||rank(card.rarity)<rank(cards[guaranteedIndex].rarity)))guaranteedIndex=index;
+      });
+      if(guaranteedIndex>=0){
+        const pool=CARDS.filter(card=>card.rarity==='SR');
+        cards[guaranteedIndex]=pool[Math.min(pool.length-1,Math.floor(rng()*pool.length))];
+      }
+    }
+    return {cards,guaranteedIndex};
+  }
+  const api={RARITIES,PROFESSIONS,CARDS,BY_ID,drawCard,drawTen,drawSummon};
   root.GachaCatalog=api;
   if(typeof module!=='undefined') module.exports=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

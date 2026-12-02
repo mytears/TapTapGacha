@@ -1,6 +1,6 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
-const {CARDS,RARITIES,PROFESSIONS,BY_ID,drawCard,drawTen}=require('../js/catalog.js');
+const {CARDS,RARITIES,PROFESSIONS,BY_ID,drawCard,drawTen,drawSummon}=require('../js/catalog.js');
 test('220 unique cards, 170 characters with 85 men and 85 women, 50 items',()=>{
   assert.equal(CARDS.length,220);assert.equal(new Set(CARDS.map(c=>c.id)).size,220);
   assert.equal(CARDS.filter(c=>c.type==='character').length,170);
@@ -62,4 +62,32 @@ test('every character has a valid profession with an available SVG icon',()=>{
     assert.equal(BY_ID[id].profession,expected);
   }
   assert.ok(CARDS.filter(c=>c.type==='item').every(c=>!c.profession));
+});
+
+test('100th and 200th cards guarantee SR within exactly ten results',()=>{
+  for(const drawNumber of [10,20,30]){
+    const result=drawSummon(drawNumber,()=>0);
+    assert.equal(result.cards.length,10);
+    assert.equal(result.cards.filter(c=>c.rarity==='SR').length,1);
+    assert.equal(result.cards[result.guaranteedIndex].rarity,'SR');
+  }
+  for(const drawNumber of [1,9,11,19,21]){
+    const result=drawSummon(drawNumber,()=>0);
+    assert.equal(result.guaranteedIndex,-1);
+    assert.ok(result.cards.every(c=>c.rarity==='C'));
+  }
+});
+
+test('guarantee preserves natural SR and SSR and upgrades the lowest other card',()=>{
+  const rolls=[.96,0,.999,0,...Array(16).fill(0),0];
+  const result=drawSummon(10,()=>rolls.shift());
+  assert.equal(result.cards.length,10);
+  assert.equal(result.cards.filter(c=>c.rarity==='SR').length,2);
+  assert.equal(result.cards[0].rarity,'SR');
+  assert.equal(result.cards[1].rarity,'SSR');
+  assert.equal(result.guaranteedIndex,2);
+  const allSR=drawSummon(10,()=>.96);
+  assert.equal(allSR.cards.length,10);
+  assert.ok(allSR.cards.every(c=>c.rarity==='SR'));
+  assert.equal(allSR.guaranteedIndex,-1);
 });
