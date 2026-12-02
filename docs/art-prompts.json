@@ -1,0 +1,1210 @@
+{
+  "tool": "Built-in image_gen.imagegen",
+  "created": "2026-12-02",
+  "background": {
+    "file": "assets/forest.png",
+    "prompt": "Use case: stylized-concept. Asset type: background illustration for landscape medieval fantasy gacha game. Create an exceptionally beautiful polished hand-painted 2D anime storybook enchanted forest at twilight, 3840x2160 landscape. Ancient enormous lush emerald oak trees framing both sides, a winding path and small medieval castle with warm golden windows in distant center-left, delicate luminous teal and gold fireflies, layers of atmospheric turquoise mist, scattered pink flowers and mushrooms and moss-covered ancient stones, tiny sunlight shafts through the canopy. Painterly cel-shaded crisp beautiful fantasy mobile game art, whimsical and cozy but cinematic, not pixel art, not 3D. Balanced landscape composition with a quieter open clearing in the left two thirds for UI; darker leafy framing at edges. No characters, no text, no letters, no UI, no watermark. Rich dark forest greens and warm gold, soft enchanted evening sky."
+  },
+  "cards": [
+    {
+      "id": "c001",
+      "name": "로웬",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 로웬, title 견습 기사, male, faction 새벽 기사단. Visual story: 아직 투구가 조금 큰 신입 기사. 매일 새벽, 누구보다 먼저 훈련장에 불을 밝힌다. Distinctive chestnut brown hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c001.png",
+      "runtime": "assets/cards/c001.webp",
+      "thumbnail": "assets/thumbs/c001.webp"
+    },
+    {
+      "id": "c002",
+      "name": "아서",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 아서, title 성문 파수꾼, male, faction 새벽 기사단. Visual story: 왕도의 동쪽 문을 지키는 성실한 청년. 길 잃은 여행자에게는 따뜻한 빵을 건넨다. Distinctive ash blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c002.png",
+      "runtime": "assets/cards/c002.webp",
+      "thumbnail": "assets/thumbs/c002.webp"
+    },
+    {
+      "id": "c003",
+      "name": "레온",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 레온, title 백은의 검, male, faction 새벽 기사단. Visual story: 한 번 뽑은 검은 약자를 위해서만 휘두른다. 은빛 칼날에는 오래된 맹세가 새겨져 있다. Distinctive silver blue hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c003.png",
+      "runtime": "assets/cards/c003.webp",
+      "thumbnail": "assets/thumbs/c003.webp"
+    },
+    {
+      "id": "c004",
+      "name": "카이",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 카이, title 붉은 맹세, male, faction 새벽 기사단. Visual story: 잃어버린 고향을 되찾기 위해 싸우는 기사. 붉은 망토는 어머니가 남긴 마지막 선물이다. Distinctive raven black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c004.png",
+      "runtime": "assets/cards/c004.webp",
+      "thumbnail": "assets/thumbs/c004.webp"
+    },
+    {
+      "id": "c005",
+      "name": "발렌",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 발렌, title 태양의 수호자, male, faction 새벽 기사단. Visual story: 꺼지지 않는 태양의 방패를 든 기사단장. 그의 등 뒤에서는 누구도 두려워하지 않는다. Distinctive warm auburn hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be regal with beautiful gold details. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c005.png",
+      "runtime": "assets/cards/c005.webp",
+      "thumbnail": "assets/thumbs/c005.webp"
+    },
+    {
+      "id": "c006",
+      "name": "미라",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 미라, title 마구간 소녀, female, faction 새벽 기사단. Visual story: 말의 마음을 누구보다 잘 읽는다. 언젠가 자신의 군마와 함께 왕국을 여행하는 것이 꿈이다. Distinctive dusty pink hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c006.png",
+      "runtime": "assets/cards/c006.webp",
+      "thumbnail": "assets/thumbs/c006.webp"
+    },
+    {
+      "id": "c007",
+      "name": "엘린",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 엘린, title 푸른 창, female, faction 새벽 기사단. Visual story: 창끝은 날카롭지만 웃음은 한없이 다정하다. 쉬는 날이면 시장 아이들에게 창술을 가르친다. Distinctive mint silver hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c007.png",
+      "runtime": "assets/cards/c007.webp",
+      "thumbnail": "assets/thumbs/c007.webp"
+    },
+    {
+      "id": "c008",
+      "name": "아이리스",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 아이리스, title 장미의 기사, female, faction 새벽 기사단. Visual story: 장미 정원을 지키던 검이 이제 왕국을 지킨다. 전장에도 작은 꽃 한 송이를 챙긴다. Distinctive golden blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c008.png",
+      "runtime": "assets/cards/c008.webp",
+      "thumbnail": "assets/thumbs/c008.webp"
+    },
+    {
+      "id": "c009",
+      "name": "셀레네",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 셀레네, title 달의 성기사, female, faction 새벽 기사단. Visual story: 달빛을 방패에 담아 아군을 감싼다. 고요한 밤에 가장 밝게 빛나는 기사. Distinctive violet black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c009.png",
+      "runtime": "assets/cards/c009.webp",
+      "thumbnail": "assets/thumbs/c009.webp"
+    },
+    {
+      "id": "c010",
+      "name": "세라피나",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 세라피나, title 별빛의 성검, female, faction 새벽 기사단. Visual story: 별이 떨어진 밤에 태어난 전설의 기사. 성검이 빛나면 잊힌 별자리 하나가 되살아난다. Distinctive pearl white hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be mythic with luminous intricate gold and silver ornament. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c010.png",
+      "runtime": "assets/cards/c010.webp",
+      "thumbnail": "assets/thumbs/c010.webp"
+    },
+    {
+      "id": "c011",
+      "name": "핀",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 핀, title 도토리 수집가, male, faction 녹음 순찰대. Visual story: 주머니마다 도토리가 가득한 숲의 청년. 다람쥐 친구들에게는 이미 영웅이다. Distinctive raven black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c011.png",
+      "runtime": "assets/cards/c011.webp",
+      "thumbnail": "assets/thumbs/c011.webp"
+    },
+    {
+      "id": "c012",
+      "name": "토비",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 토비, title 숲길 안내자, male, faction 녹음 순찰대. Visual story: 지도 없이도 숲의 모든 길을 찾아낸다. 길을 잃으면 바람이 불어오는 쪽에 귀를 기울인다. Distinctive warm auburn hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c012.png",
+      "runtime": "assets/cards/c012.webp",
+      "thumbnail": "assets/thumbs/c012.webp"
+    },
+    {
+      "id": "c013",
+      "name": "에런",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 에런, title 바람의 궁수, male, faction 녹음 순찰대. Visual story: 화살보다 바람을 먼저 읽는 엘프 궁수. 나뭇잎 하나 흔들지 않고 숲을 지나간다. Distinctive dusty pink hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c013.png",
+      "runtime": "assets/cards/c013.webp",
+      "thumbnail": "assets/thumbs/c013.webp"
+    },
+    {
+      "id": "c014",
+      "name": "실반",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 실반, title 고목의 현자, male, faction 녹음 순찰대. Visual story: 나무의 나이테에서 오래된 기억을 읽는다. 느린 말투 속에 백 년의 지혜가 담겨 있다. Distinctive mint silver hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c014.png",
+      "runtime": "assets/cards/c014.webp",
+      "thumbnail": "assets/thumbs/c014.webp"
+    },
+    {
+      "id": "c015",
+      "name": "오리온",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 오리온, title 녹음의 왕, male, faction 녹음 순찰대. Visual story: 초록 왕관을 쓴 숲의 수호자. 그의 부름에 잠든 덩굴과 오래된 나무들이 응답한다. Distinctive golden blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be regal with beautiful gold details. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c015.png",
+      "runtime": "assets/cards/c015.webp",
+      "thumbnail": "assets/thumbs/c015.webp"
+    },
+    {
+      "id": "c016",
+      "name": "피파",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 피파, title 약초 채집가, female, faction 녹음 순찰대. Visual story: 작은 바구니에 숲의 향기를 모은다. 쓴 약초도 맛있는 차로 만드는 특별한 재주가 있다. Distinctive violet black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c016.png",
+      "runtime": "assets/cards/c016.webp",
+      "thumbnail": "assets/thumbs/c016.webp"
+    },
+    {
+      "id": "c017",
+      "name": "릴리",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 릴리, title 토끼의 친구, female, faction 녹음 순찰대. Visual story: 상처 입은 숲의 동물들을 돌본다. 발소리만 들려도 토끼들이 먼저 달려온다. Distinctive pearl white hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c017.png",
+      "runtime": "assets/cards/c017.webp",
+      "thumbnail": "assets/thumbs/c017.webp"
+    },
+    {
+      "id": "c018",
+      "name": "윈디",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 윈디, title 잎새의 정찰자, female, faction 녹음 순찰대. Visual story: 나뭇가지 사이를 가볍게 뛰노는 정찰자. 비밀 소식은 종달새의 노래에 실어 보낸다. Distinctive chestnut brown hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c018.png",
+      "runtime": "assets/cards/c018.webp",
+      "thumbnail": "assets/thumbs/c018.webp"
+    },
+    {
+      "id": "c019",
+      "name": "플로라",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 플로라, title 꽃의 마도사, female, faction 녹음 순찰대. Visual story: 손끝에서 피어난 꽃에는 작은 치유의 힘이 있다. 겨울에도 그녀의 정원은 봄이다. Distinctive ash blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c019.png",
+      "runtime": "assets/cards/c019.webp",
+      "thumbnail": "assets/thumbs/c019.webp"
+    },
+    {
+      "id": "c020",
+      "name": "이그드라",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 이그드라, title 세계수의 딸, female, faction 녹음 순찰대. Visual story: 세계수의 첫 꽃에서 깨어난 존재. 그녀가 흘린 눈물 한 방울로 메마른 숲이 되살아났다. Distinctive silver blue hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be mythic with luminous intricate gold and silver ornament. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c020.png",
+      "runtime": "assets/cards/c020.webp",
+      "thumbnail": "assets/thumbs/c020.webp"
+    },
+    {
+      "id": "c021",
+      "name": "루카",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 루카, title 촛불 견습생, male, faction 푸른 달 마법회. Visual story: 아직은 촛불을 켜는 마법이 특기다. 하지만 그의 노트에는 세상을 밝힐 주문이 빼곡하다. Distinctive mint silver hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c021.png",
+      "runtime": "assets/cards/c021.webp",
+      "thumbnail": "assets/thumbs/c021.webp"
+    },
+    {
+      "id": "c022",
+      "name": "오웬",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 오웬, title 물방울 술사, male, faction 푸른 달 마법회. Visual story: 작은 물방울에 재미있는 모양을 담는다. 비 오는 날이면 아이들의 우산을 만들어 준다. Distinctive golden blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c022.png",
+      "runtime": "assets/cards/c022.webp",
+      "thumbnail": "assets/thumbs/c022.webp"
+    },
+    {
+      "id": "c023",
+      "name": "노아",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 노아, title 서리의 마법사, male, faction 푸른 달 마법회. Visual story: 차가운 얼음을 다루지만 마음은 따뜻하다. 여름 축제의 얼음 과자는 항상 그의 작품이다. Distinctive violet black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c023.png",
+      "runtime": "assets/cards/c023.webp",
+      "thumbnail": "assets/thumbs/c023.webp"
+    },
+    {
+      "id": "c024",
+      "name": "제피르",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 제피르, title 폭풍의 지휘자, male, faction 푸른 달 마법회. Visual story: 바람을 악기처럼 다루는 마법사. 지팡이가 움직이면 하늘에서 천둥의 합창이 시작된다. Distinctive pearl white hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c024.png",
+      "runtime": "assets/cards/c024.webp",
+      "thumbnail": "assets/thumbs/c024.webp"
+    },
+    {
+      "id": "c025",
+      "name": "메를린",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 메를린, title 푸른 달의 현자, male, faction 푸른 달 마법회. Visual story: 달이 차고 기우는 비밀을 아는 대마법사. 그의 낡은 모자에는 밤하늘이 접혀 있다. Distinctive chestnut brown hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be regal with beautiful gold details. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c025.png",
+      "runtime": "assets/cards/c025.webp",
+      "thumbnail": "assets/thumbs/c025.webp"
+    },
+    {
+      "id": "c026",
+      "name": "모모",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 모모, title 잉크 견습생, female, faction 푸른 달 마법회. Visual story: 주문을 외울 때마다 코에 잉크를 묻힌다. 실수로 만든 움직이는 낙서가 가장 친한 친구다. Distinctive ash blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c026.png",
+      "runtime": "assets/cards/c026.webp",
+      "thumbnail": "assets/thumbs/c026.webp"
+    },
+    {
+      "id": "c027",
+      "name": "루나",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 루나, title 달빛 수련생, female, faction 푸른 달 마법회. Visual story: 달빛을 유리병에 모으는 소녀. 잠 못 드는 이에게 은은한 꿈을 선물한다. Distinctive silver blue hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c027.png",
+      "runtime": "assets/cards/c027.webp",
+      "thumbnail": "assets/thumbs/c027.webp"
+    },
+    {
+      "id": "c028",
+      "name": "벨라",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 벨라, title 수정의 마녀, female, faction 푸른 달 마법회. Visual story: 수정 구슬 속에서 내일의 날씨를 본다. 미래를 물으면 늘 오늘의 행복부터 찾으라 한다. Distinctive raven black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c028.png",
+      "runtime": "assets/cards/c028.webp",
+      "thumbnail": "assets/thumbs/c028.webp"
+    },
+    {
+      "id": "c029",
+      "name": "아스트라",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 아스트라, title 별의 연금술사, female, faction 푸른 달 마법회. Visual story: 별가루와 이슬로 신비한 물약을 만든다. 성공한 실험보다 실패한 실험을 더 사랑한다. Distinctive warm auburn hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c029.png",
+      "runtime": "assets/cards/c029.webp",
+      "thumbnail": "assets/thumbs/c029.webp"
+    },
+    {
+      "id": "c030",
+      "name": "헤카테",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 헤카테, title 영원의 달, female, faction 푸른 달 마법회. Visual story: 세 개의 달이 겹치는 밤에만 모습을 드러낸다. 그녀의 한마디에 밤과 낮의 경계가 흐려진다. Distinctive dusty pink hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be mythic with luminous intricate gold and silver ornament. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c030.png",
+      "runtime": "assets/cards/c030.webp",
+      "thumbnail": "assets/thumbs/c030.webp"
+    },
+    {
+      "id": "c031",
+      "name": "벤",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 벤, title 종탑지기, male, faction 은빛 성당. Visual story: 매일 같은 시간에 성당의 종을 울린다. 종소리가 잠든 마을을 부드럽게 깨운다. Distinctive pearl white hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c031.png",
+      "runtime": "assets/cards/c031.webp",
+      "thumbnail": "assets/thumbs/c031.webp"
+    },
+    {
+      "id": "c032",
+      "name": "테오",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 테오, title 촛불의 수도사, male, faction 은빛 성당. Visual story: 지친 여행자의 이야기를 밤새 들어준다. 그의 작은 촛불은 좀처럼 꺼지지 않는다. Distinctive chestnut brown hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c032.png",
+      "runtime": "assets/cards/c032.webp",
+      "thumbnail": "assets/thumbs/c032.webp"
+    },
+    {
+      "id": "c033",
+      "name": "라파엘",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 라파엘, title 빛의 사제, male, faction 은빛 성당. Visual story: 기도를 통해 상처를 어루만지는 치유사. 자신의 피로보다 동료의 안부를 먼저 묻는다. Distinctive ash blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c033.png",
+      "runtime": "assets/cards/c033.webp",
+      "thumbnail": "assets/thumbs/c033.webp"
+    },
+    {
+      "id": "c034",
+      "name": "가브리엘",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 가브리엘, title 성가의 수호자, male, faction 은빛 성당. Visual story: 전장에서 울리는 맑은 노래의 주인. 그 목소리를 들으면 떨리던 손이 다시 굳건해진다. Distinctive silver blue hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c034.png",
+      "runtime": "assets/cards/c034.webp",
+      "thumbnail": "assets/thumbs/c034.webp"
+    },
+    {
+      "id": "c035",
+      "name": "미카엘",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 미카엘, title 천상의 집행자, male, faction 은빛 성당. Visual story: 새하얀 갑옷을 입은 성당의 검. 엄격한 눈빛 뒤에 누구보다 깊은 자비를 품고 있다. Distinctive raven black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be regal with beautiful gold details. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c035.png",
+      "runtime": "assets/cards/c035.webp",
+      "thumbnail": "assets/thumbs/c035.webp"
+    },
+    {
+      "id": "c036",
+      "name": "메이",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 메이, title 정원 수녀, female, faction 은빛 성당. Visual story: 성당의 작은 정원을 정성껏 가꾼다. 꽃이 피는 날이면 모두에게 꽃차를 대접한다. Distinctive warm auburn hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c036.png",
+      "runtime": "assets/cards/c036.webp",
+      "thumbnail": "assets/thumbs/c036.webp"
+    },
+    {
+      "id": "c037",
+      "name": "클라라",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 클라라, title 새벽의 기도, female, faction 은빛 성당. Visual story: 해가 뜨기 전 마을의 평안을 기도한다. 작은 목소리지만 누구의 기도보다 멀리 닿는다. Distinctive dusty pink hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c037.png",
+      "runtime": "assets/cards/c037.webp",
+      "thumbnail": "assets/thumbs/c037.webp"
+    },
+    {
+      "id": "c038",
+      "name": "에스텔",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 에스텔, title 은빛 치유사, female, faction 은빛 성당. Visual story: 은빛 리본으로 상처와 마음을 함께 보듬는다. 붕대 끝에는 언제나 작은 매듭을 남긴다. Distinctive mint silver hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c038.png",
+      "runtime": "assets/cards/c038.webp",
+      "thumbnail": "assets/thumbs/c038.webp"
+    },
+    {
+      "id": "c039",
+      "name": "유리아",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 유리아, title 성역의 수호자, female, faction 은빛 성당. Visual story: 손에 든 성물로 조용한 보호막을 펼친다. 그녀의 성역 안에서는 슬픔마저 잠시 쉬어간다. Distinctive golden blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c039.png",
+      "runtime": "assets/cards/c039.webp",
+      "thumbnail": "assets/thumbs/c039.webp"
+    },
+    {
+      "id": "c040",
+      "name": "아우렐리아",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 아우렐리아, title 새벽의 천사, female, faction 은빛 성당. Visual story: 황금빛 날개로 어두운 하늘을 가르는 성녀. 새벽을 잃은 세상에 첫 빛을 가져왔다. Distinctive violet black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be mythic with luminous intricate gold and silver ornament. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c040.png",
+      "runtime": "assets/cards/c040.webp",
+      "thumbnail": "assets/thumbs/c040.webp"
+    },
+    {
+      "id": "c041",
+      "name": "잭",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 잭, title 골목의 심부름꾼, male, faction 밤그늘 길드. Visual story: 도시의 골목과 지름길을 모두 외웠다. 의뢰보다 길고양이의 식사 시간을 더 중요하게 여긴다. Distinctive silver blue hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c041.png",
+      "runtime": "assets/cards/c041.webp",
+      "thumbnail": "assets/thumbs/c041.webp"
+    },
+    {
+      "id": "c042",
+      "name": "니코",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 니코, title 행운의 주사위, male, faction 밤그늘 길드. Visual story: 낡은 주사위를 굴리며 운을 점친다. 눈치와 미소만으로도 잠긴 문이 종종 열린다. Distinctive raven black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c042.png",
+      "runtime": "assets/cards/c042.webp",
+      "thumbnail": "assets/thumbs/c042.webp"
+    },
+    {
+      "id": "c043",
+      "name": "레이븐",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 레이븐, title 검은 깃털, male, faction 밤그늘 길드. Visual story: 까마귀와 비밀을 주고받는 정보상. 값비싼 소문보다 진실한 약속을 더 귀하게 여긴다. Distinctive warm auburn hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c043.png",
+      "runtime": "assets/cards/c043.webp",
+      "thumbnail": "assets/thumbs/c043.webp"
+    },
+    {
+      "id": "c044",
+      "name": "블레이크",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 블레이크, title 그림자 칼날, male, faction 밤그늘 길드. Visual story: 달이 없는 밤에도 정확히 길을 찾는다. 그의 쌍검은 위협 앞에서만 그림자 밖으로 나온다. Distinctive dusty pink hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c044.png",
+      "runtime": "assets/cards/c044.webp",
+      "thumbnail": "assets/thumbs/c044.webp"
+    },
+    {
+      "id": "c045",
+      "name": "팬텀",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 팬텀, title 가면의 귀족, male, faction 밤그늘 길드. Visual story: 아무도 얼굴을 본 적 없는 길드장. 가난한 이의 문 앞에 놓인 금화가 유일한 흔적이다. Distinctive mint silver hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be regal with beautiful gold details. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c045.png",
+      "runtime": "assets/cards/c045.webp",
+      "thumbnail": "assets/thumbs/c045.webp"
+    },
+    {
+      "id": "c046",
+      "name": "키키",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 키키, title 지붕 위 소녀, female, faction 밤그늘 길드. Visual story: 붉은 지붕을 놀이터처럼 뛰어다닌다. 굴뚝 옆에 앉아 먹는 사과를 가장 좋아한다. Distinctive golden blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c046.png",
+      "runtime": "assets/cards/c046.webp",
+      "thumbnail": "assets/thumbs/c046.webp"
+    },
+    {
+      "id": "c047",
+      "name": "로지",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 로지, title 은화의 도적, female, faction 밤그늘 길드. Visual story: 빼앗긴 물건을 찾아 돌려주는 도적. 훔친 것은 물건이 아니라 악당의 자존심이라 주장한다. Distinctive violet black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c047.png",
+      "runtime": "assets/cards/c047.webp",
+      "thumbnail": "assets/thumbs/c047.webp"
+    },
+    {
+      "id": "c048",
+      "name": "쉐리",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 쉐리, title 보랏빛 단검, female, faction 밤그늘 길드. Visual story: 보랏빛 망토 속에 작은 단검을 숨겼다. 길드의 위험한 임무 뒤에는 늘 그녀의 이름이 있다. Distinctive pearl white hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c048.png",
+      "runtime": "assets/cards/c048.webp",
+      "thumbnail": "assets/thumbs/c048.webp"
+    },
+    {
+      "id": "c049",
+      "name": "나이트",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 나이트, title 달그림자, female, faction 밤그늘 길드. Visual story: 달 그림자 사이로 사라지는 첩보원. 남기는 메시지는 오직 은빛 잉크로만 읽을 수 있다. Distinctive chestnut brown hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c049.png",
+      "runtime": "assets/cards/c049.webp",
+      "thumbnail": "assets/thumbs/c049.webp"
+    },
+    {
+      "id": "c050",
+      "name": "니크스",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 니크스, title 밤의 여왕, female, faction 밤그늘 길드. Visual story: 밤 자체가 그녀의 망토라고 전해진다. 어둠 속에서 길을 잃은 이에게 별 하나를 내어준다. Distinctive ash blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be mythic with luminous intricate gold and silver ornament. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c050.png",
+      "runtime": "assets/cards/c050.webp",
+      "thumbnail": "assets/thumbs/c050.webp"
+    },
+    {
+      "id": "c051",
+      "name": "휴고",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 휴고, title 책장지기, male, faction 별의 도서관. Visual story: 먼지 쌓인 책에도 하루 한 번 인사한다. 책장 사이에서 가장 따뜻한 자리를 알고 있다. Distinctive dusty pink hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c051.png",
+      "runtime": "assets/cards/c051.webp",
+      "thumbnail": "assets/thumbs/c051.webp"
+    },
+    {
+      "id": "c052",
+      "name": "올리버",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 올리버, title 지도 수집가, male, faction 별의 도서관. Visual story: 아직 가보지 못한 곳을 지도에 그린다. 그의 상상 속 대륙은 매일 조금씩 넓어진다. Distinctive mint silver hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c052.png",
+      "runtime": "assets/cards/c052.webp",
+      "thumbnail": "assets/thumbs/c052.webp"
+    },
+    {
+      "id": "c053",
+      "name": "펠릭스",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 펠릭스, title 룬 문자 연구자, male, faction 별의 도서관. Visual story: 잊힌 문자를 해독하는 꼼꼼한 학자. 오래된 문장 하나를 읽으면 하루 종일 웃는다. Distinctive golden blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c053.png",
+      "runtime": "assets/cards/c053.webp",
+      "thumbnail": "assets/thumbs/c053.webp"
+    },
+    {
+      "id": "c054",
+      "name": "크로노",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 크로노, title 시계의 학자, male, faction 별의 도서관. Visual story: 멈춘 시계를 고치며 시간의 흐름을 연구한다. 약속 시간만큼은 절대 늦지 않는다. Distinctive violet black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c054.png",
+      "runtime": "assets/cards/c054.webp",
+      "thumbnail": "assets/thumbs/c054.webp"
+    },
+    {
+      "id": "c055",
+      "name": "아틀라스",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 아틀라스, title 별자리 기록관, male, faction 별의 도서관. Visual story: 하늘의 별이 움직인 자취를 기록한다. 그의 거대한 책은 별빛으로만 글씨가 보인다. Distinctive pearl white hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be regal with beautiful gold details. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c055.png",
+      "runtime": "assets/cards/c055.webp",
+      "thumbnail": "assets/thumbs/c055.webp"
+    },
+    {
+      "id": "c056",
+      "name": "웬디",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 웬디, title 책갈피 소녀, female, faction 별의 도서관. Visual story: 읽던 페이지마다 말린 꽃을 끼워 둔다. 책을 빌리면 계절의 향기도 함께 따라온다. Distinctive chestnut brown hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c056.png",
+      "runtime": "assets/cards/c056.webp",
+      "thumbnail": "assets/thumbs/c056.webp"
+    },
+    {
+      "id": "c057",
+      "name": "소피아",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 소피아, title 마법 사서, female, faction 별의 도서관. Visual story: 마법으로 책들을 제자리에 돌려놓는다. 시끄러운 독자보다 접힌 책 귀퉁이를 더 무서워한다. Distinctive ash blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c057.png",
+      "runtime": "assets/cards/c057.webp",
+      "thumbnail": "assets/thumbs/c057.webp"
+    },
+    {
+      "id": "c058",
+      "name": "엘로디",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 엘로디, title 기억의 서기관, female, faction 별의 도서관. Visual story: 사라져가는 이야기를 은빛 펜으로 적는다. 아무도 기억하지 않는 이름도 그녀의 책에는 남아 있다. Distinctive silver blue hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c058.png",
+      "runtime": "assets/cards/c058.webp",
+      "thumbnail": "assets/thumbs/c058.webp"
+    },
+    {
+      "id": "c059",
+      "name": "비비안",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 비비안, title 꿈의 해독자, female, faction 별의 도서관. Visual story: 꿈에서 본 상징을 차분히 풀어낸다. 그녀의 연구실에는 잠든 고양이가 유난히 많다. Distinctive raven black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c059.png",
+      "runtime": "assets/cards/c059.webp",
+      "thumbnail": "assets/thumbs/c059.webp"
+    },
+    {
+      "id": "c060",
+      "name": "코스미아",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 코스미아, title 무한의 기록자, female, faction 별의 도서관. Visual story: 아직 쓰이지 않은 이야기까지 아는 존재. 당신의 첫 모험을 빈 페이지에서 기다리고 있다. Distinctive warm auburn hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be mythic with luminous intricate gold and silver ornament. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c060.png",
+      "runtime": "assets/cards/c060.webp",
+      "thumbnail": "assets/thumbs/c060.webp"
+    },
+    {
+      "id": "c061",
+      "name": "브람",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 브람, title 광산의 견습생, male, faction 서리산 수호대. Visual story: 곡괭이보다 큰 도시락을 들고 출근한다. 반짝이는 돌을 찾으면 동생에게 가장 먼저 보여준다. Distinctive violet black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c061.png",
+      "runtime": "assets/cards/c061.webp",
+      "thumbnail": "assets/thumbs/c061.webp"
+    },
+    {
+      "id": "c062",
+      "name": "오스카",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 오스카, title 불씨의 대장장이, male, faction 서리산 수호대. Visual story: 작은 불씨를 오래 지키는 성실한 장인. 그의 작업장에서는 추운 밤에도 웃음이 끊이지 않는다. Distinctive pearl white hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c062.png",
+      "runtime": "assets/cards/c062.webp",
+      "thumbnail": "assets/thumbs/c062.webp"
+    },
+    {
+      "id": "c063",
+      "name": "토린",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 토린, title 강철의 망치, male, faction 서리산 수호대. Visual story: 드워프 왕국에서 온 호쾌한 전사. 커다란 망치로 무기와 동료들의 용기를 함께 벼린다. Distinctive chestnut brown hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c063.png",
+      "runtime": "assets/cards/c063.webp",
+      "thumbnail": "assets/thumbs/c063.webp"
+    },
+    {
+      "id": "c064",
+      "name": "가르릭",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 가르릭, title 설산의 방패, male, faction 서리산 수호대. Visual story: 눈보라 속에서도 한 발도 물러서지 않는다. 그의 방패에는 구조한 여행자들의 이름이 새겨져 있다. Distinctive ash blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c064.png",
+      "runtime": "assets/cards/c064.webp",
+      "thumbnail": "assets/thumbs/c064.webp"
+    },
+    {
+      "id": "c065",
+      "name": "발드르",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 발드르, title 겨울의 군주, male, faction 서리산 수호대. Visual story: 푸른 서리 갑옷을 입은 산맥의 지배자. 혹독한 겨울에도 백성의 화로만은 꺼뜨리지 않는다. Distinctive silver blue hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be regal with beautiful gold details. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c065.png",
+      "runtime": "assets/cards/c065.webp",
+      "thumbnail": "assets/thumbs/c065.webp"
+    },
+    {
+      "id": "c066",
+      "name": "페니",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 페니, title 돌멩이 감별사, female, faction 서리산 수호대. Visual story: 평범한 돌에서도 특별한 무늬를 찾는다. 주머니 속 돌에는 모두 귀여운 이름이 붙어 있다. Distinctive raven black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c066.png",
+      "runtime": "assets/cards/c066.webp",
+      "thumbnail": "assets/thumbs/c066.webp"
+    },
+    {
+      "id": "c067",
+      "name": "그레타",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 그레타, title 모닥불 요리사, female, faction 서리산 수호대. Visual story: 눈 덮인 야영지에서 가장 따뜻한 사람. 그녀의 스튜 한 그릇이면 추위도 잠시 잊힌다. Distinctive warm auburn hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c067.png",
+      "runtime": "assets/cards/c067.webp",
+      "thumbnail": "assets/thumbs/c067.webp"
+    },
+    {
+      "id": "c068",
+      "name": "프레야",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 프레야, title 서리 도끼, female, faction 서리산 수호대. Visual story: 날카로운 도끼와 호탕한 웃음을 지닌 전사. 산의 메아리도 그녀의 웃음을 따라 한다. Distinctive dusty pink hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c068.png",
+      "runtime": "assets/cards/c068.webp",
+      "thumbnail": "assets/thumbs/c068.webp"
+    },
+    {
+      "id": "c069",
+      "name": "스카디",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 스카디, title 눈보라의 사냥꾼, female, faction 서리산 수호대. Visual story: 눈 위에 흔적을 남기지 않고 걷는다. 깊은 산에서 조난자를 찾는 데 누구보다 능하다. Distinctive mint silver hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c069.png",
+      "runtime": "assets/cards/c069.webp",
+      "thumbnail": "assets/thumbs/c069.webp"
+    },
+    {
+      "id": "c070",
+      "name": "브륀힐드",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 브륀힐드, title 얼음의 발키리, female, faction 서리산 수호대. Visual story: 빙하 위로 푸른 날개를 펼치는 수호신. 겨울의 끝에서 봄으로 향하는 길을 지킨다. Distinctive golden blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be mythic with luminous intricate gold and silver ornament. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c070.png",
+      "runtime": "assets/cards/c070.webp",
+      "thumbnail": "assets/thumbs/c070.webp"
+    },
+    {
+      "id": "c071",
+      "name": "레미",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 레미, title 거리의 악사, male, faction 장미빛 유랑단. Visual story: 조금 서툰 류트 연주에도 진심을 담는다. 그의 모자에는 동전보다 응원 편지가 더 많다. Distinctive ash blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c071.png",
+      "runtime": "assets/cards/c071.webp",
+      "thumbnail": "assets/thumbs/c071.webp"
+    },
+    {
+      "id": "c072",
+      "name": "줄리안",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 줄리안, title 축제의 광대, male, faction 장미빛 유랑단. Visual story: 슬픈 얼굴을 그냥 지나치지 못한다. 익살스러운 가면 아래에는 다정한 눈빛이 숨어 있다. Distinctive silver blue hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c072.png",
+      "runtime": "assets/cards/c072.webp",
+      "thumbnail": "assets/thumbs/c072.webp"
+    },
+    {
+      "id": "c073",
+      "name": "단테",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 단테, title 춤추는 검, male, faction 장미빛 유랑단. Visual story: 검술과 춤을 하나로 엮은 검사. 화려한 발걸음 사이로 적의 빈틈을 찾아낸다. Distinctive raven black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c073.png",
+      "runtime": "assets/cards/c073.webp",
+      "thumbnail": "assets/thumbs/c073.webp"
+    },
+    {
+      "id": "c074",
+      "name": "루시안",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 루시안, title 붉은 바이올린, male, faction 장미빛 유랑단. Visual story: 바이올린 선율로 마법을 펼치는 음유시인. 그가 연주하는 밤에는 별도 박자를 맞춘다. Distinctive warm auburn hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c074.png",
+      "runtime": "assets/cards/c074.webp",
+      "thumbnail": "assets/thumbs/c074.webp"
+    },
+    {
+      "id": "c075",
+      "name": "트리스탄",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 트리스탄, title 장미의 왕자, male, faction 장미빛 유랑단. Visual story: 왕관 대신 붉은 장미를 선택한 왕자. 자유로운 길 위에서 진짜 왕의 마음을 배웠다. Distinctive dusty pink hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be regal with beautiful gold details. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c075.png",
+      "runtime": "assets/cards/c075.webp",
+      "thumbnail": "assets/thumbs/c075.webp"
+    },
+    {
+      "id": "c076",
+      "name": "코코",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 코코, title 리본 곡예사, female, faction 장미빛 유랑단. Visual story: 알록달록한 리본으로 작은 기적을 만든다. 공연이 끝나면 아이들에게 리본 하나씩을 나누어 준다. Distinctive mint silver hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c076.png",
+      "runtime": "assets/cards/c076.webp",
+      "thumbnail": "assets/thumbs/c076.webp"
+    },
+    {
+      "id": "c077",
+      "name": "밀라",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 밀라, title 별사탕 상인, female, faction 장미빛 유랑단. Visual story: 별 모양 사탕을 파는 유랑단의 미소. 가끔은 소원이 이루어지는 사탕도 섞여 있다고 한다. Distinctive golden blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c077.png",
+      "runtime": "assets/cards/c077.webp",
+      "thumbnail": "assets/thumbs/c077.webp"
+    },
+    {
+      "id": "c078",
+      "name": "로젤",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 로젤, title 장미의 무희, female, faction 장미빛 유랑단. Visual story: 꽃잎이 흩날리는 무대로 사람들을 초대한다. 그녀의 춤에는 먼 나라의 이야기가 담겨 있다. Distinctive violet black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c078.png",
+      "runtime": "assets/cards/c078.webp",
+      "thumbnail": "assets/thumbs/c078.webp"
+    },
+    {
+      "id": "c079",
+      "name": "카르멘",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 카르멘, title 불꽃의 선율, female, faction 장미빛 유랑단. Visual story: 붉은 부채와 뜨거운 마법으로 무대를 채운다. 화려한 불꽃은 누구도 다치게 하지 않는다. Distinctive pearl white hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c079.png",
+      "runtime": "assets/cards/c079.webp",
+      "thumbnail": "assets/thumbs/c079.webp"
+    },
+    {
+      "id": "c080",
+      "name": "이졸데",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 이졸데, title 운명의 노래, female, faction 장미빛 유랑단. Visual story: 한 번 들으면 잊을 수 없는 목소리. 그녀가 노래하면 서로 잃어버린 인연들이 다시 만난다. Distinctive chestnut brown hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be mythic with luminous intricate gold and silver ornament. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c080.png",
+      "runtime": "assets/cards/c080.webp",
+      "thumbnail": "assets/thumbs/c080.webp"
+    },
+    {
+      "id": "c081",
+      "name": "애쉬",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 애쉬, title 비늘 수집가, male, faction 용의 서약. Visual story: 용이 남긴 작은 비늘을 소중히 모은다. 언젠가 진짜 용과 친구가 될 날을 기다린다. Distinctive warm auburn hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c081.png",
+      "runtime": "assets/cards/c081.webp",
+      "thumbnail": "assets/thumbs/c081.webp"
+    },
+    {
+      "id": "c082",
+      "name": "드레이크",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 드레이크, title 어린 용의 친구, male, faction 용의 서약. Visual story: 장난꾸러기 아기 용과 함께 자랐다. 옷자락의 작은 그을음은 우정의 증거다. Distinctive dusty pink hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c082.png",
+      "runtime": "assets/cards/c082.webp",
+      "thumbnail": "assets/thumbs/c082.webp"
+    },
+    {
+      "id": "c083",
+      "name": "이그니스",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 이그니스, title 불씨의 창, male, faction 용의 서약. Visual story: 용암의 온기를 담은 창을 든 전사. 뜨거운 마음만큼 약속을 오래 지킨다. Distinctive mint silver hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c083.png",
+      "runtime": "assets/cards/c083.webp",
+      "thumbnail": "assets/thumbs/c083.webp"
+    },
+    {
+      "id": "c084",
+      "name": "카엘",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 카엘, title 용혈의 기사, male, faction 용의 서약. Visual story: 고대 용의 피를 이어받은 기사. 붉은 눈이 빛날 때 몸속에 잠든 힘이 깨어난다. Distinctive golden blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c084.png",
+      "runtime": "assets/cards/c084.webp",
+      "thumbnail": "assets/thumbs/c084.webp"
+    },
+    {
+      "id": "c085",
+      "name": "바하르",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 바하르, title 화염의 군주, male, faction 용의 서약. Visual story: 거대한 화염검을 다루는 용기사단장. 분노보다 지키고 싶은 마음이 그의 불꽃을 키운다. Distinctive violet black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be regal with beautiful gold details. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c085.png",
+      "runtime": "assets/cards/c085.webp",
+      "thumbnail": "assets/thumbs/c085.webp"
+    },
+    {
+      "id": "c086",
+      "name": "루비",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 루비, title 용의 둥지지기, female, faction 용의 서약. Visual story: 따뜻한 화산 동굴에서 용의 알을 돌본다. 자장가를 부르면 알 속에서 작은 소리가 들린다. Distinctive pearl white hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c086.png",
+      "runtime": "assets/cards/c086.webp",
+      "thumbnail": "assets/thumbs/c086.webp"
+    },
+    {
+      "id": "c087",
+      "name": "엠버",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 엠버, title 불꽃 견습생, female, faction 용의 서약. Visual story: 불꽃으로 나비를 만들어 날려 보낸다. 언젠가는 하늘을 가득 채울 불꽃 용을 만들고 싶다. Distinctive chestnut brown hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c087.png",
+      "runtime": "assets/cards/c087.webp",
+      "thumbnail": "assets/thumbs/c087.webp"
+    },
+    {
+      "id": "c088",
+      "name": "스칼렛",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 스칼렛, title 붉은 비늘, female, faction 용의 서약. Visual story: 붉은 비늘 갑옷을 입은 당찬 창기사. 아기 용들에게는 엄격하면서도 다정한 언니다. Distinctive ash blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c088.png",
+      "runtime": "assets/cards/c088.webp",
+      "thumbnail": "assets/thumbs/c088.webp"
+    },
+    {
+      "id": "c089",
+      "name": "발레리아",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 발레리아, title 황혼의 용기사, female, faction 용의 서약. Visual story: 노을을 가르며 용과 함께 비상한다. 지평선 너머에서도 그녀의 은빛 창이 빛난다. Distinctive silver blue hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c089.png",
+      "runtime": "assets/cards/c089.webp",
+      "thumbnail": "assets/thumbs/c089.webp"
+    },
+    {
+      "id": "c090",
+      "name": "티아마트",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 티아마트, title 태초의 용희, female, faction 용의 서약. Visual story: 모든 용의 첫 꿈에서 태어난 여왕. 손끝의 작은 불꽃에 세계의 시작이 담겨 있다. Distinctive raven black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be mythic with luminous intricate gold and silver ornament. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c090.png",
+      "runtime": "assets/cards/c090.webp",
+      "thumbnail": "assets/thumbs/c090.webp"
+    },
+    {
+      "id": "c091",
+      "name": "퍼시",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 퍼시, title 왕궁의 심부름꾼, male, faction 황금 왕궁. Visual story: 복잡한 왕궁 복도를 누구보다 빠르게 달린다. 가끔은 왕보다 먼저 중요한 소식을 듣는다. Distinctive golden blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c091.png",
+      "runtime": "assets/cards/c091.webp",
+      "thumbnail": "assets/thumbs/c091.webp"
+    },
+    {
+      "id": "c092",
+      "name": "에드윈",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 에드윈, title 정원의 관리인, male, faction 황금 왕궁. Visual story: 왕궁의 장미를 한 송이도 빠짐없이 돌본다. 가장 아름다운 꽃은 조용한 사람에게 선물한다. Distinctive violet black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c092.png",
+      "runtime": "assets/cards/c092.webp",
+      "thumbnail": "assets/thumbs/c092.webp"
+    },
+    {
+      "id": "c093",
+      "name": "세드릭",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 세드릭, title 왕실 근위병, male, faction 황금 왕궁. Visual story: 문장을 새긴 방패로 왕궁을 지킨다. 백성의 부탁 앞에서는 무거운 갑옷도 가벼워진다. Distinctive pearl white hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c093.png",
+      "runtime": "assets/cards/c093.webp",
+      "thumbnail": "assets/thumbs/c093.webp"
+    },
+    {
+      "id": "c094",
+      "name": "알리스터",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 알리스터, title 왕관의 검, male, faction 황금 왕궁. Visual story: 왕실의 신뢰를 받는 푸른 망토의 기사. 충성의 대상은 왕관이 아니라 그 아래의 사람들이다. Distinctive chestnut brown hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c094.png",
+      "runtime": "assets/cards/c094.webp",
+      "thumbnail": "assets/thumbs/c094.webp"
+    },
+    {
+      "id": "c095",
+      "name": "오베론",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 오베론, title 황금의 국왕, male, faction 황금 왕궁. Visual story: 보석보다 백성의 웃음을 사랑하는 왕. 낡은 모험가 시절의 검을 아직 허리에 차고 있다. Distinctive ash blonde hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be regal with beautiful gold details. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c095.png",
+      "runtime": "assets/cards/c095.webp",
+      "thumbnail": "assets/thumbs/c095.webp"
+    },
+    {
+      "id": "c096",
+      "name": "넬리",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 넬리, title 왕궁의 제빵사, female, faction 황금 왕궁. Visual story: 매일 새벽 왕궁에 빵 냄새를 가득 채운다. 가장 잘 구운 빵은 문을 지키는 병사들 몫이다. Distinctive silver blue hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be simple humble cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c096.png",
+      "runtime": "assets/cards/c096.webp",
+      "thumbnail": "assets/thumbs/c096.webp"
+    },
+    {
+      "id": "c097",
+      "name": "아멜리아",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 아멜리아, title 은빛 시녀, female, faction 황금 왕궁. Visual story: 차 한 잔에도 세심한 배려를 담는다. 왕궁의 모든 비밀을 알지만 누구의 비밀도 누설하지 않는다. Distinctive raven black hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be practical leather and cloth. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c097.png",
+      "runtime": "assets/cards/c097.webp",
+      "thumbnail": "assets/thumbs/c097.webp"
+    },
+    {
+      "id": "c098",
+      "name": "베아트리스",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 베아트리스, title 보석의 공녀, female, faction 황금 왕궁. Visual story: 보석 감정과 외교에 뛰어난 공녀. 화려한 장식 아래로 날카로운 통찰력이 빛난다. Distinctive warm auburn hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be adventurous fine leather or silver armor. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c098.png",
+      "runtime": "assets/cards/c098.webp",
+      "thumbnail": "assets/thumbs/c098.webp"
+    },
+    {
+      "id": "c099",
+      "name": "엘레노아",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 엘레노아, title 백합의 공주, female, faction 황금 왕궁. Visual story: 왕궁 밖 세상을 배우기 위해 몰래 여행한다. 백합 문양의 검은 소중한 사람을 지키기 위한 것. Distinctive dusty pink hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be ornate and magical. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c099.png",
+      "runtime": "assets/cards/c099.webp",
+      "thumbnail": "assets/thumbs/c099.webp"
+    },
+    {
+      "id": "c100",
+      "name": "아르카디아",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single individual character trading-card portrait, one person only, centered head to upper thighs, face clearly visible in upper third with breathing room. Character 아르카디아, title 영원의 여왕, female, faction 황금 왕궁. Visual story: 오래전 사라진 황금 왕국의 마지막 여왕. 그녀의 귀환은 새로운 황금시대의 시작을 알린다. Distinctive mint silver hair, expressive friendly heroic face, beautifully detailed appropriate medieval costume and a signature prop reflecting the title. Costume should be mythic with luminous intricate gold and silver ornament. Soft atmospheric medieval fantasy background evocative of faction, emerald teal forest hues, warm gold rim light. Make this character appealing, memorable and visually distinct. Fully clothed, tasteful adventure attire.",
+      "original": "assets/cards/c100.png",
+      "runtime": "assets/cards/c100.webp",
+      "thumbnail": "assets/thumbs/c100.webp"
+    },
+    {
+      "id": "i001",
+      "name": "빛바랜 장화",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 빛바랜 장화 (잡동사니). Design story: 한때 먼 길을 걸었던 장화. 구멍 사이로 오래된 여행의 먼지가 보인다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Humble worn material, simple charming object, a little whimsical. No people, no hands, no text.",
+      "original": "assets/cards/i001.png",
+      "runtime": "assets/cards/i001.webp",
+      "thumbnail": "assets/thumbs/i001.webp"
+    },
+    {
+      "id": "i002",
+      "name": "금 간 찻잔",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 금 간 찻잔 (잡동사니). Design story: 손잡이는 멀쩡하지만 차를 따르면 조금씩 샌다. 작은 화분으로 쓰면 딱 좋다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Humble worn material, simple charming object, a little whimsical. No people, no hands, no text.",
+      "original": "assets/cards/i002.png",
+      "runtime": "assets/cards/i002.webp",
+      "thumbnail": "assets/thumbs/i002.webp"
+    },
+    {
+      "id": "i003",
+      "name": "녹슨 열쇠",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 녹슨 열쇠 (잡동사니). Design story: 어느 문을 열던 열쇠였을까. 맞는 자물쇠를 찾는 일도 작은 모험이다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Humble worn material, simple charming object, a little whimsical. No people, no hands, no text.",
+      "original": "assets/cards/i003.png",
+      "runtime": "assets/cards/i003.webp",
+      "thumbnail": "assets/thumbs/i003.webp"
+    },
+    {
+      "id": "i004",
+      "name": "정체불명의 돌",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 정체불명의 돌 (잡동사니). Design story: 어쩐지 특별해 보여 챙겼지만, 지금까지는 그냥 돌이다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Humble worn material, simple charming object, a little whimsical. No people, no hands, no text.",
+      "original": "assets/cards/i004.png",
+      "runtime": "assets/cards/i004.webp",
+      "thumbnail": "assets/thumbs/i004.webp"
+    },
+    {
+      "id": "i005",
+      "name": "닳은 톱니바퀴",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 닳은 톱니바퀴 (잡동사니). Design story: 오래된 기계에서 빠진 작은 톱니바퀴. 돌리면 삐걱대는 소리가 난다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Humble worn material, simple charming object, a little whimsical. No people, no hands, no text.",
+      "original": "assets/cards/i005.png",
+      "runtime": "assets/cards/i005.webp",
+      "thumbnail": "assets/thumbs/i005.webp"
+    },
+    {
+      "id": "i006",
+      "name": "삐뚤어진 숟가락",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 삐뚤어진 숟가락 (잡동사니). Design story: 누군가 마법 연습을 했던 흔적. 수프를 떠먹기에는 조금 불편하다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Humble worn material, simple charming object, a little whimsical. No people, no hands, no text.",
+      "original": "assets/cards/i006.png",
+      "runtime": "assets/cards/i006.webp",
+      "thumbnail": "assets/thumbs/i006.webp"
+    },
+    {
+      "id": "i007",
+      "name": "빈 물약병",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 빈 물약병 (잡동사니). Design story: 마개를 열면 희미한 허브 향이 난다. 새 물약을 담을 날을 기다린다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Humble worn material, simple charming object, a little whimsical. No people, no hands, no text.",
+      "original": "assets/cards/i007.png",
+      "runtime": "assets/cards/i007.webp",
+      "thumbnail": "assets/thumbs/i007.webp"
+    },
+    {
+      "id": "i008",
+      "name": "해진 지도",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 해진 지도 (잡동사니). Design story: 중요한 부분이 찢어진 보물 지도. 남아 있는 곳은 이미 지나온 길뿐이다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Humble worn material, simple charming object, a little whimsical. No people, no hands, no text.",
+      "original": "assets/cards/i008.png",
+      "runtime": "assets/cards/i008.webp",
+      "thumbnail": "assets/thumbs/i008.webp"
+    },
+    {
+      "id": "i009",
+      "name": "외짝 장갑",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 외짝 장갑 (잡동사니). Design story: 오른손 장갑 하나. 왼손 장갑도 어딘가에서 주인을 기다리고 있을 것이다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Humble worn material, simple charming object, a little whimsical. No people, no hands, no text.",
+      "original": "assets/cards/i009.png",
+      "runtime": "assets/cards/i009.webp",
+      "thumbnail": "assets/thumbs/i009.webp"
+    },
+    {
+      "id": "i010",
+      "name": "낡은 깃펜",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 낡은 깃펜 (잡동사니). Design story: 수많은 편지를 썼던 깃펜. 마지막으로 적은 문장은 고맙다는 말이었다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Humble worn material, simple charming object, a little whimsical. No people, no hands, no text.",
+      "original": "assets/cards/i010.png",
+      "runtime": "assets/cards/i010.webp",
+      "thumbnail": "assets/thumbs/i010.webp"
+    },
+    {
+      "id": "i011",
+      "name": "여행자의 빵",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 여행자의 빵 (일반 아이템). Design story: 겉은 바삭하고 속은 든든하다. 모험의 시작에는 언제나 빵 한 덩이가 필요하다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Useful charming everyday adventurer item. No people, no hands, no text.",
+      "original": "assets/cards/i011.png",
+      "runtime": "assets/cards/i011.webp",
+      "thumbnail": "assets/thumbs/i011.webp"
+    },
+    {
+      "id": "i012",
+      "name": "붉은 사과",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 붉은 사과 (일반 아이템). Design story: 숲 어귀 과수원에서 따온 사과. 한 입 베어 물면 기분 좋은 단맛이 퍼진다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Useful charming everyday adventurer item. No people, no hands, no text.",
+      "original": "assets/cards/i012.png",
+      "runtime": "assets/cards/i012.webp",
+      "thumbnail": "assets/thumbs/i012.webp"
+    },
+    {
+      "id": "i013",
+      "name": "작은 회복 물약",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 작은 회복 물약 (일반 아이템). Design story: 견습 연금술사가 정성껏 만든 물약. 딸기 향이 나지만 조금 씁쓸하다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Useful charming everyday adventurer item. No people, no hands, no text.",
+      "original": "assets/cards/i013.png",
+      "runtime": "assets/cards/i013.webp",
+      "thumbnail": "assets/thumbs/i013.webp"
+    },
+    {
+      "id": "i014",
+      "name": "튼튼한 밧줄",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 튼튼한 밧줄 (일반 아이템). Design story: 절벽을 오르거나 짐을 묶을 때 유용하다. 모험가의 배낭에서 빠질 수 없는 물건. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Useful charming everyday adventurer item. No people, no hands, no text.",
+      "original": "assets/cards/i014.png",
+      "runtime": "assets/cards/i014.webp",
+      "thumbnail": "assets/thumbs/i014.webp"
+    },
+    {
+      "id": "i015",
+      "name": "철제 톱니바퀴",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 철제 톱니바퀴 (일반 아이템). Design story: 장인이 정교하게 깎아 만든 부품. 멈춰 있던 기계에 다시 움직임을 선물한다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Useful charming everyday adventurer item. No people, no hands, no text.",
+      "original": "assets/cards/i015.png",
+      "runtime": "assets/cards/i015.webp",
+      "thumbnail": "assets/thumbs/i015.webp"
+    },
+    {
+      "id": "i016",
+      "name": "참나무 지팡이",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 참나무 지팡이 (일반 아이템). Design story: 손에 착 감기는 소박한 지팡이. 마법보다 긴 산책에 더 잘 어울린다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Useful charming everyday adventurer item. No people, no hands, no text.",
+      "original": "assets/cards/i016.png",
+      "runtime": "assets/cards/i016.webp",
+      "thumbnail": "assets/thumbs/i016.webp"
+    },
+    {
+      "id": "i017",
+      "name": "가죽 동전 주머니",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 가죽 동전 주머니 (일반 아이템). Design story: 딸랑거리는 소리가 경쾌하다. 안에는 작은 은화 몇 닢이 들어 있다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Useful charming everyday adventurer item. No people, no hands, no text.",
+      "original": "assets/cards/i017.png",
+      "runtime": "assets/cards/i017.webp",
+      "thumbnail": "assets/thumbs/i017.webp"
+    },
+    {
+      "id": "i018",
+      "name": "모험가의 랜턴",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 모험가의 랜턴 (일반 아이템). Design story: 어두운 숲길을 밝혀 주는 작은 친구. 기름을 채우면 하룻밤을 든든히 지켜 준다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Useful charming everyday adventurer item. No people, no hands, no text.",
+      "original": "assets/cards/i018.png",
+      "runtime": "assets/cards/i018.webp",
+      "thumbnail": "assets/thumbs/i018.webp"
+    },
+    {
+      "id": "i019",
+      "name": "네잎클로버",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 네잎클로버 (일반 아이템). Design story: 평범한 풀밭에서 만난 작은 행운. 책 사이에 잘 말려 두고 싶어진다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Useful charming everyday adventurer item. No people, no hands, no text.",
+      "original": "assets/cards/i019.png",
+      "runtime": "assets/cards/i019.webp",
+      "thumbnail": "assets/thumbs/i019.webp"
+    },
+    {
+      "id": "i020",
+      "name": "나무 보물상자",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 나무 보물상자 (일반 아이템). Design story: 작지만 튼튼한 나무 상자. 뚜껑을 열기 전이 가장 두근거리는 순간이다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Useful charming everyday adventurer item. No people, no hands, no text.",
+      "original": "assets/cards/i020.png",
+      "runtime": "assets/cards/i020.webp",
+      "thumbnail": "assets/thumbs/i020.webp"
+    },
+    {
+      "id": "i021",
+      "name": "반짝이는 금괴",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 반짝이는 금괴 (귀중품). Design story: 햇빛 아래에서 묵직한 황금빛을 낸다. 상인들이 특히 반가워하는 물건이다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Precious finely made object with a subtle blue magic glow. No people, no hands, no text.",
+      "original": "assets/cards/i021.png",
+      "runtime": "assets/cards/i021.webp",
+      "thumbnail": "assets/thumbs/i021.webp"
+    },
+    {
+      "id": "i022",
+      "name": "푸른 마력석",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 푸른 마력석 (마법 재료). Design story: 맑은 푸른빛 속에 마력이 흐른다. 가까이 대면 낮은 울림이 느껴진다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Precious finely made object with a subtle blue magic glow. No people, no hands, no text.",
+      "original": "assets/cards/i022.png",
+      "runtime": "assets/cards/i022.webp",
+      "thumbnail": "assets/thumbs/i022.webp"
+    },
+    {
+      "id": "i023",
+      "name": "은빛 보물상자",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 은빛 보물상자 (보물). Design story: 은빛 문양으로 장식된 상자. 열쇠 구멍에서 신비한 빛이 새어 나온다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Precious finely made object with a subtle blue magic glow. No people, no hands, no text.",
+      "original": "assets/cards/i023.png",
+      "runtime": "assets/cards/i023.webp",
+      "thumbnail": "assets/thumbs/i023.webp"
+    },
+    {
+      "id": "i024",
+      "name": "마법의 지팡이",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 마법의 지팡이 (마법 장비). Design story: 수정 끝에 작은 별빛이 맺혀 있다. 올바른 주문을 만나면 더욱 밝아진다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Precious finely made object with a subtle blue magic glow. No people, no hands, no text.",
+      "original": "assets/cards/i024.png",
+      "runtime": "assets/cards/i024.webp",
+      "thumbnail": "assets/thumbs/i024.webp"
+    },
+    {
+      "id": "i025",
+      "name": "숲의 수호 부적",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 숲의 수호 부적 (장신구). Design story: 나뭇잎 모양으로 깎은 초록빛 부적. 길 잃은 여행자를 집으로 이끈다고 한다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Precious finely made object with a subtle blue magic glow. No people, no hands, no text.",
+      "original": "assets/cards/i025.png",
+      "runtime": "assets/cards/i025.webp",
+      "thumbnail": "assets/thumbs/i025.webp"
+    },
+    {
+      "id": "i026",
+      "name": "정령의 깃털",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 정령의 깃털 (마법 재료). Design story: 바닥에 내려놓아도 살짝 떠오른다. 손끝에서 부드러운 바람이 느껴진다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Precious finely made object with a subtle blue magic glow. No people, no hands, no text.",
+      "original": "assets/cards/i026.png",
+      "runtime": "assets/cards/i026.webp",
+      "thumbnail": "assets/thumbs/i026.webp"
+    },
+    {
+      "id": "i027",
+      "name": "별자리 나침반",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 별자리 나침반 (탐험 도구). Design story: 북쪽 대신 가장 밝은 별을 가리킨다. 구름 낀 밤에도 방향을 잃지 않는다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Precious finely made object with a subtle blue magic glow. No people, no hands, no text.",
+      "original": "assets/cards/i027.png",
+      "runtime": "assets/cards/i027.webp",
+      "thumbnail": "assets/thumbs/i027.webp"
+    },
+    {
+      "id": "i028",
+      "name": "왕실의 은반지",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 왕실의 은반지 (장신구). Design story: 작은 사자 문장이 새겨진 반지. 한때 충성스러운 기사에게 주어졌던 증표다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Precious finely made object with a subtle blue magic glow. No people, no hands, no text.",
+      "original": "assets/cards/i028.png",
+      "runtime": "assets/cards/i028.webp",
+      "thumbnail": "assets/thumbs/i028.webp"
+    },
+    {
+      "id": "i029",
+      "name": "바람의 활",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 바람의 활 (무기). Design story: 활시위를 당기면 산들바람이 모인다. 화살은 바람이 알려 준 길을 따라 날아간다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Precious finely made object with a subtle blue magic glow. No people, no hands, no text.",
+      "original": "assets/cards/i029.png",
+      "runtime": "assets/cards/i029.webp",
+      "thumbnail": "assets/thumbs/i029.webp"
+    },
+    {
+      "id": "i030",
+      "name": "고대의 동전",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 고대의 동전 (유물). Design story: 지금은 사라진 왕국의 문장이 새겨져 있다. 작은 동전 하나가 먼 역사를 품고 있다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Precious finely made object with a subtle blue magic glow. No people, no hands, no text.",
+      "original": "assets/cards/i030.png",
+      "runtime": "assets/cards/i030.webp",
+      "thumbnail": "assets/thumbs/i030.webp"
+    },
+    {
+      "id": "i031",
+      "name": "황금 보물상자",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 황금 보물상자 (보물). Design story: 화려한 황금 장식 사이로 빛이 넘친다. 뚜껑을 열면 오래 잠든 보물들이 눈을 뜬다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Elaborately crafted enchanted object with violet magical glow. No people, no hands, no text.",
+      "original": "assets/cards/i031.png",
+      "runtime": "assets/cards/i031.webp",
+      "thumbnail": "assets/thumbs/i031.webp"
+    },
+    {
+      "id": "i032",
+      "name": "달빛 수정구",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 달빛 수정구 (마법 장비). Design story: 둥근 수정 속에 작은 달이 떠 있다. 조용한 밤에는 달의 노래가 들린다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Elaborately crafted enchanted object with violet magical glow. No people, no hands, no text.",
+      "original": "assets/cards/i032.png",
+      "runtime": "assets/cards/i032.webp",
+      "thumbnail": "assets/thumbs/i032.webp"
+    },
+    {
+      "id": "i033",
+      "name": "불사조의 깃털",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 불사조의 깃털 (마법 재료). Design story: 손에 쥐면 따뜻한 온기가 전해진다. 작은 재에서도 새 희망이 피어난다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Elaborately crafted enchanted object with violet magical glow. No people, no hands, no text.",
+      "original": "assets/cards/i033.png",
+      "runtime": "assets/cards/i033.webp",
+      "thumbnail": "assets/thumbs/i033.webp"
+    },
+    {
+      "id": "i034",
+      "name": "마법의 태엽장치",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 마법의 태엽장치 (마법 장비). Design story: 태엽을 감으면 스스로 별자리를 그린다. 백 년 전 장인의 마지막 작품이다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Elaborately crafted enchanted object with violet magical glow. No people, no hands, no text.",
+      "original": "assets/cards/i034.png",
+      "runtime": "assets/cards/i034.webp",
+      "thumbnail": "assets/thumbs/i034.webp"
+    },
+    {
+      "id": "i035",
+      "name": "고대 마법서",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 고대 마법서 (마도서). Design story: 아무것도 적혀 있지 않은 책. 달빛에 펼치면 숨겨진 주문들이 떠오른다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Elaborately crafted enchanted object with violet magical glow. No people, no hands, no text.",
+      "original": "assets/cards/i035.png",
+      "runtime": "assets/cards/i035.webp",
+      "thumbnail": "assets/thumbs/i035.webp"
+    },
+    {
+      "id": "i036",
+      "name": "세계수의 씨앗",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 세계수의 씨앗 (마법 재료). Design story: 손톱만 한 씨앗 안에 숲 하나의 꿈이 잠들어 있다. 심을 곳을 신중히 골라야 한다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Elaborately crafted enchanted object with violet magical glow. No people, no hands, no text.",
+      "original": "assets/cards/i036.png",
+      "runtime": "assets/cards/i036.webp",
+      "thumbnail": "assets/thumbs/i036.webp"
+    },
+    {
+      "id": "i037",
+      "name": "시간의 모래시계",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 시간의 모래시계 (유물). Design story: 모래가 거꾸로 흐르는 신비한 시계. 즐거운 순간에는 조금 천천히 흐른다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Elaborately crafted enchanted object with violet magical glow. No people, no hands, no text.",
+      "original": "assets/cards/i037.png",
+      "runtime": "assets/cards/i037.webp",
+      "thumbnail": "assets/thumbs/i037.webp"
+    },
+    {
+      "id": "i038",
+      "name": "바다의 사파이어",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 바다의 사파이어 (보석). Design story: 깊은 바다의 색을 닮은 보석. 귀에 가까이 대면 잔잔한 파도 소리가 난다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Elaborately crafted enchanted object with violet magical glow. No people, no hands, no text.",
+      "original": "assets/cards/i038.png",
+      "runtime": "assets/cards/i038.webp",
+      "thumbnail": "assets/thumbs/i038.webp"
+    },
+    {
+      "id": "i039",
+      "name": "성기사의 방패",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 성기사의 방패 (방어구). Design story: 오래된 전투의 흔적이 남아 있다. 금빛 문장에는 지키겠다는 약속이 깃들어 있다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Elaborately crafted enchanted object with violet magical glow. No people, no hands, no text.",
+      "original": "assets/cards/i039.png",
+      "runtime": "assets/cards/i039.webp",
+      "thumbnail": "assets/thumbs/i039.webp"
+    },
+    {
+      "id": "i040",
+      "name": "요정의 하프",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 요정의 하프 (악기). Design story: 손대지 않아도 바람이 지나가면 울린다. 그 소리에 잠든 꽃들이 조용히 피어난다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Elaborately crafted enchanted object with violet magical glow. No people, no hands, no text.",
+      "original": "assets/cards/i040.png",
+      "runtime": "assets/cards/i040.webp",
+      "thumbnail": "assets/thumbs/i040.webp"
+    },
+    {
+      "id": "i041",
+      "name": "용의 심장석",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 용의 심장석 (전설 재료). Design story: 붉은 돌 안에서 불꽃이 심장처럼 뛴다. 고대 용이 남긴 마지막 선물이다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Legendary royal treasure with elegant gold radiance. No people, no hands, no text.",
+      "original": "assets/cards/i041.png",
+      "runtime": "assets/cards/i041.webp",
+      "thumbnail": "assets/thumbs/i041.webp"
+    },
+    {
+      "id": "i042",
+      "name": "태양왕의 왕관",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 태양왕의 왕관 (왕실 보물). Design story: 정오의 햇빛을 담아 만든 왕관. 바르게 다스리는 이의 머리 위에서만 빛난다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Legendary royal treasure with elegant gold radiance. No people, no hands, no text.",
+      "original": "assets/cards/i042.png",
+      "runtime": "assets/cards/i042.webp",
+      "thumbnail": "assets/thumbs/i042.webp"
+    },
+    {
+      "id": "i043",
+      "name": "영원의 성배",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 영원의 성배 (성물). Design story: 맑은 샘물이 마르지 않고 솟아난다. 지친 이에게 휴식과 새로운 용기를 준다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Legendary royal treasure with elegant gold radiance. No people, no hands, no text.",
+      "original": "assets/cards/i043.png",
+      "runtime": "assets/cards/i043.webp",
+      "thumbnail": "assets/thumbs/i043.webp"
+    },
+    {
+      "id": "i044",
+      "name": "별을 벤 검",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 별을 벤 검 (전설 무기). Design story: 별똥별의 심으로 벼려진 검. 칼날을 휘두르면 밤하늘 같은 잔상이 남는다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Legendary royal treasure with elegant gold radiance. No people, no hands, no text.",
+      "original": "assets/cards/i044.png",
+      "runtime": "assets/cards/i044.webp",
+      "thumbnail": "assets/thumbs/i044.webp"
+    },
+    {
+      "id": "i045",
+      "name": "차원의 열쇠",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 차원의 열쇠 (고대 유물). Design story: 아직 존재하지 않는 문의 열쇠. 가장 간절한 순간에 알맞은 문이 나타난다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Legendary royal treasure with elegant gold radiance. No people, no hands, no text.",
+      "original": "assets/cards/i045.png",
+      "runtime": "assets/cards/i045.webp",
+      "thumbnail": "assets/thumbs/i045.webp"
+    },
+    {
+      "id": "i046",
+      "name": "천상의 오르골",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 천상의 오르골 (마법 장비). Design story: 뚜껑을 열면 작은 별들이 춤춘다. 잊고 있던 행복한 기억을 노래로 들려준다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Legendary royal treasure with elegant gold radiance. No people, no hands, no text.",
+      "original": "assets/cards/i046.png",
+      "runtime": "assets/cards/i046.webp",
+      "thumbnail": "assets/thumbs/i046.webp"
+    },
+    {
+      "id": "i047",
+      "name": "운명의 주사위",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 운명의 주사위 (신화 유물). Design story: 여섯 면마다 다른 별자리가 빛난다. 굴리는 순간 작은 운명 하나가 새로 쓰인다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Spectacular mythical artifact with pearlescent rose-gold magic. No people, no hands, no text.",
+      "original": "assets/cards/i047.png",
+      "runtime": "assets/cards/i047.webp",
+      "thumbnail": "assets/thumbs/i047.webp"
+    },
+    {
+      "id": "i048",
+      "name": "태초의 용알",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 태초의 용알 (신화 보물). Design story: 무지갯빛 비늘이 빛나는 따뜻한 알. 안에서 들리는 작은 박동이 세상을 설레게 한다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Spectacular mythical artifact with pearlescent rose-gold magic. No people, no hands, no text.",
+      "original": "assets/cards/i048.png",
+      "runtime": "assets/cards/i048.webp",
+      "thumbnail": "assets/thumbs/i048.webp"
+    },
+    {
+      "id": "i049",
+      "name": "세계수의 보물함",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 세계수의 보물함 (신화 보물). Design story: 살아 있는 뿌리가 보물을 감싸고 있다. 숲이 선택한 이에게만 문을 열어 준다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Spectacular mythical artifact with pearlescent rose-gold magic. No people, no hands, no text.",
+      "original": "assets/cards/i049.png",
+      "runtime": "assets/cards/i049.webp",
+      "thumbnail": "assets/thumbs/i049.webp"
+    },
+    {
+      "id": "i050",
+      "name": "첫 번째 별조각",
+      "prompt": "High-quality 2D hand-painted cute and beautiful medieval fantasy anime mobile card game illustration. Consistent elegant cel-shading, clean expressive linework, luminous eyes, delicate soft painted texture, polished illustrated storybook style, charming heroic proportions, absolutely not pixel art, not 3D, not photorealism. Portrait canvas 1024x1536, crisp HD detail. Full bleed artwork only, no frame, no typography, no letters, no watermark, no UI. Single centered medieval fantasy game inventory collectible: 첫 번째 별조각 (신화 유물). Design story: 밤하늘이 처음 빛나던 순간의 파편. 손에 쥐면 아직 만나지 못한 인연이 떠오른다. The item is large, beautiful, clearly readable, shown completely in a three-quarter view, filling 65 percent of the portrait with generous space around it. Background is a softly painted dark emerald-teal magical forest bokeh, softly lit round stone pedestal and a few tiny particles. Spectacular mythical artifact with pearlescent rose-gold magic. No people, no hands, no text.",
+      "original": "assets/cards/i050.png",
+      "runtime": "assets/cards/i050.webp",
+      "thumbnail": "assets/thumbs/i050.webp"
+    }
+  ]
+}

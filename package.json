@@ -1,0 +1,16 @@
+{
+  "name": "taptap-gacha",
+  "version": "1.1.0",
+  "private": true,
+  "description": "탭탭가챠 — 중세 판타지 카드 수집 게임",
+  "scripts": {
+    "start": "node scripts/serve.cjs",
+    "check": "node --check js/catalog.js && node --check js/game.js && node --check sw.js && node --test tests/game.test.cjs",
+    "build": "node scripts/build.cjs",
+    "verify-art": "node scripts/verify-art.cjs",
+    "optimize-art": "node scripts/optimize-art.cjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}

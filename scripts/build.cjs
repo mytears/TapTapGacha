@@ -1,0 +1,12 @@
+const fs=require('node:fs/promises');
+const path=require('node:path');
+const {CARDS}=require('../js/catalog.js');
+const root=path.resolve(__dirname,'..');
+const out=path.join(root,'dist');
+const files=['index.html','styles.css','compact.css','js/catalog.js','js/game.js','sw.js','manifest.webmanifest','assets/emblem.svg','assets/icon-192.png','assets/icon-512.png','assets/forest.webp',...CARDS.flatMap(c=>[`assets/cards/${c.id}.webp`,`assets/thumbs/${c.id}.webp`])];
+(async()=>{
+  for(const file of files){await fs.access(path.join(root,file));}
+  for(const file of files){const dest=path.join(out,file);await fs.mkdir(path.dirname(dest),{recursive:true});await fs.copyFile(path.join(root,file),dest);}
+  const total=(await Promise.all(files.map(f=>fs.stat(path.join(out,f))))).reduce((sum,s)=>sum+s.size,0);
+  console.log(`Built ${files.length} files (${(total/1024/1024).toFixed(1)} MB). Open dist/index.html or serve dist/ with any static server.`);
+})().catch(error=>{console.error('Build failed:',error.message);process.exitCode=1;});
