@@ -937,7 +937,409 @@
     "edition": "오래된 인연"
   }
 ];
-  const CARDS = [...characters,...expandedCharacters,...items];
+  const youngElves = [
+  {
+    "id": "c151",
+    "name": "세리온",
+    "title": "아침 이슬의 길잡이",
+    "description": "길을 잃은 여행자에게 먼저 손을 내미는 청년 엘프. 풀잎에 맺힌 이슬의 흐름을 읽어 가장 안전한 숲길을 찾아낸다.",
+    "gender": "남성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 112,
+    "apparentAge": 24,
+    "faction": "새잎의 숲",
+    "type": "character",
+    "rarity": "C",
+    "art": "assets/cards/c151.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c152",
+    "name": "라에른",
+    "title": "햇살의 궁수",
+    "description": "늘 웃고 있지만 활시위를 당길 때만큼은 바람도 숨을 죽인다. 그의 화살은 숲의 가지 하나 꺾지 않고 목표에 닿는다.",
+    "gender": "남성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 126,
+    "apparentAge": 25,
+    "faction": "햇살 감시대",
+    "type": "character",
+    "rarity": "N",
+    "art": "assets/cards/c152.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c153",
+    "name": "테리안",
+    "title": "푸른 강의 검객",
+    "description": "강물처럼 흐르는 검술을 익힌 유랑 검사. 결투가 끝나면 상대에게도 손수 끓인 차 한 잔을 건네는 여유가 있다.",
+    "gender": "남성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 164,
+    "apparentAge": 27,
+    "faction": "은물결 유랑단",
+    "type": "character",
+    "rarity": "R",
+    "art": "assets/cards/c153.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c154",
+    "name": "에일루",
+    "title": "별지도의 수습현자",
+    "description": "아직 지도에 없는 별을 찾는 것이 꿈인 젊은 마법사. 실패한 주문도 웃으며 기록하고 다음 밤에는 더 환한 빛을 불러낸다.",
+    "gender": "남성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 104,
+    "apparentAge": 23,
+    "faction": "별꽃 서고",
+    "type": "character",
+    "rarity": "E",
+    "art": "assets/cards/c154.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c155",
+    "name": "로엔실",
+    "title": "은빛 날개의 기사",
+    "description": "위험 앞에서는 가장 먼저 방패를 든다. 은빛 망토에 수놓인 작은 날개는 지켜야 할 이들의 희망을 뜻한다.",
+    "gender": "남성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 180,
+    "apparentAge": 28,
+    "faction": "은날개 기사단",
+    "type": "character",
+    "rarity": "SR",
+    "art": "assets/cards/c155.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c156",
+    "name": "피오렌",
+    "title": "꽃길의 전령",
+    "description": "온 숲의 소식을 가장 먼저 전하는 명랑한 전령. 급한 편지를 배달한 뒤에도 문 앞의 시든 꽃에 물을 주는 일을 잊지 않는다.",
+    "gender": "남성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 96,
+    "apparentAge": 22,
+    "faction": "새잎의 숲",
+    "type": "character",
+    "rarity": "C",
+    "art": "assets/cards/c156.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c157",
+    "name": "아슈린",
+    "title": "바람깃의 정찰자",
+    "description": "높은 가지 사이를 누구보다 가볍게 달린다. 무뚝뚝한 말투와 달리 동료가 넘어지면 가장 먼저 손을 뻗는 엘프다.",
+    "gender": "남성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 142,
+    "apparentAge": 26,
+    "faction": "햇살 감시대",
+    "type": "character",
+    "rarity": "N",
+    "art": "assets/cards/c157.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c158",
+    "name": "에스리안",
+    "title": "달무리의 류트",
+    "description": "달이 떠오르면 여행자의 지친 마음을 노래로 달랜다. 가장 아끼는 멜로디는 이름 없는 친구가 숲길에서 흥얼거리던 곡이다.",
+    "gender": "남성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 118,
+    "apparentAge": 24,
+    "faction": "은물결 유랑단",
+    "type": "character",
+    "rarity": "R",
+    "art": "assets/cards/c158.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c159",
+    "name": "칼렌디르",
+    "title": "장미창의 수호자",
+    "description": "궁정의 예법보다 약속을 지키는 일을 중요하게 여긴다. 축제의 장미를 창끝에 달고 어린 숲을 지키는 순찰에 나선다.",
+    "gender": "남성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 172,
+    "apparentAge": 29,
+    "faction": "은날개 기사단",
+    "type": "character",
+    "rarity": "E",
+    "art": "assets/cards/c159.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c160",
+    "name": "루미에르",
+    "title": "새벽 왕관의 왕자",
+    "description": "왕관보다 숲을 걷는 시간을 좋아하는 젊은 왕자. 처음 만난 이의 이름도 기억하며 모두가 함께 맞을 새벽을 꿈꾼다.",
+    "gender": "남성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 156,
+    "apparentAge": 26,
+    "faction": "새벽의 엘프 왕궁",
+    "type": "character",
+    "rarity": "SSR",
+    "art": "assets/cards/c160.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c161",
+    "name": "에릴리아",
+    "title": "봄꽃의 안내자",
+    "description": "꽃이 피는 순서로 계절의 길을 읽는 엘프. 처음 숲에 들어온 여행자에게 작은 화관과 따뜻한 환영을 건넨다.",
+    "gender": "여성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 108,
+    "apparentAge": 23,
+    "faction": "새잎의 숲",
+    "type": "character",
+    "rarity": "C",
+    "art": "assets/cards/c161.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c162",
+    "name": "시에나",
+    "title": "햇살잎의 궁수",
+    "description": "힘찬 웃음소리만큼 시원한 활솜씨를 자랑한다. 훈련이 끝나면 동료들에게 잘 익은 숲딸기를 나누어 준다.",
+    "gender": "여성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 132,
+    "apparentAge": 25,
+    "faction": "햇살 감시대",
+    "type": "character",
+    "rarity": "N",
+    "art": "assets/cards/c162.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c163",
+    "name": "멜리에",
+    "title": "반짝이는 약속",
+    "description": "작은 수정에 다정한 기억을 담는 마법 장신구 장인. 소중한 이에게 전할 선물을 만들 때는 평소보다 오래 미소 짓는다.",
+    "gender": "여성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 120,
+    "apparentAge": 24,
+    "faction": "별꽃 서고",
+    "type": "character",
+    "rarity": "R",
+    "art": "assets/cards/c163.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c164",
+    "name": "아르시에",
+    "title": "바람꽃의 검무사",
+    "description": "칼날이 그리는 선마다 꽃잎 같은 바람이 인다. 승부보다 아름다운 호흡을 아끼며 두려운 동료에게 첫걸음을 가르친다.",
+    "gender": "여성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 148,
+    "apparentAge": 26,
+    "faction": "은물결 유랑단",
+    "type": "character",
+    "rarity": "E",
+    "art": "assets/cards/c164.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c165",
+    "name": "벨루나",
+    "title": "별꽃의 치유사",
+    "description": "별빛이 내려앉은 꽃잎으로 상처를 감싸는 치유사. 아픔이 가실 때까지 손을 놓지 않는 다정함이 가장 강한 마법이다.",
+    "gender": "여성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 138,
+    "apparentAge": 25,
+    "faction": "별꽃 서고",
+    "type": "character",
+    "rarity": "SR",
+    "art": "assets/cards/c165.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c166",
+    "name": "니엘라",
+    "title": "숲딸기의 연금술사",
+    "description": "숲딸기 향이 나는 물약을 만드는 호기심 많은 엘프. 새 조합을 떠올릴 때마다 귀끝이 살짝 올라가는 버릇이 있다.",
+    "gender": "여성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 98,
+    "apparentAge": 22,
+    "faction": "새잎의 숲",
+    "type": "character",
+    "rarity": "C",
+    "art": "assets/cards/c166.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c167",
+    "name": "로아린",
+    "title": "반달의 정찰자",
+    "description": "가장 조용한 발걸음으로 길을 살피는 정찰자. 장난기 어린 눈빛 뒤에는 동료를 끝까지 지키려는 단단한 마음이 있다.",
+    "gender": "여성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 160,
+    "apparentAge": 27,
+    "faction": "햇살 감시대",
+    "type": "character",
+    "rarity": "N",
+    "art": "assets/cards/c167.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c168",
+    "name": "이브리아",
+    "title": "물빛 하프의 연주자",
+    "description": "고요한 호수의 물결을 선율로 옮기는 연주자. 그녀의 곡을 듣고 있으면 긴 여행에서 잊었던 기쁜 기억이 떠오른다.",
+    "gender": "여성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 116,
+    "apparentAge": 24,
+    "faction": "은물결 유랑단",
+    "type": "character",
+    "rarity": "R",
+    "art": "assets/cards/c168.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c169",
+    "name": "세이렌느",
+    "title": "황금잎의 여기사",
+    "description": "숲의 문을 지키는 당당한 젊은 기사. 눈부신 검술과 달리 일상에서는 수줍은 미소로 감사 인사를 대신한다.",
+    "gender": "여성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 174,
+    "apparentAge": 28,
+    "faction": "은날개 기사단",
+    "type": "character",
+    "rarity": "E",
+    "art": "assets/cards/c169.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  },
+  {
+    "id": "c170",
+    "name": "아엘리시아",
+    "title": "새봄 왕관의 공주",
+    "description": "새로 돋는 잎마다 소원을 담는 젊은 엘프 공주. 오래된 숲과 새로운 친구가 함께 웃을 수 있는 왕국을 만들어 간다.",
+    "gender": "여성",
+    "race": "엘프",
+    "ageGroup": "청년",
+    "age": 144,
+    "apparentAge": 25,
+    "faction": "새벽의 엘프 왕궁",
+    "type": "character",
+    "rarity": "SSR",
+    "art": "assets/cards/c170.webp",
+    "edition": "새봄의 엘프",
+    "tags": [
+      "젊은 엘프",
+      "청년 엘프"
+    ]
+  }
+];
+  const CARDS = [...characters,...expandedCharacters,...youngElves,...items];
   const BY_ID = Object.fromEntries(CARDS.map(card=>[card.id,card]));
   const random = () => { if(root.crypto?.getRandomValues) { const x=new Uint32Array(1); root.crypto.getRandomValues(x); return x[0]/4294967296; } return Math.random(); };
   function drawCard(rng=random) {

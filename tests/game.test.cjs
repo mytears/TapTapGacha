@@ -1,14 +1,14 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
 const {CARDS,RARITIES,drawCard,drawTen}=require('../js/catalog.js');
-test('200 unique cards, 150 characters with 75 men and 75 women, 50 items',()=>{
-  assert.equal(CARDS.length,200);assert.equal(new Set(CARDS.map(c=>c.id)).size,200);
-  assert.equal(CARDS.filter(c=>c.type==='character').length,150);
+test('220 unique cards, 170 characters with 85 men and 85 women, 50 items',()=>{
+  assert.equal(CARDS.length,220);assert.equal(new Set(CARDS.map(c=>c.id)).size,220);
+  assert.equal(CARDS.filter(c=>c.type==='character').length,170);
   assert.equal(CARDS.filter(c=>c.type==='item').length,50);
-  assert.equal(CARDS.filter(c=>c.gender==='남성').length,75);
-  assert.equal(CARDS.filter(c=>c.gender==='여성').length,75);
-  assert.equal(new Set(CARDS.map(c=>c.name)).size,200);
-  assert.equal(new Set(CARDS.map(c=>c.art)).size,200);
+  assert.equal(CARDS.filter(c=>c.gender==='남성').length,85);
+  assert.equal(CARDS.filter(c=>c.gender==='여성').length,85);
+  assert.equal(new Set(CARDS.map(c=>c.name)).size,220);
+  assert.equal(new Set(CARDS.map(c=>c.art)).size,220);
   for(const c of CARDS){assert.ok(c.name&&c.title&&c.description.length>20&&c.art);assert.ok(RARITIES.some(r=>r.id===c.rarity));}
 });
 test('expansion adds 15 mature humans, 15 elderly humans and 20 elves',()=>{
@@ -22,8 +22,17 @@ test('expansion adds 15 mature humans, 15 elderly humans and 20 elves',()=>{
   assert.equal(additions.filter(c=>c.race==='엘프'&&c.ageGroup==='노년').length,8);
   for(let i=101;i<=150;i++)assert.ok(additions.some(c=>c.id===`c${i}`));
 });
-test('original card identifiers remain available for version-1 saves',()=>{
-  for(let i=1;i<=100;i++)assert.ok(CARDS.some(c=>c.id===`c${String(i).padStart(3,'0')}`));
+test('spring expansion adds exactly 10 young adult male and 10 young adult female elves',()=>{
+  const additions=CARDS.filter(c=>c.edition==='새봄의 엘프');
+  assert.equal(additions.length,20);
+  assert.equal(additions.filter(c=>c.gender==='남성').length,10);
+  assert.equal(additions.filter(c=>c.gender==='여성').length,10);
+  assert.ok(additions.every(c=>c.race==='엘프'&&c.ageGroup==='청년'&&c.apparentAge>=22&&c.apparentAge<=29));
+  assert.ok(additions.every(c=>c.tags.includes('젊은 엘프')));
+  for(let i=151;i<=170;i++)assert.ok(additions.some(c=>c.id===`c${i}`));
+});
+test('existing card identifiers remain available for previous saves',()=>{
+  for(let i=1;i<=150;i++)assert.ok(CARDS.some(c=>c.id===`c${String(i).padStart(3,'0')}`));
   for(let i=1;i<=50;i++)assert.ok(CARDS.some(c=>c.id===`i${String(i).padStart(3,'0')}`));
 });
 test('declared rarity probabilities sum to 100 and boundary draws match',()=>{
