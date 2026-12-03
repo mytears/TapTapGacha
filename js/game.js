@@ -3,20 +3,12 @@
   const {CARDS,BY_ID,RARITIES,PROFESSIONS,drawSummon}=GachaCatalog;
   const CHARACTER_COUNT=CARDS.filter(c=>c.type==='character').length;
   const ITEM_COUNT=CARDS.filter(c=>c.type==='item').length;
-  const shuffledCards=[...CARDS];
-  let shuffleSeed=0x7ce1a943;
-  for(let index=shuffledCards.length-1;index>0;index--){
-    shuffleSeed=(Math.imul(shuffleSeed,1664525)+1013904223)>>>0;
-    const swapIndex=shuffleSeed%(index+1);
-    [shuffledCards[index],shuffledCards[swapIndex]]=[shuffledCards[swapIndex],shuffledCards[index]];
-  }
-  const displayOrder=Object.fromEntries(shuffledCards.map((card,index)=>[card.id,index]));
   const $=id=>document.getElementById(id);
   const icon=name=>`<svg aria-hidden="true"><use href="#icon-${name}"></use></svg>`;
   const tier=id=>RARITIES.find(r=>r.id===id);
   const rank=id=>RARITIES.findIndex(r=>r.id===id);
   const STORAGE='taptap-gacha-v1';
-  const fresh=()=>({version:1,owned:{},favorites:[],total:0,draws:0,pending:null,sound:false,reduced:false});
+  const fresh=()=>({version:1,owned:{},favorites:[],total:0,draws:0,cardsSinceHigh:0,pending:null,sound:false,reduced:false});
   let saveWarning='';
   function sanitize(value) {
     if(!value || value.version!==1 || !value.owned || typeof value.owned!=='object' || Array.isArray(value.owned)) throw new Error('지원하지 않는 저장 파일입니다.');
@@ -27,6 +19,8 @@
     }
     next.total=Object.values(next.owned).reduce((sum,e)=>sum+e.count,0);
     next.draws=Math.floor(next.total/10);
+    // Older saves have no ordered draw history, so start the new guarantee at zero.
+    next.cardsSinceHigh=Number.isSafeInteger(value.cardsSinceHigh)&&value.cardsSinceHigh>=0&&value.cardsSinceHigh<100?value.cardsSinceHigh:0;
     next.favorites=Array.isArray(value.favorites)?[...new Set(value.favorites.filter(id=>BY_ID[id] && next.owned[id]))]:[];
     next.sound=value.sound===true; next.reduced=value.reduced===true;
     if(Array.isArray(value.pending) && value.pending.length===10 && value.pending.every(e=>e && BY_ID[e.id] && next.owned[e.id])) {
@@ -36,10 +30,10 @@
   }
   function load() {
     try {const raw=localStorage.getItem(STORAGE);return raw?sanitize(JSON.parse(raw)):fresh();}
-    catch(error) {saveWarning='저장 기록을 읽지 못했습니다. 백업 파일이 있다면 설정에서 불러와 주세요.';return fresh();}
+    catch(error) {saveWarning='저장 기록을 읽지 못했습니다. 현재 브라우저의 저장 공간을 확인해 주세요.';return fresh();}
   }
   let state=load();
-  let view='summon', collectionMode='inventory',typeFilter='all',rarityFilter='all',sort='shuffle',search='';
+  let view='summon', collectionMode='inventory',typeFilter='all',rarityFilter='all',sort='rarity',search='';
   let busy=false,unread=0,toastTimer,detailTimer,detailReady=true,detailCard=null,audioContext;
   let storageFailed=false;
   let dealSequence=0,dealAnimations=[];
@@ -47,7 +41,7 @@
   const motionReduced=()=>state.reduced||matchMedia('(prefers-reduced-motion: reduce)').matches;
   function persist() {
     try {localStorage.setItem(STORAGE,JSON.stringify(state));storageFailed=false;return true;}
-    catch {storageFailed=true;toast('저장 공간에 접근할 수 없습니다. 설정에서 기록을 백업해 주세요.');return false;}
+    catch {storageFailed=true;toast('저장 공간에 접근할 수 없습니다. 현재 기록은 이 화면을 닫기 전까지만 유지됩니다.');return false;}
   }
   function toast(message) {clearTimeout(toastTimer);$('toast').textContent=message;$('toast').classList.add('visible');toastTimer=setTimeout(()=>$('toast').classList.remove('visible'),4200);}
   function sound(kind='tap',rarity='N') {
@@ -94,14 +88,13 @@
   }
   function updateCounts(){
     const unique=Object.keys(state.owned).length;
-    $('ownedCount').textContent=unique;
-    $('bonusProgress').textContent=`SR 확정까지 ${100-state.draws*10%100}장 · 100장마다 10장 중 SR 1장 확정`;
+    $('totalDrawCount').textContent=state.total.toLocaleString('ko-KR');
+    $('bonusProgress').textContent=`SR 확정까지 ${100-state.cardsSinceHigh}장 · SR·SSR 획득 시 초기화`;
     $('progressText').textContent=`수집한 카드 ${unique} / ${CARDS.length}`;
-    $('totalCardCount').textContent=`/ ${CARDS.length}`;
     $('progressFill').style.width=`${unique/CARDS.length*100}%`;
     $('totalCopies').textContent=`누적 획득 ${state.total.toLocaleString('ko-KR')}장`;
     $('inventoryBadge').hidden=!unread;$('inventoryBadge').textContent=unread>99?'99+':unread;
-    $('drawView').querySelector('.draw-autosave').innerHTML=icon(storageFailed?'cards':'check')+(storageFailed?'메모리에 보관 중 · 백업 권장':'획득 즉시 자동 저장');
+    $('drawView').querySelector('.draw-autosave').innerHTML=icon(storageFailed?'cards':'check')+(storageFailed?'메모리에만 보관 중':'획득 즉시 자동 저장');
   }
   function cardFace(card,{isNew=false,copies=false,locked=false,hd=false}={}){
     const r=tier(card.rarity);
@@ -134,7 +127,8 @@
     if(state.pending && !state.pending.every(e=>e.revealed)){showView('draw');renderDraw();return;}
     sound('summon');
     const now=Date.now();
-    const {cards,guaranteedIndex}=drawSummon(state.draws+1);
+    const {cards,guaranteedIndex,cardsSinceHigh}=drawSummon(state.cardsSinceHigh);
+    state.cardsSinceHigh=cardsSinceHigh;
     state.pending=cards.map((card,index)=>{
       const old=state.owned[card.id];const isNew=!old;
       state.owned[card.id]={count:(old?.count||0)+1,last:now,first:old?.first||now};
@@ -191,7 +185,7 @@
     const finished=revealed===total;
     $('revealCounter').textContent=`${revealed} / ${total} 공개`;
     $('drawTitle').textContent=finished?'새로운 인연을 만났습니다':'운명의 문이 열렸습니다';
-    $('drawHint').textContent=finished?'모든 카드가 인벤토리에 담겼어요. 카드를 눌러 자세히 살펴보세요.':state.pending?.some(e=>e.guaranteed)?'100장 소환 달성! 이번 10장에는 SR 확정 카드가 포함되어 있어요.':'카드를 탭해 새로운 인연을 만나보세요';
+    $('drawHint').textContent=finished?'모든 카드가 인벤토리에 담겼어요. 카드를 눌러 자세히 살펴보세요.':state.pending?.some(e=>e.guaranteed)?'SR·SSR 없이 100장에 도달해 SR 확정 카드가 포함되어 있어요.':'카드를 탭해 새로운 인연을 만나보세요';
     $('revealAllButton').hidden=finished;$('drawDoneButton').hidden=!finished;$('drawAgainButton').hidden=!finished;
     $('drawDoneButton').disabled=busy;$('drawAgainButton').disabled=busy;
   }
@@ -228,6 +222,7 @@
     $('detailContent').innerHTML=`<div class="detail-layout" style="--rarity:${r.color}"><div class="detail-card-wrap ${animate?'revealing':locked?'':'unveiled'} ${locked?'':'tier-glow-'+r.id}" style="--rarity:${r.color}"><div class="reveal-aura" aria-hidden="true"><i class="aura-ring"></i><i class="aura-ring outer"></i><i class="aura-stars"></i></div><div class="detail-shaker ${special?'is-charging':''}"><div class="detail-flipper ${animate?'':'still'}">${animate?cardBack():''}<div class="game-card tier-${r.id}${locked?' is-locked':''}" style="--rarity:${r.color}">${cardFace(card,{hd:true,locked})}</div></div></div></div><div class="detail-text ${animate?'pending':''}"><p class="detail-category">${card.type==='character'?card.faction:'TREASURES OF THE FOREST'}</p><span class="detail-rarity">${r.id} · ${r.name}</span><h2>${card.name}${isNew?'<span class="detail-new">NEW</span>':''}</h2><p class="detail-subtitle">${card.title}</p><p class="detail-description">${locked?'아직 만나지 못한 인연이에요. 소환으로 획득하면 온전한 모습과 이야기가 공개됩니다.':card.description}</p><div class="detail-meta"><span>${card.type==='character'?card.gender:card.category}</span><span>${owned?`보유 ${owned.count.toLocaleString('ko-KR')}장`:'아직 발견하지 못했어요'}</span></div><div class="detail-actions"><button class="gold-button" id="detailContinue" ${animate?'disabled':''}>닫기</button>${owned?`<button class="favorite-button" id="favoriteButton" aria-label="${favorite?'즐겨찾기 해제':'즐겨찾기 추가'}" aria-pressed="${favorite}">${favorite?'♥':'♡'}</button>`:''}</div></div></div>`;
     $('revealParticles').innerHTML='';
     $('detailDialog').showModal();
+    if(!animate&&!locked&&r.id==='E'&&!motionReduced())particles(r,true);
     if(animate){
       if(special){$('detailContent').querySelector('.detail-card-wrap').classList.add('charging');sound('charge',r.id);}
       detailTimer=setTimeout(()=>{
@@ -244,27 +239,29 @@
       },motionReduced()?20:special?(r.id==='SSR'?1250:900):250);
     }
   }
-  function particles(r){
+  function particles(r,repeat=false){
     const count=r.id==='SSR'?144:r.id==='SR'?96:48;
     const wrap=$('detailContent').querySelector('.detail-card-wrap').getBoundingClientRect(),dialog=$('detailDialog').getBoundingClientRect();
-    $('revealParticles').innerHTML=Array.from({length:count},(_,i)=>{const angle=i/count*Math.PI*2,dist=100+Math.random()*300,color=r.id==='SSR'?['#ffe8a9','#ffb3e4','#b9dfff','#ffffff'][i%4]:r.color;return `<i class="particle ${i%3===0?'sparkle':''}" style="left:${wrap.left+wrap.width/2-dialog.left}px;top:${wrap.top+wrap.height/2-dialog.top}px;--rarity:${color};--x:${Math.cos(angle)*dist}px;--y:${Math.sin(angle)*dist}px;animation-duration:${1.7+Math.random()*.8}s;animation-delay:${i%3*.22+Math.random()*.18}s"></i>`;}).join('');
+    $('revealParticles').innerHTML=Array.from({length:count},(_,i)=>{const angle=i/count*Math.PI*2,dist=100+Math.random()*300,color=r.id==='SSR'?['#ffe8a9','#ffb3e4','#b9dfff','#ffffff'][i%4]:r.color;return `<i class="particle ${i%3===0?'sparkle':''}${repeat?' ambient':''}" style="left:${wrap.left+wrap.width/2-dialog.left}px;top:${wrap.top+wrap.height/2-dialog.top}px;--rarity:${color};--x:${Math.cos(angle)*dist}px;--y:${Math.sin(angle)*dist}px;animation-duration:${1.7+Math.random()*.8}s;animation-delay:${i%3*.22+Math.random()*.18}s"></i>`;}).join('');
   }
   function closeDetail(){clearTimeout(detailTimer);$('detailDialog').close();$('revealParticles').innerHTML='';detailReady=true;}
   function renderCollection(){
     const codex=collectionMode==='codex';
     $('collectionEyebrow').textContent=codex?'EVERY STORY HAS A PLACE':'YOUR LITTLE TREASURES';
     $('collectionTitle').textContent=codex?'숲의 카드 도감':'나의 인벤토리';
-    $('collectionSubtitle').textContent=codex?`${CHARACTER_COUNT}명의 동료와 ${ITEM_COUNT}가지 보물. 찬란한 인연 50종이 찾아왔어요.`:'숲에서 만난 모든 인연을 이곳에.';
+    $('collectionSubtitle').textContent=codex?`${CHARACTER_COUNT}명의 동료와 ${ITEM_COUNT}가지 보물.`:'숲에서 만난 모든 인연을 이곳에.';
+    const available=codex?CARDS:CARDS.filter(card=>state.owned[card.id]);
+    $('characterTypeCount').textContent=`${available.filter(card=>card.type==='character').length}종`;
+    $('itemTypeCount').textContent=`${available.filter(card=>card.type==='item').length}종`;
     $('rarityFilters').innerHTML=`<button class="rarity-chip ${rarityFilter==='all'?'active':''}" data-rarity="all">전체 등급</button>`+RARITIES.map(r=>`<button class="rarity-chip ${rarityFilter===r.id?'active':''}" data-rarity="${r.id}" style="--rarity:${r.color}"><i class="rarity-dot"></i>${r.id} <span>${r.name}</span></button>`).join('');
     document.querySelectorAll('[data-type]').forEach(b=>b.classList.toggle('active',b.dataset.type===typeFilter));
     let list=CARDS.filter(c=>(codex||state.owned[c.id])&&(typeFilter==='all'||(typeFilter==='favorite'?state.favorites.includes(c.id):c.type===typeFilter))&&(rarityFilter==='all'||c.rarity===rarityFilter)&&(!search||`${c.name} ${c.title} ${PROFESSIONS[c.profession]?.name||''} ${c.faction} ${c.description} ${c.race||""} ${c.ageGroup||""} ${c.edition||""} ${(c.tags||[]).join(" ")}`.toLowerCase().includes(search)));
     list.sort((a,b)=>{
-      const shuffled=displayOrder[a.id]-displayOrder[b.id];
-      if(sort==='shuffle')return shuffled;
+      const order=a.id.localeCompare(b.id);
       if(sort==='name')return a.name.localeCompare(b.name,'ko');
-      if(sort==='recent')return (state.owned[b.id]?.last||0)-(state.owned[a.id]?.last||0)||shuffled;
-      if(sort==='count')return (state.owned[b.id]?.count||0)-(state.owned[a.id]?.count||0)||rank(b.rarity)-rank(a.rarity)||shuffled;
-      return rank(b.rarity)-rank(a.rarity)||shuffled;
+      if(sort==='recent')return (state.owned[b.id]?.last||0)-(state.owned[a.id]?.last||0)||order;
+      if(sort==='count')return (state.owned[b.id]?.count||0)-(state.owned[a.id]?.count||0)||rank(b.rarity)-rank(a.rarity)||order;
+      return rank(b.rarity)-rank(a.rarity)||order;
     });
     $('collectionGrid').innerHTML=list.map(c=>`<button class="game-card tier-${c.rarity} ${!state.owned[c.id]?'is-locked':''}" style="--rarity:${tier(c.rarity).color}" data-card="${c.id}" aria-label="${tier(c.rarity).name} ${c.name}, ${state.owned[c.id]?`보유 ${state.owned[c.id].count}장`:'미발견'}">${cardFace(c,{copies:!!state.owned[c.id],locked:!state.owned[c.id]})}</button>`).join('');
     $('collectionGrid').hidden=!list.length;$('emptyState').hidden=!!list.length;
@@ -274,33 +271,15 @@
     $('filteredCount').textContent=`${list.length}개의 카드`;updateCounts();
   }
   function ratesTable(){
-    return `<table class="rates-table"><thead><tr><th scope="col">등급</th><th scope="col">종류</th><th scope="col">획득 확률</th></tr></thead><tbody>${RARITIES.map(r=>`<tr><td><span class="rarity-badge" style="--rarity:${r.color}">${r.id}</span> ${r.name}</td><td>${CARDS.filter(c=>c.rarity===r.id).length}종</td><td>${r.probability.toFixed(1)}%</td></tr>`).join('')}</tbody></table><p class="rates-note">위 확률은 기본 추첨 확률입니다. 누적 100장마다(10회 소환 10번) 해당 10장 중 낮은 등급 한 장이 SR로 확정됩니다. 자연 추첨 SR은 유지되며, 모두 SR인 경우에는 10장 모두 유지됩니다. 총 획득 수는 항상 10장입니다. 같은 등급 안의 카드는 동일 확률입니다.</p>`;
+    return `<table class="rates-table"><thead><tr><th scope="col">등급</th><th scope="col">종류</th><th scope="col">획득 확률</th></tr></thead><tbody>${RARITIES.map(r=>`<tr><td><span class="rarity-badge" style="--rarity:${r.color}">${r.id}</span> ${r.name}</td><td>${CARDS.filter(c=>c.rarity===r.id).length}종</td><td>${r.probability}%</td></tr>`).join('')}</tbody></table><p class="rates-note">위 확률은 기본 추첨 확률입니다. SR·SSR 없이 100장을 연속으로 뽑으면 100번째 카드가 SR로 확정됩니다. SR·SSR을 획득하면 확정까지의 진행도가 즉시 초기화됩니다. 일반 추첨으로 나온 SR·SSR에는 확정 표시가 붙지 않습니다. 총 획득 수는 항상 10장이며, 같은 등급 안의 카드는 동일 확률입니다.</p>`;
   }
   function showRates(){
-    sound();$('infoContent').innerHTML=`<p class="eyebrow">SUMMON PROBABILITIES</p><h2>소환 확률 안내</h2><p class="info-intro">카드 한 장마다 아래 확률로 등급이 결정됩니다.<br>기본 추첨 후, 100장마다 SR 확정이 적용됩니다.</p>${ratesTable()}`;
+    sound();$('infoContent').innerHTML=`<p class="eyebrow">SUMMON PROBABILITIES</p><h2>소환 확률 안내</h2><p class="info-intro">카드 한 장마다 아래 확률로 등급이 결정됩니다.<br>SR·SSR 없이 100장 연속 소환 시 SR 확정이 적용됩니다.</p>${ratesTable()}`;
     if(!$('infoDialog').open)$('infoDialog').showModal();
   }
   function showSettings(){
-    $('infoContent').innerHTML=`<p class="eyebrow">MAKE YOURSELF AT HOME</p><h2>숲의 작은 설정</h2><div class="settings-row"><span>효과음<small>소환과 카드 공개의 작은 선율</small></span><button id="settingSound" class="switch ${state.sound?'on':''}" aria-pressed="${state.sound}">${state.sound?'켜짐':'꺼짐'}</button></div><div class="settings-row"><span>움직임 줄이기<small>배경과 카드의 애니메이션을 줄여요</small></span><button id="settingMotion" class="switch ${state.reduced?'on':''}" aria-pressed="${state.reduced}">${state.reduced?'켜짐':'꺼짐'}</button></div><div class="settings-row"><span>나의 모험 기록<small>총 ${state.draws.toLocaleString('ko-KR')}번 소환 · ${state.total.toLocaleString('ko-KR')}장 획득</small></span><span>✧</span></div><section class="settings-rates" aria-labelledby="settingsRatesTitle"><h3 id="settingsRatesTitle">등급별 획득 확률</h3>${ratesTable()}</section><div class="backup-actions"><button id="exportButton" class="outline-button">기록 내보내기</button><button id="importButton" class="outline-button">기록 불러오기</button><input type="file" id="importFile" accept="application/json,.json" hidden></div><p class="settings-note">기록은 현재 브라우저에 저장됩니다. 기기를 바꾸거나 브라우저 데이터를 지우기 전 기록을 내보내 주세요. 불러오면 현재 기록을 백업 파일의 기록으로 교체합니다.<br>탭탭가챠 · HTML EDITION 1.2</p>`;
+    $('infoContent').innerHTML=`<p class="eyebrow">MAKE YOURSELF AT HOME</p><h2>숲의 작은 설정</h2><div class="settings-row"><span>효과음<small>소환과 카드 공개의 작은 선율</small></span><button id="settingSound" class="switch ${state.sound?'on':''}" aria-pressed="${state.sound}">${state.sound?'켜짐':'꺼짐'}</button></div><div class="settings-row"><span>움직임 줄이기<small>배경과 카드의 애니메이션을 줄여요</small></span><button id="settingMotion" class="switch ${state.reduced?'on':''}" aria-pressed="${state.reduced}">${state.reduced?'켜짐':'꺼짐'}</button></div><div class="settings-row"><span>나의 모험 기록<small>총 ${state.draws.toLocaleString('ko-KR')}번 소환 · ${state.total.toLocaleString('ko-KR')}장 획득</small></span><span>✧</span></div><section class="settings-rates" aria-labelledby="settingsRatesTitle"><h3 id="settingsRatesTitle">등급별 획득 확률</h3>${ratesTable()}</section><p class="settings-note">기록은 현재 브라우저에 자동 저장됩니다.<br>탭탭가챠 · HTML EDITION 1.2</p>`;
     if(!$('infoDialog').open)$('infoDialog').showModal();
-  }
-  function exportSave(){
-    const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');
-    a.href=url;a.download=`taptap-gacha-${new Date().toISOString().slice(0,10)}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('모험 기록을 파일로 내보냈습니다.');
-  }
-  async function importSave(file){
-    if(!file)return;
-    if(busy){toast('카드 연출이 끝난 뒤 기록을 불러와 주세요.');return;}
-    if(file.size>2*1024*1024){toast('저장 파일이 너무 큽니다. 탭탭가챠 백업 파일을 선택해 주세요.');return;}
-    try {
-      const next=sanitize(JSON.parse(await file.text()));
-      if(!confirm(`현재 기록을 백업 기록(카드 ${Object.keys(next.owned).length}종, ${next.total}장)으로 교체할까요?`))return;
-      state=next;unread=0;persist();updateSettingsUI();updateCounts();showSettings();
-      if(view==='inventory'||view==='codex')renderCollection();
-      if(view==='draw'){if(state.pending)renderDraw();else showView('summon');}
-      if(view==='summon')showView('summon');
-      toast('모험 기록을 불러왔습니다.');
-    } catch {toast('유효한 탭탭가챠 백업 파일이 아닙니다. 현재 기록은 유지됩니다.');}
   }
   async function fullscreen(){
     try{if(document.fullscreenElement)await document.exitFullscreen();else {await document.documentElement.requestFullscreen();try{await screen.orientation?.lock?.('landscape');}catch{}}}
@@ -332,10 +311,7 @@
   $('infoContent').addEventListener('click',e=>{
     if(e.target.closest('#settingSound')){state.sound=!state.sound;persist();updateSettingsUI();showSettings();sound();}
     if(e.target.closest('#settingMotion')){state.reduced=!state.reduced;persist();updateSettingsUI();showSettings();}
-    if(e.target.closest('#exportButton'))exportSave();
-    if(e.target.closest('#importButton'))$('importFile').click();
   });
-  $('infoContent').addEventListener('change',e=>{if(e.target.id==='importFile')importSave(e.target.files[0]);});
   [$('detailDialog'),$('infoDialog')].forEach(d=>{
     d.querySelector('[data-close]').addEventListener('click',()=>d.id==='detailDialog'?closeDetail():d.close());
     d.addEventListener('click',e=>{if(e.target===d){const box=d.getBoundingClientRect();if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)d.id==='detailDialog'?closeDetail():d.close();}});

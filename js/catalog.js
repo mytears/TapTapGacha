@@ -1,12 +1,12 @@
 (function (root) {
   'use strict';
   const RARITIES = [
-    { id:'C', name:'커먼', english:'COMMON', color:'#a9b4aa', probability:35, stars:1 },
-    { id:'N', name:'노멀', english:'NORMAL', color:'#88c897', probability:30, stars:2 },
-    { id:'R', name:'레어', english:'RARE', color:'#72bdf2', probability:20, stars:3 },
-    { id:'E', name:'에픽', english:'EPIC', color:'#c299ed', probability:10, stars:4 },
-    { id:'SR', name:'슈퍼레어', english:'SUPER RARE', color:'#f2c575', probability:4, stars:5 },
-    { id:'SSR', name:'슈퍼슈퍼레어', english:'SUPER SUPER RARE', color:'#ffb3ce', probability:1, stars:6 }
+    { id:'C', name:'커먼', english:'COMMON', color:'#a9b4aa', probability:39, stars:1 },
+    { id:'N', name:'노멀', english:'NORMAL', color:'#88c897', probability:33, stars:2 },
+    { id:'R', name:'레어', english:'RARE', color:'#72bdf2', probability:22, stars:3 },
+    { id:'E', name:'에픽', english:'EPIC', color:'#c299ed', probability:5, stars:4 },
+    { id:'SR', name:'슈퍼레어', english:'SUPER RARE', color:'#f2c575', probability:0.75, stars:5 },
+    { id:'SSR', name:'슈퍼슈퍼레어', english:'SUPER SUPER RARE', color:'#ffb3ce', probability:0.25, stars:6 }
   ];
   const factions = [
     ['새벽 기사단', [
@@ -2092,7 +2092,7 @@
     },
     {
       "id": "c205",
-      "name": "세드릭",
+      "name": "덱스터",
       "title": "달리는 마차의 수레 수리공",
       "gender": "남성",
       "race": "인간",
@@ -4240,22 +4240,23 @@
     return pool[Math.min(pool.length-1, Math.floor(rng()*pool.length))];
   }
   function drawTen(rng=random) { return Array.from({length:10},()=>drawCard(rng)); }
-  function drawSummon(drawNumber,rng=random) {
-    const cards=drawTen(rng);
+  function drawSummon(cardsSinceHigh=0,rng=random) {
+    const cards=[];
+    if(!Number.isSafeInteger(cardsSinceHigh)||cardsSinceHigh<0||cardsSinceHigh>=100)cardsSinceHigh=0;
     let guaranteedIndex=-1;
-    if(Number.isSafeInteger(drawNumber)&&drawNumber>0&&drawNumber%10===0){
-      // Keep natural SR results and upgrade the lowest non-SR result.
-      // If all ten are already SR, the guarantee is already satisfied.
-      const rank=id=>RARITIES.findIndex(r=>r.id===id);
-      cards.forEach((card,index)=>{
-        if(card.rarity!=='SR'&&(guaranteedIndex<0||rank(card.rarity)<rank(cards[guaranteedIndex].rarity)))guaranteedIndex=index;
-      });
-      if(guaranteedIndex>=0){
+    for(let index=0;index<10;index++){
+      let card=drawCard(rng);
+      if(card.rarity==='SR'||card.rarity==='SSR'){
+        cardsSinceHigh=0;
+      } else if(++cardsSinceHigh===100){
         const pool=CARDS.filter(card=>card.rarity==='SR');
-        cards[guaranteedIndex]=pool[Math.min(pool.length-1,Math.floor(rng()*pool.length))];
+        card=pool[Math.min(pool.length-1,Math.floor(rng()*pool.length))];
+        guaranteedIndex=index;
+        cardsSinceHigh=0;
       }
+      cards.push(card);
     }
-    return {cards,guaranteedIndex};
+    return {cards,guaranteedIndex,cardsSinceHigh};
   }
   const api={RARITIES,PROFESSIONS,CARDS,BY_ID,drawCard,drawTen,drawSummon};
   root.GachaCatalog=api;

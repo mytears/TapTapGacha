@@ -36,6 +36,7 @@ test('existing card identifiers remain available for previous saves',()=>{
   for(let i=1;i<=50;i++)assert.ok(CARDS.some(c=>c.id===`i${String(i).padStart(3,'0')}`));
 });
 test('declared rarity probabilities sum to 100 and boundary draws match',()=>{
+  assert.deepEqual(RARITIES.map(r=>r.probability),[39,33,22,5,.75,.25]);
   assert.equal(RARITIES.reduce((s,r)=>s+r.probability,0),100);
   let start=0;
   for(const r of RARITIES){for(const roll of [start/100,(start+r.probability-.000001)/100]){let index=0;const random=()=>index++===0?roll:0;assert.equal(drawCard(random).rarity,r.id);}start+=r.probability;}
@@ -64,30 +65,153 @@ test('every character has a valid profession with an available SVG icon',()=>{
   assert.ok(CARDS.filter(c=>c.type==='item').every(c=>!c.profession));
 });
 
-test('100th and 200th cards guarantee SR within exactly ten results',()=>{
-  for(const drawNumber of [10,20,30]){
-    const result=drawSummon(drawNumber,()=>0);
+test('100 consecutive low cards guarantee SR, restarting after every guarantee',()=>{
+  let cardsSinceHigh=0;
+  for(let summon=1;summon<=30;summon++){
+    const result=drawSummon(cardsSinceHigh,()=>0);
+    cardsSinceHigh=result.cardsSinceHigh;
     assert.equal(result.cards.length,10);
-    assert.equal(result.cards.filter(c=>c.rarity==='SR').length,1);
-    assert.equal(result.cards[result.guaranteedIndex].rarity,'SR');
-  }
-  for(const drawNumber of [1,9,11,19,21]){
-    const result=drawSummon(drawNumber,()=>0);
-    assert.equal(result.guaranteedIndex,-1);
-    assert.ok(result.cards.every(c=>c.rarity==='C'));
+    assert.equal(result.guaranteedIndex,summon%10===0?9:-1);
+    assert.equal(result.cards.filter(c=>c.rarity==='SR').length,summon%10===0?1:0);
+    assert.equal(cardsSinceHigh,(summon%10)*10);
   }
 });
 
-test('guarantee preserves natural SR and SSR and upgrades the lowest other card',()=>{
-  const rolls=[.96,0,.999,0,...Array(16).fill(0),0];
-  const result=drawSummon(10,()=>rolls.shift());
-  assert.equal(result.cards.length,10);
-  assert.equal(result.cards.filter(c=>c.rarity==='SR').length,2);
+test('natural SR and SSR reset progress and never receive a guarantee label, including at pity',()=>{
+  for(const roll of [.995,.999]){
+    for(const start of [0,90,99]){
+      const rolls=[roll,0,...Array(18).fill(0)];
+      const result=drawSummon(start,()=>rolls.shift());
+      assert.equal(result.cards[0].rarity,roll===.995?'SR':'SSR');
+      assert.equal(result.guaranteedIndex,-1);
+      assert.equal(result.cardsSinceHigh,9);
+      assert.ok(result.cards.slice(1).every(c=>c.rarity==='C'));
+    }
+  }
+});
+
+test('pity uses card order within a batch and counts cards following the guaranteed card',()=>{
+  for(const start of [91,95,99]){
+    const result=drawSummon(start,()=>0);
+    assert.equal(result.guaranteedIndex,99-start);
+    assert.equal(result.cardsSinceHigh,start-90);
+    assert.equal(result.cards[result.guaranteedIndex].rarity,'SR');
+  }
+  // Natural SSR after an earlier guarantee is preserved and resets progress again.
+  const rolls=[0,0,0,.999,0,...Array(16).fill(0)];
+  const result=drawSummon(99,()=>rolls.shift());
+  assert.equal(result.guaranteedIndex,0);
   assert.equal(result.cards[0].rarity,'SR');
   assert.equal(result.cards[1].rarity,'SSR');
-  assert.equal(result.guaranteedIndex,2);
-  const allSR=drawSummon(10,()=>.96);
-  assert.equal(allSR.cards.length,10);
-  assert.ok(allSR.cards.every(c=>c.rarity==='SR'));
-  assert.equal(allSR.guaranteedIndex,-1);
+  assert.equal(result.cardsSinceHigh,8);
+});
+
+test('natural high card in the middle postpones pity for another 100 cards',()=>{
+  const rolls=[...Array(8).fill(0),.995,0,...Array(10).fill(0)];
+  const first=drawSummon(90,()=>rolls.shift());
+  assert.equal(first.guaranteedIndex,-1);
+  assert.equal(first.cardsSinceHigh,5);
+  let progress=first.cardsSinceHigh;
+  for(let batch=0;batch<9;batch++){
+    const result=drawSummon(progress,()=>0);
+    assert.equal(result.guaranteedIndex,-1);
+    progress=result.cardsSinceHigh;
+  }
+  const last=drawSummon(progress,()=>0);
+  assert.equal(last.guaranteedIndex,4);
+  assert.equal(last.cardsSinceHigh,5);
+});
+
+test('all natural high cards stay unchanged without a guarantee',()=>{
+  for(const roll of [.995,.999]){
+    const result=drawSummon(99,()=>roll);
+    assert.equal(result.cards.length,10);
+    assert.ok(result.cards.every(c=>c.rarity===(roll===.995?'SR':'SSR')));
+    assert.equal(result.guaranteedIndex,-1);
+    assert.equal(result.cardsSinceHigh,0);
+  }
+});
+
+// Run the game entry point with its real HTML IDs and event handlers.
+function bootGame(saved,roll=0){
+  const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+  const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
+  const element=()=>({
+    textContent:'',innerHTML:'',style:{},dataset:{},clientWidth:0,clientHeight:0,
+    classList:{toggle(){},add(){},remove(){}},listeners:{},
+    addEventListener(event,handler){this.listeners[event]=handler;},
+    setAttribute(){},focus(){},close(){this.open=false;},showModal(){this.open=true;},
+    querySelector(){return element();}
+  });
+  const elements=Object.fromEntries([...html.matchAll(/id="([^"]+)"/g)].map(([,id])=>[id,element()]));
+  const nav=['summon','inventory','codex'].map(view=>Object.assign(element(),{dataset:{view}}));
+  let raw=saved?JSON.stringify(saved):null;
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../js/game.js'),'utf8'),{
+    GachaCatalog:{CARDS,RARITIES,PROFESSIONS,BY_ID,drawSummon:progress=>drawSummon(progress,()=>roll)},
+    document:{body:element(),getElementById(id){assert.ok(elements[id],`HTML contains #${id}`);return elements[id];},querySelectorAll:selector=>selector==='.nav-button'?nav:[]},
+    localStorage:{getItem:()=>raw,setItem:(key,value)=>{raw=value;}},
+    matchMedia:()=>({matches:true}),ResizeObserver:class{observe(){}},navigator:{},
+    setTimeout:()=>0,clearTimeout(){}
+  });
+  return {elements,nav,html,saved:()=>JSON.parse(raw)};
+}
+const savedGame=()=>({version:1,owned:{c001:{count:2},c002:{count:1},i001:{count:7}},favorites:[],cardsSinceHigh:95});
+
+test('game shows total copies, owned types without duplicates, exact rates, and no backup actions',()=>{
+  const {elements,nav,html}=bootGame(savedGame());
+  assert.match(html,/<select id="sortSelect"[^>]*><option value="rarity">/);
+  assert.doesNotMatch(html,/<option value="shuffle">/);
+  const assertDescending=()=>{
+    const ranks=[...elements.collectionGrid.innerHTML.matchAll(/data-card="([^"]+)"/g)].map(([,id])=>RARITIES.findIndex(r=>r.id===BY_ID[id].rarity));
+    assert.ok(ranks.length>0);
+    assert.ok(ranks.every((rank,index)=>index===0||ranks[index-1]>=rank));
+  };
+  assert.equal(elements.totalDrawCount.textContent,'10');
+  nav[1].listeners.click();
+  assertDescending();
+  assert.equal(elements.characterTypeCount.textContent,'2종');
+  assert.equal(elements.itemTypeCount.textContent,'1종');
+  nav[2].listeners.click();
+  assertDescending();
+  assert.equal(elements.collectionSubtitle.textContent,'300명의 동료와 50가지 보물.');
+  assert.equal(elements.characterTypeCount.textContent,'300종');
+  assert.equal(elements.itemTypeCount.textContent,'50종');
+  nav[1].listeners.click();
+  assert.equal(elements.characterTypeCount.textContent,'2종');
+  elements.settingsButton.listeners.click();
+  assert.match(elements.infoContent.innerHTML,/>0\.75%</);
+  assert.match(elements.infoContent.innerHTML,/>0\.25%</);
+  assert.doesNotMatch(elements.infoContent.innerHTML,/exportButton|importButton|importFile|내보내기|불러오기/);
+});
+
+test('game persists pity and pending guarantee across reload without drawing again',()=>{
+  const game=bootGame(savedGame());
+  assert.match(game.elements.bonusProgress.textContent,/확정까지 5장/);
+  game.elements.drawAgainButton.listeners.click();
+  const saved=game.saved();
+  assert.equal(saved.total,20);
+  assert.equal(saved.cardsSinceHigh,5);
+  assert.equal(saved.pending.filter(entry=>entry.guaranteed).length,1);
+  assert.equal(saved.pending[4].guaranteed,true);
+  assert.match(game.elements.drawGrid.innerHTML,/guaranteed-label/);
+  const reloaded=bootGame(saved);
+  assert.equal(reloaded.elements.totalDrawCount.textContent,'20');
+  assert.match(reloaded.elements.bonusProgress.textContent,/확정까지 95장/);
+  reloaded.elements.summonButton.listeners.click();
+  assert.equal(reloaded.saved().total,20);
+  assert.match(reloaded.elements.drawGrid.innerHTML,/guaranteed-label/);
+});
+
+test('game leaves natural highs unlabelled and starts old saves at a fresh pity count',()=>{
+  for(const roll of [.995,.999]){
+    const game=bootGame(savedGame(),roll);
+    game.elements.drawAgainButton.listeners.click();
+    assert.equal(game.saved().cardsSinceHigh,0);
+    assert.ok(game.saved().pending.every(entry=>!entry.guaranteed));
+    assert.doesNotMatch(game.elements.drawGrid.innerHTML,/guaranteed-label/);
+  }
+  const legacy=savedGame();delete legacy.cardsSinceHigh;
+  const game=bootGame(legacy);
+  assert.equal(game.elements.totalDrawCount.textContent,'10');
+  assert.match(game.elements.bonusProgress.textContent,/확정까지 100장/);
 });
