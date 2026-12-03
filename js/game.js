@@ -138,15 +138,6 @@
     });
     state.total+=10;state.draws++;unread+=10;persist();updateCounts();showView('draw');renderDraw();
   }
-  function sizeDrawGrid(){
-    const grid=$('drawGrid'),width=grid.clientWidth,height=grid.clientHeight;
-    if(!width||!height)return;
-    const style=getComputedStyle(grid),columnGap=parseFloat(style.columnGap)||0,rowGap=parseFloat(style.rowGap)||0;
-    const columns=Math.ceil((state.pending?.length||10)/2);
-    const cardWidth=Math.max(1,Math.min(185,(width-columnGap*(columns-1))/columns,(height-rowGap)/2*.7));
-    grid.style.gridTemplateColumns=`repeat(${columns},${cardWidth}px)`;
-    grid.style.gridTemplateRows=`repeat(2,${cardWidth/.7}px)`;
-  }
   async function renderDraw(){
     if(!state.pending)return;
     const sequence=++dealSequence;
@@ -154,7 +145,7 @@
     busy=false;$('revealAllButton').disabled=false;
     $('drawGrid').innerHTML=state.pending.map((entry,i)=>{const card=BY_ID[entry.id];return `<button class="draw-slot game-card tier-${card.rarity}${entry.revealed?' is-revealed':''}" style="--rarity:${tier(card.rarity).color}" data-draw="${i}" aria-label="${entry.revealed?`${tier(card.rarity).name} ${card.name} 상세 보기`:`${i+1}번째 카드 공개`}">${entry.guaranteed?'<span class="guaranteed-label">SR 확정</span>':''}<span class="card-inner">${cardBack()}<span class="card-front" aria-hidden="${!entry.revealed}">${cardFace(card,{isNew:entry.isNew})}</span></span></button>`;}).join('');
     finishDrawUI();
-    sizeDrawGrid();
+    $('drawGrid').scrollTop=0;
     if(motionReduced()||state.pending.some(entry=>entry.revealed))return;
     busy=true;$('revealAllButton').disabled=true;
     const grid=$('drawGrid'),bounds=grid.getBoundingClientRect(),slots=[...grid.children];
@@ -284,8 +275,8 @@
     if(!$('infoDialog').open)$('infoDialog').showModal();
   }
   async function fullscreen(){
-    try{if(document.fullscreenElement)await document.exitFullscreen();else {await document.documentElement.requestFullscreen();try{await screen.orientation?.lock?.('landscape');}catch{}}}
-    catch {toast('이 브라우저에서는 전체 화면을 지원하지 않습니다. 기기를 가로로 돌려 주세요.');}
+    try{if(document.fullscreenElement)await document.exitFullscreen();else {await document.documentElement.requestFullscreen();try{await screen.orientation?.lock?.('portrait');}catch{}}}
+    catch {toast('이 브라우저에서는 전체 화면을 지원하지 않습니다.');}
   }
   document.querySelectorAll('[data-icon]').forEach(el=>el.innerHTML=icon(el.dataset.icon));
   document.querySelectorAll('.fullscreen-toggle').forEach(b=>{b.innerHTML=icon('fullscreen');b.addEventListener('click',fullscreen);});
@@ -319,9 +310,7 @@
     d.addEventListener('click',e=>{if(e.target===d){const box=d.getBoundingClientRect();if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)d.id==='detailDialog'?closeDetail():d.close();}});
   });
   $('detailDialog').addEventListener('close',()=>{clearTimeout(detailTimer);$('revealParticles').innerHTML='';detailReady=true;});
-  $('dismissRotate').addEventListener('click',()=>$('rotateHint').setAttribute('hidden',''));
   $('fireflies').innerHTML=Array.from({length:25},(_,i)=>`<i class="firefly" style="left:${8+Math.random()*84}%;top:${15+Math.random()*75}%;animation-delay:${-Math.random()*10}s;animation-duration:${5+Math.random()*8}s;width:${i%4===0?4:2}px;height:${i%4===0?4:2}px"></i>`).join('');
-  new ResizeObserver(sizeDrawGrid).observe($('drawGrid'));
   updateSettingsUI();updateCounts();
   if('serviceWorker' in navigator && location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();

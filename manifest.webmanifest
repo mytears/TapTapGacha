@@ -3,7 +3,7 @@
   "short_name": "탭탭가챠",
   "start_url": "./",
   "display": "standalone",
-  "orientation": "landscape",
+  "orientation": "portrait",
   "background_color": "#102b28",
   "theme_color": "#102b28",
   "icons": [
