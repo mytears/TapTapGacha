@@ -5157,6 +5157,958 @@
     "creatureGroup": "beast"
   }
 ];
+  const expandedMonsters = [
+  {
+    "id": "m051",
+    "name": "돌무더기 노커",
+    "title": "갱도의 망치꾼",
+    "species": "노커",
+    "race": "노커",
+    "faction": "폐광의 주민",
+    "description": "갱도 벽을 두드려 길을 헷갈리게 하는 작은 몬스터. 낯선 발소리를 들으면 곡괭이를 움켜쥐고 돌무더기 위로 올라선다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m051.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "노커"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m052",
+    "name": "헝겊 보가트",
+    "title": "헛간의 심술쟁이",
+    "species": "보가트",
+    "race": "보가트",
+    "faction": "버려진 농장",
+    "description": "버려진 헛간 구석에서 짚자루를 뒤집어쓰고 사는 보가트. 곡식 자루를 건드린 침입자에게 긴 팔을 휘둘러 달려든다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m052.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "보가트"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m053",
+    "name": "붉은모자",
+    "title": "폐성의 매복꾼",
+    "species": "레드캡",
+    "race": "레드캡",
+    "faction": "폐성의 주민",
+    "description": "성벽 틈에 숨어 무거운 쇠신을 끌고 다니는 레드캡. 붉은 모자가 보였다면 발목을 노리는 낫을 먼저 조심해야 한다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m053.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "레드캡"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m054",
+    "name": "가시 브램블링",
+    "title": "덤불의 걸음꾼",
+    "species": "브램블링",
+    "race": "브램블링",
+    "faction": "가시숲 무리",
+    "description": "엉킨 덤불이 작은 몸을 이루어 숲길을 돌아다닌다. 마른 가지처럼 보이는 팔이 움직이면 날카로운 가시가 옷자락을 붙잡는다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m054.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "브램블링"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m055",
+    "name": "덫풀 만드라고라",
+    "title": "뿌리의 비명",
+    "species": "만드라고라",
+    "race": "만드라고라",
+    "faction": "약초밭 무리",
+    "description": "땅에 묻혀 기다리다 발밑에서 튀어나오는 독초 몬스터. 짧고 거친 울음으로 침입자를 놀라게 한 뒤 뿌리 다리로 도망친다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m055.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "만드라고라"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m056",
+    "name": "가면 허수아비",
+    "title": "밀밭의 감시자",
+    "species": "허수아비",
+    "race": "허수아비",
+    "faction": "버려진 농장",
+    "description": "농부가 떠난 밀밭을 혼자 지키는 저주받은 허수아비. 바람이 멎은 뒤에도 밀짚 팔과 낡은 낫은 천천히 움직인다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m056.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "허수아비"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m057",
+    "name": "굶주린 갑충",
+    "title": "수액의 약탈자",
+    "species": "갑충",
+    "race": "갑충",
+    "faction": "수액숲 무리",
+    "description": "단단한 등껍질로 몸을 보호하는 커다란 갑충. 나무의 수액을 먹다가도 가까이 다가온 상대를 뿔로 밀어 넘어뜨린다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m057.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "갑충"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m058",
+    "name": "성벽 달팽이",
+    "title": "돌길의 끈질긴 손님",
+    "species": "달팽이",
+    "race": "달팽이",
+    "faction": "성벽 틈새 무리",
+    "description": "돌을 갉아 먹으며 오래된 성벽을 기어 다니는 거대 달팽이. 딱딱한 껍데기 아래의 단단한 턱은 방심한 손끝을 놓치지 않는다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m058.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "달팽이"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m059",
+    "name": "뿔집게 집게벌레",
+    "title": "낙엽의 기습자",
+    "species": "집게벌레",
+    "race": "집게벌레",
+    "faction": "낙엽밑 무리",
+    "description": "낙엽 아래 숨었다가 꼬리의 집게로 먹잇감을 붙잡는다. 작은 몸집에 비해 힘이 세어 가죽 장갑도 쉽게 찢어 놓는다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m059.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "집게벌레"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m060",
+    "name": "낡은 빗자루",
+    "title": "창고의 난동꾼",
+    "species": "살아 있는 빗자루",
+    "race": "살아 있는 빗자루",
+    "faction": "마녀의 창고",
+    "description": "오래된 주문이 남은 빗자루가 창고 바닥을 제멋대로 휩쓴다. 먼지를 피하려 고개를 돌리는 순간 단단한 손잡이가 날아온다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m060.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "살아 있는 빗자루"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m061",
+    "name": "족쇄 호문쿨루스",
+    "title": "도가니의 도망자",
+    "species": "호문쿨루스",
+    "race": "호문쿨루스",
+    "faction": "연금술 공방",
+    "description": "깨진 도가니에서 태어난 작은 인조 생명체. 손목에 남은 족쇄를 끌고 공방을 배회하며 반짝이는 재료를 훔친다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m061.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "호문쿨루스"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m062",
+    "name": "가시복어",
+    "title": "얕은 물의 심술꾼",
+    "species": "복어",
+    "race": "복어",
+    "faction": "푸른 여울 무리",
+    "description": "얕은 물에 숨은 둥근 몬스터가 위협을 느끼면 가시를 세운다. 부푼 몸에 시선이 끌린 사이 날카로운 이빨이 발목을 노린다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m062.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "복어"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m063",
+    "name": "늪지 거머리",
+    "title": "발목의 불청객",
+    "species": "거머리",
+    "race": "거머리",
+    "faction": "수렁 바닥 무리",
+    "description": "검은 진흙 속에서 물결을 느끼며 기다리는 거머리. 납작한 몸을 길게 늘려 붙잡고는 쉽게 떨어지지 않는 질긴 힘을 보인다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m063.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "거머리"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m064",
+    "name": "뼈부리 까마귀",
+    "title": "폐탑의 길잡이",
+    "species": "까마귀",
+    "race": "까마귀",
+    "faction": "폐탑의 날개",
+    "description": "하얗고 단단한 부리로 금속 조각까지 쪼아 버리는 까마귀. 폐탑을 돌며 울 때마다 숨겨 둔 먹잇감의 위치를 확인한다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m064.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "까마귀"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m065",
+    "name": "바위게",
+    "title": "물가의 철벽",
+    "species": "게",
+    "race": "게",
+    "faction": "돌여울 무리",
+    "description": "바위 조각을 등에 얹고 여울을 지키는 커다란 게. 옆으로 빠르게 움직이며 한쪽 집게로 상대의 길을 가로막는다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m065.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "게"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m066",
+    "name": "폐허 말벌",
+    "title": "처마의 경비병",
+    "species": "말벌",
+    "race": "말벌",
+    "faction": "금간 처마 무리",
+    "description": "무너진 건물의 처마 아래 둥지를 튼 커다란 말벌. 영역을 침범하면 낮게 날며 날카로운 침을 들이민다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m066.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "말벌"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m067",
+    "name": "붉은발 두더지",
+    "title": "땅굴의 굴착꾼",
+    "species": "두더지",
+    "race": "두더지",
+    "faction": "붉은 흙굴 무리",
+    "description": "붉은 흙이 묻은 앞발로 지면을 헤집는 몬스터. 지하에서 울리는 발소리를 따라가 불쑥 솟아올라 침입자를 밀쳐 낸다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m067.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "두더지"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m068",
+    "name": "떠돌이 장화",
+    "title": "주인 없는 발걸음",
+    "species": "살아 있는 장화",
+    "race": "살아 있는 장화",
+    "faction": "버려진 여관",
+    "description": "주인 없이 복도를 성큼성큼 걷는 낡은 가죽 장화. 소리를 따라 다가가면 빈 신발 끝이 갑자기 높이 차오른다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m068.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "살아 있는 장화"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m069",
+    "name": "청동병정",
+    "title": "태엽문의 파수꾼",
+    "species": "태엽병정",
+    "race": "태엽병정",
+    "faction": "옛 시계탑",
+    "description": "멈춘 시계탑의 문을 지키는 작은 청동 병정. 몸속 태엽이 울리면 낡은 창을 겨누고 정해진 길을 순찰한다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m069.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "태엽병정"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m070",
+    "name": "도가니 타르괴물",
+    "title": "검댕의 덩어리",
+    "species": "타르괴물",
+    "race": "타르괴물",
+    "faction": "폐화덕 무리",
+    "description": "검게 눌어붙은 연금술 찌꺼기가 몸을 얻었다. 돌처럼 굳은 팔을 휘두를 때마다 끈끈한 검댕이 바닥에 길게 남는다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m070.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "타르괴물"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m071",
+    "name": "수렁 크로커",
+    "title": "갈대밭의 매복자",
+    "species": "악어",
+    "race": "악어",
+    "faction": "갈대수렁 무리",
+    "description": "수면에 눈만 내놓고 숨는 거대한 악어. 갈대가 갈라지면 낮은 몸이 빠르게 미끄러져 나와 길을 막는다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m071.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "악어"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m072",
+    "name": "큰뿔 산양",
+    "title": "절벽길의 돌진꾼",
+    "species": "산양",
+    "race": "산양",
+    "faction": "바람절벽 무리",
+    "description": "좁은 산길에서 뿔을 낮추는 사나운 산양. 단단한 발굽으로 바위를 딛고 튀어나오는 돌진은 덩치보다 훨씬 묵직하다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m072.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "산양"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m073",
+    "name": "가시등 호저",
+    "title": "가시의 보행자",
+    "species": "호저",
+    "race": "호저",
+    "faction": "마른숲 무리",
+    "description": "등의 긴 가시를 세우고 숲길을 느리게 돌아다닌다. 다가오는 상대에게 옆구리를 돌리는 작은 동작만으로도 충분한 경고가 된다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m073.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "호저"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m074",
+    "name": "은목 족제비",
+    "title": "돌담의 추격자",
+    "species": "족제비",
+    "race": "족제비",
+    "faction": "낮은 돌담 무리",
+    "description": "돌담 틈을 미끄러지듯 달리는 은목 족제비. 짧게 드러난 송곳니와 낮은 으르렁거림은 영역을 넘지 말라는 경고다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m074.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "족제비"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m075",
+    "name": "잿빛 오소리",
+    "title": "땅굴의 수문장",
+    "species": "오소리",
+    "race": "오소리",
+    "faction": "버드나무 굴",
+    "description": "굴 입구를 넓은 몸으로 가로막는 사나운 오소리. 땅을 긁던 앞발이 멈추면 곧 낮고 빠른 돌진이 시작된다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m075.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "오소리"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m076",
+    "name": "갈퀴 두루미",
+    "title": "얕은 늪의 창끝",
+    "species": "두루미",
+    "race": "두루미",
+    "faction": "황금갈대 무리",
+    "description": "긴 다리로 얕은 늪을 걷는 날카로운 부리의 두루미. 가만히 물을 내려다보다가도 침입자에게는 날개와 발톱을 함께 뻗는다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m076.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "두루미"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m077",
+    "name": "부리도끼 도도",
+    "title": "돌밭의 심술꾼",
+    "species": "도도",
+    "race": "도도",
+    "faction": "돌밭 무리",
+    "description": "돌처럼 단단하고 두꺼운 부리를 가진 땅새. 날지는 못하지만 짧은 날개를 벌리고 달려드는 힘은 방심할 수 없다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m077.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "도도"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m078",
+    "name": "망각의 가면",
+    "title": "숨결을 훔치는 목각",
+    "species": "살아 있는 가면",
+    "race": "살아 있는 가면",
+    "faction": "봉인된 극장",
+    "description": "잊힌 극장 안에서 홀로 떠다니는 오래된 목각 가면. 빈 눈구멍을 마주 본 침입자는 잠시 자신이 온 길을 잊는다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m078.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "살아 있는 가면"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m079",
+    "name": "강철집게 가재",
+    "title": "수로의 집게손",
+    "species": "가재",
+    "race": "가재",
+    "faction": "옛 성의 수로",
+    "description": "긴 몸을 돌 틈에 감추고 집게만 내미는 가재 몬스터. 물살을 타고 뒤로 튕겨 나갔다가 뜻밖의 방향에서 다시 다가온다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m079.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "가재"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m080",
+    "name": "안개 메기",
+    "title": "수문 밑의 수염",
+    "species": "메기",
+    "race": "메기",
+    "faction": "옛 성의 수로",
+    "description": "수문 아래 어두운 물속에서 긴 수염으로 움직임을 감지한다. 둔해 보이지만 넓은 입을 벌리고 몸을 비트는 속도는 빠르다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m080.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "메기"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m081",
+    "name": "수문 사후아긴",
+    "title": "녹슨 창의 어인",
+    "species": "사후아긴",
+    "race": "사후아긴",
+    "faction": "물비늘 부족",
+    "description": "버려진 수로를 차지한 물고기 머리의 사후아긴. 녹슨 창으로 물살을 가르며 돌다리 아래를 지나는 이들을 경계한다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m081.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "사후아긴"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m082",
+    "name": "바위가죽 오거",
+    "title": "돌문 앞의 괴력",
+    "species": "오거",
+    "race": "오거",
+    "faction": "무너진 요새",
+    "description": "무너진 요새의 돌문 앞에 눌러앉은 커다란 오거. 무딘 쇠몽둥이를 바닥에 끌다가 먹잇감이 다가오면 무거운 몸을 일으킨다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m082.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "오거"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m083",
+    "name": "외눈 사이클롭스",
+    "title": "협곡의 돌팔매",
+    "species": "사이클롭스",
+    "race": "사이클롭스",
+    "faction": "붉은 협곡",
+    "description": "협곡을 건너는 길목에 선 외눈 거인. 한쪽 어깨에 올린 바위를 던지기 전 잠깐 멈추는 순간이 유일한 빈틈이다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m083.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "사이클롭스"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m084",
+    "name": "잿빛 사티로스",
+    "title": "가시피리의 연주자",
+    "species": "사티로스",
+    "race": "사티로스",
+    "faction": "낙엽숲 무리",
+    "description": "굽 달린 다리로 숲을 뛰어다니는 사나운 사티로스. 가시피리의 거친 소리가 들리면 주변 덤불까지 함께 흔들리기 시작한다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m084.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "사티로스"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m085",
+    "name": "붉은갈기 켄타우로스",
+    "title": "먼지길의 추격자",
+    "species": "켄타우로스",
+    "race": "켄타우로스",
+    "faction": "붉은갈기 무리",
+    "description": "거친 초원길을 달리는 창을 든 켄타우로스. 달려들다가도 몸을 틀어 방향을 바꾸는 민첩함이 긴 창보다 더 위협적이다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m085.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "켄타우로스"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m086",
+    "name": "화덕 살라맨더",
+    "title": "잿불의 비늘",
+    "species": "살라맨더",
+    "race": "살라맨더",
+    "faction": "꺼지지 않는 화덕",
+    "description": "불이 꺼진 화덕에서도 온기를 품고 사는 도마뱀형 정령. 짧은 숨결마다 작은 불씨가 튀고 검은 돌바닥이 붉게 달아오른다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m086.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "살라맨더"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m087",
+    "name": "늪 여마녀",
+    "title": "갈대지팡이의 주인",
+    "species": "해그",
+    "race": "해그",
+    "faction": "달잠긴 수렁",
+    "description": "오래된 갈대 지팡이로 수면을 두드리는 늪의 해그. 낯선 이를 향한 날카로운 시선 아래 물풀들이 조용히 방향을 바꾼다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m087.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "해그"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m088",
+    "name": "석관 미라",
+    "title": "잠들지 못한 파수꾼",
+    "species": "미라",
+    "race": "미라",
+    "faction": "모래묻힌 성소",
+    "description": "돌로 된 관문 안에서 오랜 봉인을 지키는 미라. 단단히 감긴 붕대 사이로 빛나는 눈이 어둠 속 움직임을 놓치지 않는다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m088.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "미라"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m089",
+    "name": "수정 골렘",
+    "title": "광맥의 심장",
+    "species": "수정 골렘",
+    "race": "수정 골렘",
+    "faction": "푸른 광맥",
+    "description": "푸른 수정이 뭉쳐 만들어진 묵직한 골렘. 가슴 한가운데 박힌 결정이 밝아지면 관절마다 낮은 돌 울림이 번진다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m089.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "수정 골렘"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m090",
+    "name": "밤날개 나방",
+    "title": "달가루의 비행자",
+    "species": "나방",
+    "race": "나방",
+    "faction": "은가루 숲",
+    "description": "넓은 날개에서 희미한 가루를 흩뿌리는 커다란 나방. 달빛 아래 조용히 다가와 상대의 시야를 가리고 날카로운 발로 매달린다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m090.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "나방"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m091",
+    "name": "철등 뷰렛",
+    "title": "지하의 돌고래",
+    "species": "뷰렛",
+    "race": "뷰렛",
+    "faction": "바위 밑 사냥터",
+    "description": "등의 단단한 갑각으로 땅을 가르며 움직이는 뷰렛. 흙 위로 등지느러미가 솟으면 커다란 턱이 뒤따라 모습을 드러낸다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m091.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "뷰렛"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m092",
+    "name": "황금깃 그리폰",
+    "title": "풍화된 탑의 왕",
+    "species": "그리폰",
+    "race": "그리폰",
+    "faction": "황금깃 둥지",
+    "description": "풍화된 탑 꼭대기에서 넓은 날개를 펴는 그리폰. 황금빛 부리와 날카로운 앞발은 자신의 하늘에 들어온 상대를 경고한다.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m092.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "그리폰"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m093",
+    "name": "거울의 도플갱어",
+    "title": "표정을 훔치는 자",
+    "species": "도플갱어",
+    "race": "도플갱어",
+    "faction": "깨진 거울 궁정",
+    "description": "거울 앞에서 만난 상대의 움직임을 천천히 흉내 낸다. 은빛 얼굴이 미소를 지어도 눈동자 없는 시선만은 끝내 변하지 않는다.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m093.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "도플갱어"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m094",
+    "name": "숲턱 오울베어",
+    "title": "둥지길의 폭군",
+    "species": "오울베어",
+    "race": "오울베어",
+    "faction": "깊은 숲 둥지",
+    "description": "올빼미의 날카로운 부리와 곰의 묵직한 몸을 가진 오울베어. 새끼 없는 빈 둥지라도 자기 영역에 들어온 발자국을 그냥 두지 않는다.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m094.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "오울베어"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m095",
+    "name": "심연의 외눈",
+    "title": "봉인고의 감시자",
+    "species": "주시자",
+    "race": "주시자",
+    "faction": "닫힌 봉인고",
+    "description": "거대한 눈 하나로 봉인된 창고를 내려다보는 괴물. 몸 주변의 짧은 촉수가 움직일 때마다 잠든 마법진이 희미하게 빛난다.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m095.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "주시자"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m096",
+    "name": "사슬 악마",
+    "title": "검은 종탑의 죄수",
+    "species": "사슬 악마",
+    "race": "사슬 악마",
+    "faction": "검은 종탑",
+    "description": "검은 종탑에 묶였던 사슬을 무기처럼 휘두르는 악마. 손목의 고리가 울리면 잠잠하던 공기마저 무겁게 떨린다.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m096.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "사슬 악마"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m097",
+    "name": "카르베론",
+    "title": "세 갈래의 문지기",
+    "species": "켈베로스",
+    "race": "켈베로스",
+    "faction": "황혼의 관문",
+    "description": "황혼의 관문을 지키는 세 머리의 검은 마수. 서로 다른 방향을 경계하는 눈을 피해 지나갈 틈은 좀처럼 생기지 않는다.",
+    "type": "monster",
+    "rarity": "SR",
+    "art": "assets/cards/m097.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "켈베로스"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m098",
+    "name": "라그나로크",
+    "title": "폭풍을 가르는 날개",
+    "species": "로크",
+    "race": "로크",
+    "faction": "폭풍의 산봉우리",
+    "description": "거대한 날갯짓으로 산봉우리의 구름을 밀어내는 로크. 푸른 번개가 깃끝을 스치면 계곡 전체에 울음이 메아리친다.",
+    "type": "monster",
+    "rarity": "SR",
+    "art": "assets/cards/m098.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "로크"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m099",
+    "name": "탈라소스",
+    "title": "가라앉은 왕국의 손",
+    "species": "크라켄",
+    "race": "크라켄",
+    "faction": "가라앉은 왕국",
+    "description": "가라앉은 왕국의 성벽을 긴 팔로 감싸 쥔 크라켄. 수면 아래에서 번뜩이는 눈은 지나가는 배의 그림자를 천천히 따라간다.",
+    "type": "monster",
+    "rarity": "SR",
+    "art": "assets/cards/m099.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "크라켄"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m100",
+    "name": "아르카돈",
+    "title": "태양석의 고대룡",
+    "species": "고대룡",
+    "race": "고대룡",
+    "faction": "태양석의 성역",
+    "description": "태양석의 성역을 지키며 긴 세월을 견딘 고대룡. 황금빛 눈이 떠지면 접혀 있던 날개 사이로 잊힌 왕국의 빛이 쏟아진다.",
+    "type": "monster",
+    "rarity": "SSR",
+    "art": "assets/cards/m100.webp",
+    "edition": "미지의 땅의 몬스터",
+    "tags": [
+      "몬스터",
+      "미지의 땅의 몬스터",
+      "고대룡"
+    ],
+    "creatureGroup": "beast"
+  }
+];
   const PROFESSIONS = {
     mage:{name:'마법사',icon:'mage'}, archer:{name:'궁수',icon:'archer'},
     warrior:{name:'전사',icon:'warrior'}, cook:{name:'요리사',icon:'cook'},
@@ -5181,7 +6133,7 @@
     other:[6,11,16,31,81,82,86,91,92,97,116,141]
   };
   const professionById = Object.fromEntries(Object.entries(professionGroups).flatMap(([profession,ids])=>ids.map(id=>[`c${String(id).padStart(3,'0')}`,profession])));
-  const CARDS = [...characters,...expandedCharacters,...youngElves,...variedCharacters,...widerWorldCharacters,...radiantCharacters].map(card=>({...card,profession:card.profession||professionById[card.id]||'other'})).concat(items,monsters);
+  const CARDS = [...characters,...expandedCharacters,...youngElves,...variedCharacters,...widerWorldCharacters,...radiantCharacters].map(card=>({...card,profession:card.profession||professionById[card.id]||'other'})).concat(items,monsters,expandedMonsters);
   const BY_ID = Object.fromEntries(CARDS.map(card=>[card.id,card]));
   const random = () => { if(root.crypto?.getRandomValues) { const x=new Uint32Array(1); root.crypto.getRandomValues(x); return x[0]/4294967296; } return Math.random(); };
   function drawCard(rng=random) {

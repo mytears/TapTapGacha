@@ -1,0 +1,521 @@
+{
+  "tool": "Built-in image_gen.imagegen",
+  "edition": "미지의 땅의 몬스터",
+  "direction": "기존 50장의 화풍 유지. 단순한 얼굴·피부, 큰 화면 비중, 다양한 동작·구도. 기존 동물 종류 중복 및 유령 추가 없음.",
+  "distribution": {
+    "C": 18,
+    "N": 14,
+    "R": 9,
+    "E": 5,
+    "SR": 3,
+    "SSR": 1
+  },
+  "cards": [
+    {
+      "id": "m051",
+      "name": "돌무더기 노커",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: A small wiry slate-gray knocker mine monster with long angular ears and a blunt snout, NOT an orc or goblin. Close three-quarter view from slightly above, crouched on a rock at RIGHT, swinging a short pick toward lower left; simple brown work apron, wary scowl, warm abandoned mine.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m051.png",
+      "runtime": "assets/cards/m051.webp",
+      "thumbnail": "assets/thumbs/m051.webp"
+    },
+    {
+      "id": "m052",
+      "name": "헝겊 보가트",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: A lean brown furry boggart with a broad flat animal-like face and tiny pointed ears, worn sackcloth hood, long arms. Large SIDE profile, hanging by one hand from a barn beam and reaching toward foreground with the other; narrowed eyes, hay and golden shafts of light. No spectral transparency.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m052.png",
+      "runtime": "assets/cards/m052.webp",
+      "thumbnail": "assets/thumbs/m052.webp"
+    },
+    {
+      "id": "m053",
+      "name": "붉은모자",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One stocky redcap fairy monster with a simple angular gray face, pointed nose, short white beard, red floppy cap and iron boots. Deep SIDE lunge across foreground from right to left, curved sickle held low, suspicious glare; ivy-covered castle wall. Ordinary small enemy.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m053.png",
+      "runtime": "assets/cards/m053.webp",
+      "thumbnail": "assets/thumbs/m053.webp"
+    },
+    {
+      "id": "m054",
+      "name": "가시 브램블링",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: A small thorn-bramble humanoid, woven thin brown branches and broad dark leaves, simple slit eyes in a wooden face, NOT a tree giant. Close low camera, balancing on one bent root leg on a fence, twisting torso and sweeping thorny arm left; sunlit hedge.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m054.png",
+      "runtime": "assets/cards/m054.webp",
+      "thumbnail": "assets/thumbs/m054.webp"
+    },
+    {
+      "id": "m055",
+      "name": "덫풀 만드라고라",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: A squat tan mandrake ROOT monster with a simply carved angry face and leafy green crown, two root arms two root legs. Close overhead three-quarter view, bursting diagonally upward out of an herb bed, one root hand blocking light; clear large silhouette, no cute smile.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m055.png",
+      "runtime": "assets/cards/m055.webp",
+      "thumbnail": "assets/thumbs/m055.webp"
+    },
+    {
+      "id": "m056",
+      "name": "가면 허수아비",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: An animated scarecrow with a simple wooden angular mask, dark eye slits, straw hands, patchwork coat. Large waist-up rear three-quarter composition with head turned sharply back toward viewer, one arm draped over fence and sickle lowered, wheat field under warm dusk.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m056.png",
+      "runtime": "assets/cards/m056.webp",
+      "thumbnail": "assets/thumbs/m056.webp"
+    },
+    {
+      "id": "m057",
+      "name": "굶주린 갑충",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One large dark green STAG BEETLE, exactly six legs and two antler mandibles, clean simplified shell, amber highlights. Close diagonal SIDE view climbing upward along a broken tree trunk, body fills most frame, mandibles threatening; leafy woodland. No other insects.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m057.png",
+      "runtime": "assets/cards/m057.webp",
+      "thumbnail": "assets/thumbs/m057.webp"
+    },
+    {
+      "id": "m058",
+      "name": "성벽 달팽이",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One large armored SNAIL monster with a single spiraling stone-colored shell and two angry eyestalks, small hard jaw, not cute. Large low-angle SIDE view crawling over mossy battlement from left to right, head close to right foreground, sunlit old town behind. Simple smooth surfaces.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m058.png",
+      "runtime": "assets/cards/m058.webp",
+      "thumbnail": "assets/thumbs/m058.webp"
+    },
+    {
+      "id": "m059",
+      "name": "뿔집게 집게벌레",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One oversized rust-brown EARWIG insect, six legs, clear two-pronged rear pincers raised over its back. Close three-quarter overhead view, body angled from lower left to upper right, turning on a large fallen leaf, simple segmented armor and narrow hostile eyes, no wings spread.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m059.png",
+      "runtime": "assets/cards/m059.webp",
+      "thumbnail": "assets/thumbs/m059.webp"
+    },
+    {
+      "id": "m060",
+      "name": "낡은 빗자루",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One animated wooden BROOM monster, angry eyes carved in the knot of its handle, straw bristles splayed like claws. Sweeping in a large upward curved diagonal from lower right toward upper left, handle bent naturally, dusty medieval storeroom with warm window light. No humanoid rider or ghost.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m060.png",
+      "runtime": "assets/cards/m060.webp",
+      "thumbnail": "assets/thumbs/m060.webp"
+    },
+    {
+      "id": "m061",
+      "name": "족쇄 호문쿨루스",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One compact alchemical clay homunculus, smooth terracotta skin, rounded head with simple stern eyes, short limbs, no nose detail. Large figure at left sitting on an overturned copper pot, wrenching a broken wrist shackle with both hands; three-quarter chest-height view, sunlit medieval alchemy room.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m061.png",
+      "runtime": "assets/cards/m061.webp",
+      "thumbnail": "assets/thumbs/m061.webp"
+    },
+    {
+      "id": "m062",
+      "name": "가시복어",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One large fantasy PUFFERFISH with cream belly, blue back, sparse large readable spines, glaring eyes and small visible sharp beak. Close underwater SIDE three-quarter view turning toward upper left, body dominating frame, sunbeams through green shallow water and submerged stone arch. No cute smile.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m062.png",
+      "runtime": "assets/cards/m062.webp",
+      "thumbnail": "assets/thumbs/m062.webp"
+    },
+    {
+      "id": "m063",
+      "name": "늪지 거머리",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One oversized dark plum LEECH monster with a smooth flattened ribbon body and a simple circular tooth-rimmed mouth, no gore. Close foreshortened S curve, front raised above a wet rock toward upper right, rear coiled at bottom left, reeds and reflective shallow bog behind. Simple shapes, moderate menace.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m063.png",
+      "runtime": "assets/cards/m063.webp",
+      "thumbnail": "assets/thumbs/m063.webp"
+    },
+    {
+      "id": "m064",
+      "name": "뼈부리 까마귀",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One large black RAVEN monster with ivory beak, narrow amber eye, feather groups drawn as broad simple shapes. Close side three-quarter landing pose, wings half-open asymmetrically, claws approaching a ruined tower merlon in foreground; warm sky and vines. Whole bird fills frame, no flock.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m064.png",
+      "runtime": "assets/cards/m064.webp",
+      "thumbnail": "assets/thumbs/m064.webp"
+    },
+    {
+      "id": "m065",
+      "name": "바위게",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One broad gray rock CRAB with two claws, distinct crab silhouette and short jointed legs, simple shell plates. Close camera near water, walking SIDEWAYS to left while one large claw raised at right, body off-center, mossy stream rocks and golden water reflections. Not a lobster.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m065.png",
+      "runtime": "assets/cards/m065.webp",
+      "thumbnail": "assets/thumbs/m065.webp"
+    },
+    {
+      "id": "m066",
+      "name": "폐허 말벌",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One large ochre and black WASP, six legs, two pairs translucent wings, slim segmented waist and small stinger. Close diagonal hovering profile, head at upper left and curved abdomen lower right, before old stone eaves; clear simple wing shapes, threatening poised stance. No swarm.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m066.png",
+      "runtime": "assets/cards/m066.webp",
+      "thumbnail": "assets/thumbs/m066.webp"
+    },
+    {
+      "id": "m067",
+      "name": "붉은발 두더지",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One stout dark brown MOLE monster, broad red-earth digging paws, small sharp teeth and tiny stern eyes. Close low three-quarter view, pushing half its body upward out of cracked earth with one large paw reaching left foreground; meadow beside broken stone path. Simple grouped fur, not cute.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m067.png",
+      "runtime": "assets/cards/m067.webp",
+      "thumbnail": "assets/thumbs/m067.webp"
+    },
+    {
+      "id": "m068",
+      "name": "떠돌이 장화",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One animated PAIR of battered medieval leather boots acting as a single monster, each boot has small angry stitched eye marks near top. Close dynamic diagonal high kick, one boot planted at lower left, other sweeping up to upper right, no legs or owner, warm wooden inn corridor.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m068.png",
+      "runtime": "assets/cards/m068.webp",
+      "thumbnail": "assets/thumbs/m068.webp"
+    },
+    {
+      "id": "m069",
+      "name": "청동병정",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One small bronze clockwork automaton soldier, solid metal toy-like angular face with stern eye slits, visibly mechanical joints, simple breastplate. Close side view bracing both feet and thrusting a short spear horizontally left, antique clocktower gears behind. No empty haunted armor.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m069.png",
+      "runtime": "assets/cards/m069.webp",
+      "thumbnail": "assets/thumbs/m069.webp"
+    },
+    {
+      "id": "m070",
+      "name": "도가니 타르괴물",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One squat charcoal-black TAR creature with chunky solid crust plates, broad angry glowing orange eyes, two heavy arms, compact body unlike a round slime. Close three-quarter view pulling itself sideways out of a tipped crucible, one arm pushing on foreground floor; warm abandoned forge, no dripping gore.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m070.png",
+      "runtime": "assets/cards/m070.webp",
+      "thumbnail": "assets/thumbs/m070.webp"
+    },
+    {
+      "id": "m071",
+      "name": "수렁 크로커",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One large olive CROCODILE with simplified broad scale shapes and narrow yellow eyes. Very close SIDE three-quarter view moving from right to left out of reed water, long jaw half open toward left foreground and tail arcing behind, four legs, warm marsh light. No detailed skin texture.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m071.png",
+      "runtime": "assets/cards/m071.webp",
+      "thumbnail": "assets/thumbs/m071.webp"
+    },
+    {
+      "id": "m072",
+      "name": "큰뿔 산양",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One fierce charcoal mountain GOAT with two backward curved horns and simply grouped wool. Close side three-quarter leap DOWN between nearby ledges, forelegs tucked, head lowered diagonally to left, hind legs pushing off rock on right. Mountain greenery and warm sky, large subject, not distant.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m072.png",
+      "runtime": "assets/cards/m072.webp",
+      "thumbnail": "assets/thumbs/m072.webp"
+    },
+    {
+      "id": "m073",
+      "name": "가시등 호저",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One large dark PORCUPINE monster, cream-and-brown grouped quills, small stern face, no other animal. Close rear three-quarter view turning head over shoulder toward viewer, quill fan sweeping across upper right, walking on leaf-covered path. Broad clean quill groups, no individual fur detail.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m073.png",
+      "runtime": "assets/cards/m073.webp",
+      "thumbnail": "assets/thumbs/m073.webp"
+    },
+    {
+      "id": "m074",
+      "name": "은목 족제비",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One long-bodied chestnut WEASEL with pale silver throat, four short legs, narrow hostile eyes and little bared teeth. Close S-shaped twisting motion around a mossy stone corner, head in upper right and tail flowing lower left, chest-height camera. Simple smooth fur masses.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m074.png",
+      "runtime": "assets/cards/m074.webp",
+      "thumbnail": "assets/thumbs/m074.webp"
+    },
+    {
+      "id": "m075",
+      "name": "잿빛 오소리",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One stocky gray BADGER with distinct black-white face stripes and broad digging claws. Close almost frontal but offset-left defensive stance, one forepaw scraping foreground earth, head turned toward right with teeth slightly visible; willow roots and den entrance. Clean simple fur shading.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m075.png",
+      "runtime": "assets/cards/m075.webp",
+      "thumbnail": "assets/thumbs/m075.webp"
+    },
+    {
+      "id": "m076",
+      "name": "갈퀴 두루미",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One tall slate CRANE monster with long pointed beak, red crown and two long legs. Large close side view, balancing on left leg and kicking right leg toward lower right, one wing lifted, neck sharply bent; shallow amber reed wetland, clean broad feather shapes.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m076.png",
+      "runtime": "assets/cards/m076.webp",
+      "thumbnail": "assets/thumbs/m076.webp"
+    },
+    {
+      "id": "m077",
+      "name": "부리도끼 도도",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One stout gray DODO bird monster with heavy hooked axe-like beak, very short wings, strong yellow feet and narrowed eyes. Close tilted side three-quarter running pose from left toward right, one foot airborne, short wings spread; sunlit rocky orchard. No cute expression, no giant muscles.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m077.png",
+      "runtime": "assets/cards/m077.webp",
+      "thumbnail": "assets/thumbs/m077.webp"
+    },
+    {
+      "id": "m078",
+      "name": "망각의 가면",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One SOLID carved wooden theatrical MASK monster with angular frowning face, two narrow green-lit eye holes, flowing red cloth ties but no body. Large tilted three-quarter face at right, rotating toward left, medieval abandoned open-air theater behind; warm light, opaque wood, no ghost or spectral smoke.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m078.png",
+      "runtime": "assets/cards/m078.webp",
+      "thumbnail": "assets/thumbs/m078.webp"
+    },
+    {
+      "id": "m079",
+      "name": "강철집게 가재",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One blue-gray CRAYFISH monster with long segmented tail, two long forward claws and thin antennae, clear lobster-like silhouette distinct from crab. Close overhead diagonal retreat pose, tail curled under at lower left, one claw extended upper right, shallow clear medieval stone canal. Simplified shell.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m079.png",
+      "runtime": "assets/cards/m079.webp",
+      "thumbnail": "assets/thumbs/m079.webp"
+    },
+    {
+      "id": "m080",
+      "name": "안개 메기",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One large dark teal CATFISH with wide flat head, four long barbels and small glaring eyes, strong simple fins. Close underwater three-quarter view curling upward from lower right to upper left around a submerged stone pillar; golden water rays, mouth slightly open, no gore.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m080.png",
+      "runtime": "assets/cards/m080.webp",
+      "thumbnail": "assets/thumbs/m080.webp"
+    },
+    {
+      "id": "m081",
+      "name": "수문 사후아긴",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One lean teal FISH humanoid sahuagin with broad finned head, simple smooth scale color planes and yellow eyes, rough leather waistcloth. Large waist-up three-quarter view kneeling on canal edge, pulling a rusty spear back horizontally, webbed other hand gripping stone; water gate behind, no lizard head.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m081.png",
+      "runtime": "assets/cards/m081.webp",
+      "thumbnail": "assets/thumbs/m081.webp"
+    },
+    {
+      "id": "m082",
+      "name": "바위가죽 오거",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One heavyset ochre OGRE, bald broad round head, tiny blunt ears, two short lower teeth, broad simple nose, smooth simple skin, NOT green orc or long-nosed troll. Close seated three-quarter view, leaning forward with one forearm on raised knee and iron club dragging left foreground; broken fortress.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m082.png",
+      "runtime": "assets/cards/m082.webp",
+      "thumbnail": "assets/thumbs/m082.webp"
+    },
+    {
+      "id": "m083",
+      "name": "외눈 사이클롭스",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One ochre CYCLOPS giant with EXACTLY ONE central eye and simple broad face, short dark hair, rough hide sash. Close hip-up side three-quarter view twisting torso, heavy boulder balanced above left shoulder before a throw, right arm counterbalancing lower right; sunlit canyon. No skin microdetail.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m083.png",
+      "runtime": "assets/cards/m083.webp",
+      "thumbnail": "assets/thumbs/m083.webp",
+      "edits": [
+        {
+          "prompt": "Edit ONLY the face of the provided cyclops card illustration. CRITICAL ANATOMY CORRECTION: this must be an unmistakable one-eyed CYCLOPS. Completely REMOVE BOTH existing left and right eyes and their eye sockets. Replace them with EXACTLY ONE LARGE ROUND GOLDEN EYE centered on the forehead directly above the nose bridge. Exactly ONE iris and ONE pupil in the entire face, with one central brow. Skin to the left and right of that one central eye is smooth blank yellow skin, no hidden second eye, no side eye, no eye patch. Retain the original angry expression with that single central eye. Preserve all other parts: short dark hair, tusks, nose, mouth, golden skin color, simple clean anime cel shading, boulder held over shoulder, body, pose, clothing, canyon background, warm light and close framing. 1024x1536 portrait, no text or frame.",
+          "referenceSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-1aa784e8-9e43-420b-8b1f-c3e322cb6b23.png"
+        }
+      ]
+    },
+    {
+      "id": "m084",
+      "name": "잿빛 사티로스",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One adult male SATYR monster with short curved horns, goat ears and hooved legs, lean ash-brown fur, simple stern angular face. Large twisting seated pose on a nearby fallen log, raising a thornwood panpipe while glancing left over shoulder; autumn forest. Modest rustic vest, no seductive styling.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m084.png",
+      "runtime": "assets/cards/m084.webp",
+      "thumbnail": "assets/thumbs/m084.webp"
+    },
+    {
+      "id": "m085",
+      "name": "붉은갈기 켄타우로스",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One hostile adult male CENTAUR, chestnut horse body with four legs and human-like muscular upper torso in simple leather vest, red mane. Close SIDE three-quarter sharp turning gallop, torso twisting to look backward, spear held low across image; meadow path, subject fills frame. No ornate boss armor.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m085.png",
+      "runtime": "assets/cards/m085.webp",
+      "thumbnail": "assets/thumbs/m085.webp"
+    },
+    {
+      "id": "m086",
+      "name": "화덕 살라맨더",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One four-legged charcoal SALAMANDER elemental lizard, orange glowing broad markings, no wings, no extra heads. Close curved side view clinging around the lip of a huge stone furnace, head at upper left blowing a SMALL ember puff, curled tail lower right; warm forge. Solid body, simple scale planes.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m086.png",
+      "runtime": "assets/cards/m086.webp",
+      "thumbnail": "assets/thumbs/m086.webp"
+    },
+    {
+      "id": "m087",
+      "name": "늪 여마녀",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One adult swamp HAG monster, angular moss-green face, hooked nose, simple sharp brows, gray hair in a loose braid, no detailed wrinkles, ragged plum cloak. Close waist-up profile leaning over a reed staff toward right, free hand pointing down at water, warm overgrown swamp ruins. Opaque, no ghost.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m087.png",
+      "runtime": "assets/cards/m087.webp",
+      "thumbnail": "assets/thumbs/m087.webp"
+    },
+    {
+      "id": "m088",
+      "name": "석관 미라",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One solid MUMMY monster fully wrapped in broad cream bandages, narrow amber eyes, simple bronze collar, no exposed wounds. Close three-quarter side composition stepping out of a stone sarcophagus, one wrapped hand pushing door at left and head turning right; sunlit sand-buried medieval fantasy temple.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m088.png",
+      "runtime": "assets/cards/m088.webp",
+      "thumbnail": "assets/thumbs/m088.webp"
+    },
+    {
+      "id": "m089",
+      "name": "수정 골렘",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One solid bulky blue CRYSTAL GOLEM with broad polygonal arms and a compact faceless head bearing two simple eye slits, no ornate armor. Close low three-quarter view, kneeling on one leg with one massive fist planted in lower right foreground, other arm raised sideways; luminous cave opening and moss.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m089.png",
+      "runtime": "assets/cards/m089.webp",
+      "thumbnail": "assets/thumbs/m089.webp"
+    },
+    {
+      "id": "m090",
+      "name": "밤날개 나방",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One large dark lavender MOTH with two pairs broad velvety wings, feathered antennae and six small legs, simplified cream wing markings. Close asymmetrical front three-quarter banking flight, left wings lifted and right wings foreshortened, moonlit blue-gold forest. Large body and wings filling frame, not butterfly, no swarm.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m090.png",
+      "runtime": "assets/cards/m090.webp",
+      "thumbnail": "assets/thumbs/m090.webp"
+    },
+    {
+      "id": "m091",
+      "name": "철등 뷰렛",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One armored BULETTE land-shark monster with broad wedge shark-like head, four thick clawed legs and single back fin, slate blue plates. Close side three-quarter body bursting diagonally out of cracked earth from lower left toward upper right, jaws half open; rocky field. Clean simple armor shapes, no gore.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m091.png",
+      "runtime": "assets/cards/m091.webp",
+      "thumbnail": "assets/thumbs/m091.webp"
+    },
+    {
+      "id": "m092",
+      "name": "황금깃 그리폰",
+      "rarity": "E",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One GRIFFIN with eagle head, feathered front legs, lion hindquarters and two broad wings. Large CLOSE side three-quarter pose gripping a tower edge, one wing sweeping above frame and head looking down toward left foreground, gold and cream feathers. Epic elegant fierce predator, no additional animal.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m092.png",
+      "runtime": "assets/cards/m092.webp",
+      "thumbnail": "assets/thumbs/m092.webp"
+    },
+    {
+      "id": "m093",
+      "name": "거울의 도플갱어",
+      "rarity": "E",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One lean silver DOPPELGANGER humanoid monster with a smooth feature-reduced face, dark almond eye hollows, plain indigo cloth mantle. Large close three-quarter crouch, one long hand pressed toward foreground mirror shard and head turned opposite, fragmented medieval hall behind. Solid body, NO duplicate figures in reflection, no ghost.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m093.png",
+      "runtime": "assets/cards/m093.webp",
+      "thumbnail": "assets/thumbs/m093.webp"
+    },
+    {
+      "id": "m094",
+      "name": "숲턱 오울베어",
+      "rarity": "E",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One OWLBEAR with broad owl head and hooked beak, powerful brown bear body, feathered shoulder collar and four limbs. Close low SIDE view rearing just slightly with one forepaw raking sideways across upper left, face turned to viewer, sunlit deep forest; fierce clean shapes, not huge boss scale.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m094.png",
+      "runtime": "assets/cards/m094.webp",
+      "thumbnail": "assets/thumbs/m094.webp"
+    },
+    {
+      "id": "m095",
+      "name": "심연의 외눈",
+      "rarity": "E",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One floating GAZER monster, round deep purple solid body, EXACTLY ONE large central amber eye, small fanged mouth underneath and six SHORT curled tentacles without extra eyes. Close dramatic three-quarter tilted hovering pose at left foreground, eye looking right, sunlit ancient sealed vault. Smooth simple surfaces, no gore.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m095.png",
+      "runtime": "assets/cards/m095.webp",
+      "thumbnail": "assets/thumbs/m095.webp"
+    },
+    {
+      "id": "m096",
+      "name": "사슬 악마",
+      "rarity": "E",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One lean dark red horned CHAIN DEMON with two curved horns, no wings, narrow golden eyes and simple angular face, iron wrist cuffs and ragged dark trousers. Close waist-up torso twist, one arm drawing a chain across lower foreground and other pulling upward, medieval bell tower at sunset. Epic threatening, no excessive spikes.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m096.png",
+      "runtime": "assets/cards/m096.webp",
+      "thumbnail": "assets/thumbs/m096.webp"
+    },
+    {
+      "id": "m097",
+      "name": "카르베론",
+      "rarity": "SR",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One CERBERUS with EXACTLY THREE distinct black canine heads sharing ONE powerful four-legged body and ONE tail. Large CLOSE low three-quarter guarding pose, one forepaw advanced, central head looking left, side heads scanning opposite directions. Ember-gold simple mane accents, bronze gate at warm dusk, SR majestic threat, no gore, heads fully readable.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m097.png",
+      "runtime": "assets/cards/m097.webp",
+      "thumbnail": "assets/thumbs/m097.webp"
+    },
+    {
+      "id": "m098",
+      "name": "라그나로크",
+      "rarity": "SR",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One majestic enormous ROC bird with silver-blue broad feather groups, stern gold eyes and powerful beak. CLOSE aerial three-quarter banking pose, body and partly cropped wing tips dominating portrait, one talon forward, other tucked. Storm clouds opening to warm golden light and tiny far cliffs as scale cues; SR, no distant small bird, no flock.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m098.png",
+      "runtime": "assets/cards/m098.webp",
+      "thumbnail": "assets/thumbs/m098.webp"
+    },
+    {
+      "id": "m099",
+      "name": "탈라소스",
+      "rarity": "SR",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One KRAKEN octopus sea monster, deep teal mantle, two sharp amber eyes, exactly eight broad tentacles with simplified suction rows. CLOSE three-quarter view rising beside a sunken castle arch at water surface; arms form varied open curves around foreground and frame without hiding eyes. Warm sea light, SR commanding, no extra animals or ships in focus.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m099.png",
+      "runtime": "assets/cards/m099.webp",
+      "thumbnail": "assets/thumbs/m099.webp"
+    },
+    {
+      "id": "m100",
+      "name": "아르카돈",
+      "rarity": "SSR",
+      "prompt": "Use case: stylized-concept. ONE 1024x1536 portrait monster illustration for the same medieval fantasy card game as the supplied STYLE REFERENCE. Create the NEW subject specified below; the reference only controls line quality, color, simple facial treatment and warm painterly atmosphere, NOT anatomy, species, pose or background. Clean 2D anime illustration, confident economical outlines, SMOOTH SIMPLE FACES AND SKIN, broad soft cel-shaded color shapes, lightly painted scenic backdrop. NO pores, detailed wrinkles, veins, warts, dense crosshatching, photographic detail, 3D or hyperrealism. Clear nonhuman hostile/wary expression, not friendly or cute; C/N are modest ordinary enemies, R intermediate, E/SR/SSR appropriately stronger without grotesque excess. CRITICAL: monster must be LARGE, 75-90 percent of image height and most foreground, readable close or medium-close framing. Distinct action pose and viewing angle as specified, not a tiny figure in a wide landscape. Keep face and defining anatomy readable. No text, card frame, letters, logos, watermark, blood or gore. SUBJECT: One ancient DRAGON, EXACTLY ONE head, FOUR legs plus TWO separate wings, ONE long tail. Deep emerald body, ivory chest plates and restrained gold horn crests, clear simply shaded scales and intelligent fierce golden eye. Monumental CLOSE low three-quarter pose on a sunlit ruined throne platform: foreclaw large at lower left, chest and head angled toward upper right, one wing opening behind and other half folded. Creature fills 85 percent frame; SSR regal powerful beauty in warm luminous fantasy palette, no distant full landscape, no extra heads, no rider, no intricate skin texture.",
+      "reference": "assets/cards/m001.webp",
+      "original": "assets/cards/m100.png",
+      "runtime": "assets/cards/m100.webp",
+      "thumbnail": "assets/thumbs/m100.webp"
+    }
+  ]
+}

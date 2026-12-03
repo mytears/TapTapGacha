@@ -13,14 +13,15 @@ test('fixed order has unique existing IDs and places future cards last by Korean
   assert.deepEqual([additions[0],last,additions[1],first,additions[2]].sort(compareCardOrder).map(c=>c.id),
     [first.id,last.id,'future-b','future-z','future-a']);
 });
-test('400 unique cards, 300 characters, 50 items and 50 monsters',()=>{
-  assert.equal(CARDS.length,400);assert.equal(new Set(CARDS.map(c=>c.id)).size,400);
+test('450 unique cards, 300 characters, 50 items and 100 monsters',()=>{
+  assert.equal(CARDS.length,450);assert.equal(new Set(CARDS.map(c=>c.id)).size,450);
   assert.equal(CARDS.filter(c=>c.type==='character').length,300);
   assert.equal(CARDS.filter(c=>c.type==='item').length,50);
+  assert.equal(CARDS.filter(c=>c.type==='monster').length,100);
   assert.equal(CARDS.filter(c=>c.gender==='남성').length,150);
   assert.equal(CARDS.filter(c=>c.gender==='여성').length,150);
-  assert.equal(new Set(CARDS.map(c=>c.name)).size,400);
-  assert.equal(new Set(CARDS.map(c=>c.art)).size,400);
+  assert.equal(new Set(CARDS.map(c=>c.name)).size,450);
+  assert.equal(new Set(CARDS.map(c=>c.art)).size,450);
   for(const c of CARDS){assert.ok(c.name&&c.title&&c.description.length>20&&c.art);assert.ok(RARITIES.some(r=>r.id===c.rarity));}
 });
 test('expansion adds 15 mature humans, 15 elderly humans and 20 elves',()=>{
@@ -182,7 +183,7 @@ test('inventory and codex keep the fixed order across filters, navigation and re
     assert.deepEqual(visibleCardIds(game).filter(id=>BY_ID[id].type!=='monster'),CARD_ORDER);
   }
   game.elements.rarityFilters.listeners.click({target:{closest:()=>({dataset:{rarity:'SSR'}})}});
-  assert.deepEqual(visibleCardIds(game),CARD_ORDER.filter(id=>BY_ID[id].rarity==='SSR'));
+  assert.deepEqual(visibleCardIds(game),[...CARD_ORDER.filter(id=>BY_ID[id].rarity==='SSR'),'m100']);
   game.elements.rarityFilters.listeners.click({target:{closest:()=>({dataset:{rarity:'all'}})}});
   for(const sort of ['count','recent']){
     game.elements.sortSelect.listeners.change({target:{value:sort}});
@@ -200,8 +201,8 @@ test('new cards follow existing cards within their rarity while selected sort pr
   const game=bootGame({version:1,owned:{c001:{count:8,last:20},c010:{count:1,last:10}},favorites:[]},0,[...additions,...CARDS]);
   game.nav[2].listeners.click();
   const existingSSR=CARD_ORDER.filter(id=>BY_ID[id].rarity==='SSR');
-  assert.deepEqual(visibleCardIds(game).slice(0,existingSSR.length+2),[...existingSSR,'future-z','future-a']);
-  assert.equal(BY_ID[visibleCardIds(game)[existingSSR.length+2]].rarity,'SR');
+  assert.deepEqual(visibleCardIds(game).slice(0,existingSSR.length+3),[...existingSSR,'future-z','m100','future-a']);
+  assert.equal(BY_ID[visibleCardIds(game)[existingSSR.length+3]].rarity,'SR');
   game.nav[1].listeners.click();
   assert.deepEqual(visibleCardIds(game),['c010','c001']);
   for(const sort of ['count','recent']){
@@ -226,7 +227,7 @@ test('game shows pity progress, owned types without duplicates, exact rates, and
   assert.equal(elements.itemTypeCount.textContent,'1종');
   nav[2].listeners.click();
   assertDescending();
-  assert.equal(elements.collectionSubtitle.textContent,'300명의 동료 · 50가지 보물 · 50종의 몬스터.');
+  assert.equal(elements.collectionSubtitle.textContent,'300명의 동료 · 50가지 보물 · 100종의 몬스터.');
   assert.equal(elements.characterTypeCount.textContent,'300종');
   assert.equal(elements.itemTypeCount.textContent,'50종');
   nav[1].listeners.click();
@@ -270,8 +271,8 @@ test('game leaves natural highs unlabelled and starts old saves at a fresh pity 
   assert.match(game.elements.bonusProgress.textContent,/확정까지 100장/);
 });
 
-test('monster expansion has exactly C20 N15 R10 E5, one ghost and unique beasts',()=>{
-  const monsters=CARDS.filter(c=>c.type==='monster');
+test('original monster expansion keeps exactly C20 N15 R10 E5',()=>{
+  const monsters=CARDS.filter(c=>c.edition==='숲 너머의 몬스터');
   assert.equal(monsters.length,50);
   assert.deepEqual(Object.fromEntries(RARITIES.map(r=>[r.id,monsters.filter(c=>c.rarity===r.id).length])),{C:20,N:15,R:10,E:5,SR:0,SSR:0});
   for(let i=1;i<=50;i++)assert.ok(BY_ID['m'+String(i).padStart(3,'0')]);
@@ -292,12 +293,33 @@ test('monster inventory, codex, search, details and saves use their own type',()
   assert.match(game.elements.detailContent.innerHTML,/오크/);
   assert.doesNotMatch(game.elements.detailContent.innerHTML,/undefined|TREASURES OF THE FOREST/);
   game.nav[2].listeners.click();
-  assert.equal(game.elements.monsterTypeCount.textContent,'50종');
-  assert.equal(visibleCardIds(game).length,50);
+  assert.equal(game.elements.monsterTypeCount.textContent,'100종');
+  assert.equal(visibleCardIds(game).length,100);
   game.elements.rarityFilters.listeners.click({target:{closest:()=>({dataset:{rarity:'E'}})}});
-  assert.equal(visibleCardIds(game).length,5);
+  assert.equal(visibleCardIds(game).length,10);
   assert.ok(visibleCardIds(game).every(id=>BY_ID[id].type==='monster'&&BY_ID[id].rarity==='E'));
+  game.elements.rarityFilters.listeners.click({target:{closest:()=>({dataset:{rarity:'SR'}})}});
+  assert.deepEqual(new Set(visibleCardIds(game)),new Set(['m097','m098','m099']));
+  game.elements.rarityFilters.listeners.click({target:{closest:()=>({dataset:{rarity:'SSR'}})}});
+  assert.deepEqual(visibleCardIds(game),['m100']);
   game.elements.rarityFilters.listeners.click({target:{closest:()=>({dataset:{rarity:'all'}})}});
   game.elements.searchInput.listeners.input({target:{value:'거미'}});
   assert.deepEqual(visibleCardIds(game),['m010']);
+});
+
+test('second monster expansion adds 50 new species with SR3 SSR1 and keeps original cards',()=>{
+  const fs=require('node:fs'),path=require('node:path');
+  const old=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/monster-cards.json'),'utf8'));
+  for(const {appearance,...card} of old)assert.deepEqual(BY_ID[card.id],card);
+  const added=CARDS.filter(c=>c.edition==='미지의 땅의 몬스터');
+  assert.equal(added.length,50);
+  assert.deepEqual(Object.fromEntries(RARITIES.map(r=>[r.id,added.filter(c=>c.rarity===r.id).length])),{C:18,N:14,R:9,E:5,SR:3,SSR:1});
+  const oldSpecies=new Set(old.map(c=>c.species));
+  assert.ok(added.every(c=>!oldSpecies.has(c.species)));
+  assert.equal(new Set(added.map(c=>c.species)).size,50);
+  for(let i=51;i<=100;i++)assert.ok(BY_ID['m'+String(i).padStart(3,'0')]);
+  const monsters=CARDS.filter(c=>c.type==='monster');
+  assert.equal(monsters.filter(c=>c.species==='유령').length,1);
+  const beasts=monsters.filter(c=>c.creatureGroup==='beast');
+  assert.equal(new Set(beasts.map(c=>c.species)).size,beasts.length);
 });

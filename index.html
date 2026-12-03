@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#102b28">
-  <meta name="description" content="달빛의 숲에서 시작되는 작은 모험. 캐릭터 300종, 아이템 50종과 몬스터 50종을 만나는 판타지 카드 수집 게임, 탭탭가챠.">
+  <meta name="description" content="달빛의 숲에서 시작되는 작은 모험. 캐릭터 300종, 아이템 50종과 몬스터 100종을 만나는 판타지 카드 수집 게임, 탭탭가챠.">
   <title>탭탭가챠 · 달빛의 숲</title>
   <link rel="icon" type="image/svg+xml" href="assets/emblem.svg">
   <link rel="manifest" href="manifest.webmanifest">
@@ -21,7 +21,7 @@
     <section id="titleScreen" class="screen title-screen">
       <div class="title-top"><span class="eyebrow">A LITTLE MAGIC, EVERY TAP</span><div class="utility"><button class="icon-button sound-toggle" aria-label="소리 켜기" title="소리 켜기"></button><button class="icon-button fullscreen-toggle" aria-label="전체 화면" title="전체 화면"></button></div></div>
       <div class="title-center"><div class="brand-crest" aria-hidden="true"><img src="assets/emblem.svg" alt=""></div><p class="title-overline">THE FOREST OF DESTINY</p><h1>탭탭<span>가챠</span></h1><div class="title-rule"><span>✦</span></div><p class="title-description">작은 탭 하나, 운명 같은 만남.</p><p class="title-subdescription">달빛의 숲에서 당신의 이야기를 모아보세요</p></div>
-      <div class="start-area"><button id="startButton" class="gold-button start-button"><span>모험 시작하기</span><span class="button-spark">✦</span></button><p>300명의 동료 · 50가지 보물 · 50종의 몬스터</p></div>
+      <div class="start-area"><button id="startButton" class="gold-button start-button"><span>모험 시작하기</span><span class="button-spark">✦</span></button><p>300명의 동료 · 50가지 보물 · 100종의 몬스터</p></div>
       <footer class="title-footer"><span>TAP TAP GACHA</span><span>FOREST CHAPTER 01 <i>·</i> HTML EDITION</span></footer>
     </section>
 
@@ -48,7 +48,7 @@
       </div>
 
       <div id="collectionView" class="view collection-view" hidden>
-        <div class="collection-topline"><div><p class="eyebrow" id="collectionEyebrow">YOUR LITTLE TREASURES</p><h2 id="collectionTitle">나의 인벤토리</h2><p id="collectionSubtitle">숲에서 만난 모든 인연을 이곳에.</p></div><div class="collection-progress"><span id="progressText">수집한 카드 0 / 400</span><div class="progress-track"><div id="progressFill"></div></div><small id="totalCopies">누적 획득 0장</small></div></div>
+        <div class="collection-topline"><div><p class="eyebrow" id="collectionEyebrow">YOUR LITTLE TREASURES</p><h2 id="collectionTitle">나의 인벤토리</h2><p id="collectionSubtitle">숲에서 만난 모든 인연을 이곳에.</p></div><div class="collection-progress"><span id="progressText">수집한 카드 0 / 450</span><div class="progress-track"><div id="progressFill"></div></div><small id="totalCopies">누적 획득 0장</small></div></div>
         <div class="collection-toolbar"><div class="type-tabs" aria-label="카드 종류"><button class="active" data-type="all">전체</button><button data-type="character">캐릭터 <span id="characterTypeCount">0종</span></button><button data-type="item">아이템 <span id="itemTypeCount">0종</span></button><button data-type="monster">몬스터 <span id="monsterTypeCount">0종</span></button><button data-type="favorite" aria-label="즐겨찾기">♡ 즐겨찾기</button></div><div class="collection-controls"><label class="search-box"><span data-icon="search"></span><input id="searchInput" type="search" placeholder="이름·직업·종족 검색" aria-label="카드 이름 검색" maxlength="50"></label><select id="sortSelect" aria-label="카드 정렬"><option value="rarity">높은 등급순</option><option value="count">보유 개수 많은 순</option><option value="recent">최근 획득순</option><option value="name">이름순</option></select></div></div>
         <div class="rarity-filters" id="rarityFilters" aria-label="등급 필터"></div>
         <div class="collection-grid" id="collectionGrid"></div><div class="empty-state" id="emptyState" hidden><span data-icon="cards"></span><h3>아직 만나지 못한 이야기</h3><p>첫 소환으로 나만의 컬렉션을 시작해 보세요.</p><button class="outline-button" id="emptySummonButton">소환의 숲으로</button></div>
