@@ -4,6 +4,7 @@
   const {compareCardOrder}=GachaCardOrder;
   const CHARACTER_COUNT=CARDS.filter(c=>c.type==='character').length;
   const ITEM_COUNT=CARDS.filter(c=>c.type==='item').length;
+  const MONSTER_COUNT=CARDS.filter(c=>c.type==='monster').length;
   const $=id=>document.getElementById(id);
   const icon=name=>`<svg aria-hidden="true"><use href="#icon-${name}"></use></svg>`;
   const tier=id=>RARITIES.find(r=>r.id===id);
@@ -99,7 +100,7 @@
   }
   function cardFace(card,{isNew=false,copies=false,locked=false,hd=false}={}){
     const r=tier(card.rarity);
-    const profession=card.type==='character'?PROFESSIONS[card.profession]:{name:card.category,icon:'treasure'};
+    const profession=card.type==='character'?PROFESSIONS[card.profession]:card.type==='monster'?{name:card.species,icon:'monster'}:{name:card.category,icon:'treasure'};
     const art=hd?card.art:`assets/thumbs/${card.id}.webp`;
     return `<img class="card-art" src="${art}" alt="" loading="${hd?'eager':'lazy'}" decoding="async">${locked?'<span class="card-veil" aria-hidden="true"></span>':''}<span class="card-rarity" aria-label="${r.name}">${r.id}</span><span class="card-type-icon" role="img" aria-label="${profession.name}" title="${profession.name}">${icon(profession.icon)}</span>${isNew?'<span class="card-new">NEW</span>':''}${locked?'<span class="lock-label"><b>✧</b>미수집</span>':''}<div class="card-info"><p class="card-title">${card.title}</p><p class="card-name">${card.name}</p><p class="card-stars" aria-hidden="true">${'✦ '.repeat(r.stars)}</p></div>${copies?`<span class="card-copy">×${state.owned[card.id]?.count||0}</span>`:''}${state.favorites.includes(card.id)?'<span class="card-favorite" aria-label="즐겨찾기">♥</span>':''}`;
   }
@@ -220,7 +221,7 @@
     clearTimeout(detailTimer);detailCard=card;detailReady=!animate;
     const r=tier(card.rarity),owned=state.owned[card.id],favorite=state.favorites.includes(card.id);
     const locked=!owned,special=animate&&rank(r.id)>=4&&!motionReduced();
-    $('detailContent').innerHTML=`<div class="detail-layout" style="--rarity:${r.color}"><div class="detail-card-wrap ${animate?'revealing':locked?'':'unveiled'} ${locked?'':'tier-glow-'+r.id}" style="--rarity:${r.color}"><div class="reveal-aura" aria-hidden="true"><i class="aura-ring"></i><i class="aura-ring outer"></i><i class="aura-stars"></i></div><div class="detail-shaker ${special?'is-charging':''}"><div class="detail-flipper ${animate?'':'still'}">${animate?cardBack():''}<div class="game-card tier-${r.id}${locked?' is-locked':''}" style="--rarity:${r.color}">${cardFace(card,{hd:true,locked})}</div></div></div></div><div class="detail-text ${animate?'pending':''}"><p class="detail-category">${card.type==='character'?card.faction:'TREASURES OF THE FOREST'}</p><span class="detail-rarity">${r.id} · ${r.name}</span><h2>${card.name}${isNew?'<span class="detail-new">NEW</span>':''}</h2><p class="detail-subtitle">${card.title}</p><p class="detail-description">${locked?'아직 만나지 못한 인연이에요. 소환으로 획득하면 온전한 모습과 이야기가 공개됩니다.':card.description}</p><div class="detail-meta"><span>${card.type==='character'?card.gender:card.category}</span><span>${owned?`보유 ${owned.count.toLocaleString('ko-KR')}장`:'아직 발견하지 못했어요'}</span></div><div class="detail-actions"><button class="gold-button" id="detailContinue" ${animate?'disabled':''}>닫기</button>${owned?`<button class="favorite-button" id="favoriteButton" aria-label="${favorite?'즐겨찾기 해제':'즐겨찾기 추가'}" aria-pressed="${favorite}">${favorite?'♥':'♡'}</button>`:''}</div></div></div>`;
+    $('detailContent').innerHTML=`<div class="detail-layout" style="--rarity:${r.color}"><div class="detail-card-wrap ${animate?'revealing':locked?'':'unveiled'} ${locked?'':'tier-glow-'+r.id}" style="--rarity:${r.color}"><div class="reveal-aura" aria-hidden="true"><i class="aura-ring"></i><i class="aura-ring outer"></i><i class="aura-stars"></i></div><div class="detail-shaker ${special?'is-charging':''}"><div class="detail-flipper ${animate?'':'still'}">${animate?cardBack():''}<div class="game-card tier-${r.id}${locked?' is-locked':''}" style="--rarity:${r.color}">${cardFace(card,{hd:true,locked})}</div></div></div></div><div class="detail-text ${animate?'pending':''}"><p class="detail-category">${card.type!=='item'?card.faction:'TREASURES OF THE FOREST'}</p><span class="detail-rarity">${r.id} · ${r.name}</span><h2>${card.name}${isNew?'<span class="detail-new">NEW</span>':''}</h2><p class="detail-subtitle">${card.title}</p><p class="detail-description">${locked?'아직 만나지 못한 인연이에요. 소환으로 획득하면 온전한 모습과 이야기가 공개됩니다.':card.description}</p><div class="detail-meta"><span>${card.type==='character'?card.gender:card.type==='monster'?card.species:card.category}</span><span>${owned?`보유 ${owned.count.toLocaleString('ko-KR')}장`:'아직 발견하지 못했어요'}</span></div><div class="detail-actions"><button class="gold-button" id="detailContinue" ${animate?'disabled':''}>닫기</button>${owned?`<button class="favorite-button" id="favoriteButton" aria-label="${favorite?'즐겨찾기 해제':'즐겨찾기 추가'}" aria-pressed="${favorite}">${favorite?'♥':'♡'}</button>`:''}</div></div></div>`;
     $('revealParticles').innerHTML='';
     $('detailDialog').showModal();
     if(animate){
@@ -249,11 +250,12 @@
     const codex=collectionMode==='codex';
     $('collectionEyebrow').textContent=codex?'EVERY STORY HAS A PLACE':'YOUR LITTLE TREASURES';
     $('collectionTitle').textContent=codex?'숲의 카드 도감':'나의 인벤토리';
-    $('collectionSubtitle').textContent=codex?`${CHARACTER_COUNT}명의 동료와 ${ITEM_COUNT}가지 보물.`:'숲에서 만난 모든 인연을 이곳에.';
+    $('collectionSubtitle').textContent=codex?`${CHARACTER_COUNT}명의 동료 · ${ITEM_COUNT}가지 보물 · ${MONSTER_COUNT}종의 몬스터.`:'숲에서 만난 모든 인연을 이곳에.';
     const available=codex?CARDS:CARDS.filter(card=>state.owned[card.id]);
     $('characterTypeCount').textContent=`${available.filter(card=>card.type==='character').length}종`;
     $('itemTypeCount').textContent=`${available.filter(card=>card.type==='item').length}종`;
     $('rarityFilters').innerHTML=`<button class="rarity-chip ${rarityFilter==='all'?'active':''}" data-rarity="all">전체 등급</button>`+RARITIES.map(r=>`<button class="rarity-chip ${rarityFilter===r.id?'active':''}" data-rarity="${r.id}" style="--rarity:${r.color}"><i class="rarity-dot"></i>${r.id} <span>${r.name}</span></button>`).join('');
+    $('monsterTypeCount').textContent=String(available.filter(card=>card.type==='monster').length)+'종';
     document.querySelectorAll('[data-type]').forEach(b=>b.classList.toggle('active',b.dataset.type===typeFilter));
     let list=CARDS.filter(c=>(codex||state.owned[c.id])&&(typeFilter==='all'||(typeFilter==='favorite'?state.favorites.includes(c.id):c.type===typeFilter))&&(rarityFilter==='all'||c.rarity===rarityFilter)&&(!search||`${c.name} ${c.title} ${PROFESSIONS[c.profession]?.name||''} ${c.faction} ${c.description} ${c.race||""} ${c.ageGroup||""} ${c.edition||""} ${(c.tags||[]).join(" ")}`.toLowerCase().includes(search)));
     list.sort((a,b)=>{

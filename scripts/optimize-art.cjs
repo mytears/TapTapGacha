@@ -11,7 +11,7 @@ let lastProgress=-1;
 async function exists(file){try{await fs.access(file);return true;}catch{return false;}}
 async function pass(){
   await fs.mkdir(thumbs,{recursive:true});
-  const names=(await fs.readdir(source)).filter(name=>/^[ci]\d{3}\.png$/.test(name)&&expected.has(name.slice(0,-4)));
+  const names=(await fs.readdir(source)).filter(name=>/^[cim]\d{3}\.png$/.test(name)&&expected.has(name.slice(0,-4)));
   let optimized=0;
   for(const name of names){
     const stem=name.slice(0,-4),full=path.join(source,stem+'.webp'),small=path.join(thumbs,stem+'.webp');

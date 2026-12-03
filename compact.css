@@ -19,3 +19,8 @@
   .banner-art { display: none; }
   .summon-description { margin: 10px 0; }
 }
+
+/* Keep all five type tabs reachable on narrow screens. */
+.collection-toolbar { flex-wrap: wrap; }
+.type-tabs { max-width: 100%; overflow-x: auto; gap: clamp(10px, 1.5vw, 24px); }
+.type-tabs button { flex-shrink: 0; white-space: nowrap; }

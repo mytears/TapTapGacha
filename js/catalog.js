@@ -4205,6 +4205,958 @@
       ]
     }
   ];
+  const monsters = [
+  {
+    "id": "m001",
+    "name": "이끼길 오크",
+    "title": "숲길의 정찰꾼",
+    "species": "오크",
+    "race": "오크",
+    "faction": "이끼엄니 부족",
+    "description": "무성한 숲길에 숨어 여행자를 노리는 오크. 덤불이 흔들리는 순간, 녹슨 창끝이 먼저 어둠을 찢고 튀어나온다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m001.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m002",
+    "name": "돌망치 오크",
+    "title": "채석장의 일꾼",
+    "species": "오크",
+    "race": "오크",
+    "faction": "이끼엄니 부족",
+    "description": "버려진 채석장을 차지한 난폭한 오크. 거대한 돌망치가 떨어질 때마다 바위와 갑옷이 함께 으스러진다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m002.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m003",
+    "name": "잿불 오크",
+    "title": "약탈지의 방화꾼",
+    "species": "오크",
+    "race": "오크",
+    "faction": "이끼엄니 부족",
+    "description": "약탈한 야영지를 불태우는 오크. 검게 그을린 얼굴 아래 드러난 송곳니가 타오르는 불씨를 받아 번뜩인다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m003.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m004",
+    "name": "주머니 고블린",
+    "title": "길목의 약탈자",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "길목의 짐마차를 습격하는 고블린. 보물을 움켜쥔 손보다 녹슨 단검을 내미는 손이 훨씬 빠르다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m004.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m005",
+    "name": "갱도 고블린",
+    "title": "낡은 광산의 곡괭이",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "폐광에 들어온 침입자를 뒤쫓는 고블린. 갱도 깊숙한 곳에서 곡괭이 긁는 소리가 들리면 이미 포위된 것이다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m005.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m006",
+    "name": "버섯 고블린",
+    "title": "독숲의 매복자",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "독버섯이 자라는 숲을 배회하는 고블린. 누더기 소매 아래 숨긴 칼날에는 지독한 독이 발려 있다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m006.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m007",
+    "name": "풀숲 뱀",
+    "title": "초록 비늘의 잠복자",
+    "species": "뱀",
+    "race": "뱀",
+    "faction": "안개습지",
+    "description": "풀잎에 몸을 숨긴 채 발목을 노리는 독사. 노란 눈동자가 가늘어지는 순간 독니가 바람보다 먼저 날아든다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m007.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "뱀"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m008",
+    "name": "돌틈 지네",
+    "title": "폐허의 많은 발",
+    "species": "지네",
+    "race": "지네",
+    "faction": "무너진 성채",
+    "description": "돌 틈에 숨었다가 수십 개의 다리로 빠르게 달려드는 지네. 갑옷 같은 등껍질 아래 날카로운 집게턱을 감추고 있다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m008.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "지네"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m009",
+    "name": "모래 전갈",
+    "title": "황무지의 독침",
+    "species": "전갈",
+    "race": "전갈",
+    "faction": "그늘숲",
+    "description": "모래 아래에서 집게와 독침만 드러내는 전갈. 발소리가 가까워지면 굽힌 꼬리를 세우고 사냥을 준비한다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m009.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "전갈"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m010",
+    "name": "광산 거미",
+    "title": "갱도의 그림자",
+    "species": "거미",
+    "race": "거미",
+    "faction": "검은갱도",
+    "description": "빛을 피해 갱도 천장에 매달린 거대한 거미. 등불이 꺼지면 바위 긁는 여덟 발의 소리가 사방에서 들린다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m010.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "거미"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m011",
+    "name": "촛불 유령",
+    "title": "빈 예배당의 불빛",
+    "species": "유령",
+    "race": "유령",
+    "faction": "달무덤",
+    "description": "버려진 예배당의 촛불을 꺼뜨리는 유령. 불꽃이 사그라들 때마다 텅 빈 눈구멍이 더 가까이 다가온다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m011.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "유령"
+    ],
+    "creatureGroup": "ghost"
+  },
+  {
+    "id": "m012",
+    "name": "날개 마도서",
+    "title": "금서고의 탈주자",
+    "species": "마도서",
+    "race": "마도서",
+    "faction": "달무덤",
+    "description": "금서고의 봉인을 찢고 날아다니는 살아 있는 책. 함부로 펼친 페이지는 날카로운 종잇날이 되어 손을 덮친다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m012.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "마도서"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m013",
+    "name": "새잎 슬라임",
+    "title": "녹색 산성의 포식자",
+    "species": "슬라임",
+    "race": "슬라임",
+    "faction": "그늘숲",
+    "description": "숲바닥의 낙엽을 녹이며 기어가는 산성 슬라임. 입처럼 갈라진 몸속에서는 삼킨 갑옷의 조각들이 떠다닌다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m013.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "슬라임"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m014",
+    "name": "물방울 슬라임",
+    "title": "샘 아래의 굶주림",
+    "species": "슬라임",
+    "race": "슬라임",
+    "faction": "안개습지",
+    "description": "버려진 샘을 차지한 포식성 슬라임. 고요한 수면에 손을 대면 날카로운 물의 촉수가 순식간에 덮쳐 온다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m014.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "슬라임"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m015",
+    "name": "황혼 박쥐",
+    "title": "종탑의 날갯짓",
+    "species": "박쥐",
+    "race": "박쥐",
+    "faction": "무너진 성채",
+    "description": "폐허의 종탑에서 날아오르는 흡혈 박쥐. 찢어진 날개가 달을 가리면 아래를 향한 송곳니가 드러난다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m015.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "박쥐"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m016",
+    "name": "하수구 들쥐",
+    "title": "배수로의 잽싼 발",
+    "species": "들쥐",
+    "race": "들쥐",
+    "faction": "무너진 성채",
+    "description": "성 아래 하수도를 장악한 거대 들쥐. 젖은 돌바닥에 발톱을 세우고 침입자의 목을 향해 달려든다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m016.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "들쥐"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m017",
+    "name": "걸음버섯",
+    "title": "독포자의 잠식자",
+    "species": "버섯괴물",
+    "race": "버섯괴물",
+    "faction": "그늘숲",
+    "description": "썩은 나무에서 기어나온 독버섯 괴물. 갈라진 갓 아래의 입이 열리면 질식할 듯한 포자가 쏟아진다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m017.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "버섯괴물"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m018",
+    "name": "흙귀 코볼트",
+    "title": "동굴의 칼날",
+    "species": "코볼트",
+    "race": "코볼트",
+    "faction": "검은갱도",
+    "description": "좁은 동굴에서 떼를 지어 사냥하는 코볼트. 흙빛 비늘과 짧은 칼날을 숨기고 어둠 속에서 기회를 기다린다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m018.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "코볼트"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m019",
+    "name": "녹슨 해골",
+    "title": "잊힌 보초병",
+    "species": "해골",
+    "race": "해골",
+    "faction": "달무덤",
+    "description": "무덤 문을 넘어온 자를 베는 해골 병사. 텅 빈 눈에 붉은 불빛이 켜지면 녹슨 검도 멈추지 않는다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m019.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "해골"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m020",
+    "name": "가시등 멧돼지",
+    "title": "덤불의 돌진꾼",
+    "species": "멧돼지",
+    "race": "멧돼지",
+    "faction": "그늘숲",
+    "description": "등의 가시털을 곤두세우고 돌진하는 멧돼지. 부러진 방패가 걸린 엄니는 숲의 수많은 싸움을 말해 준다.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m020.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "멧돼지"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m021",
+    "name": "철방패 오크",
+    "title": "협곡의 문지기",
+    "species": "오크",
+    "race": "오크",
+    "faction": "붉은바위 군락",
+    "description": "협곡의 입구를 틀어막은 오크 전사. 철방패를 앞세운 돌진은 좁은 길의 돌벽까지 무너뜨린다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m021.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m022",
+    "name": "사냥꾼 오크",
+    "title": "황무지의 추적자",
+    "species": "오크",
+    "race": "오크",
+    "faction": "붉은바위 군락",
+    "description": "발자국과 피 냄새를 좇는 오크 사냥꾼. 황무지 끝까지 달아나도 굽은 활의 사정거리에서 벗어나기 어렵다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m022.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m023",
+    "name": "장난꾼 고블린",
+    "title": "덫줄의 매듭장이",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "숲길에 톱니 덫을 숨기는 고블린. 밧줄이 팽팽해지는 소리를 들으면 그늘에서 비열한 눈빛이 번뜩인다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m023.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m024",
+    "name": "횃불 고블린",
+    "title": "땅굴의 방화꾼",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "횃불로 도망칠 길을 막는 고블린. 뜨거운 연기 너머에서 낡은 식칼을 든 그림자가 계단을 내려온다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m024.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m025",
+    "name": "수렁 두꺼비",
+    "title": "늪바닥의 매복꾼",
+    "species": "두꺼비",
+    "race": "두꺼비",
+    "faction": "안개습지",
+    "description": "진흙 속에 몸을 묻고 기다리는 거대한 두꺼비. 무심히 스쳐 간 곤충은 길게 뻗은 혀끝을 피하지 못한다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m025.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "두꺼비"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m026",
+    "name": "칼날 사마귀",
+    "title": "풀숲의 낫팔",
+    "species": "사마귀",
+    "race": "사마귀",
+    "faction": "그늘숲",
+    "description": "앞다리가 날카로운 낫처럼 휘어진 거대 사마귀. 풀잎과 함께 흔들리다가 눈앞의 먹잇감을 낚아챈다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m026.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "사마귀"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m027",
+    "name": "황무지 놀",
+    "title": "거친 웃음의 약탈자",
+    "species": "놀",
+    "race": "놀",
+    "faction": "달무덤",
+    "description": "황무지의 짐마차를 노리는 하이에나 머리의 약탈자. 구부정한 걸음 뒤로 뼈 장식이 부딪치는 소리가 따라온다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m027.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "놀"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m028",
+    "name": "해골 궁수",
+    "title": "성벽 위의 빈 시선",
+    "species": "해골",
+    "race": "해골",
+    "faction": "무너진 성채",
+    "description": "무너진 성벽에서 산 자를 겨누는 해골 궁수. 뼈마디가 삐걱거리는 소리 뒤에는 반드시 화살이 따라온다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m028.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "해골"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m029",
+    "name": "누더기 좀비",
+    "title": "폐농장의 느린 발",
+    "species": "좀비",
+    "race": "좀비",
+    "faction": "달무덤",
+    "description": "폐농장을 벗어나 굶주린 채 떠도는 좀비. 구부러진 손가락이 울타리를 긁으며 살아 있는 기척을 찾는다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m029.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "좀비"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m030",
+    "name": "그늘늑대",
+    "title": "달그늘의 송곳니",
+    "species": "늑대",
+    "race": "늑대",
+    "faction": "그늘숲",
+    "description": "달빛 아래 송곳니를 드러내는 검푸른 늑대. 낮은 으르렁거림이 끊기는 순간 숲의 그림자가 덮쳐 온다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m030.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "늑대"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m031",
+    "name": "갈대 리자드맨",
+    "title": "늪지의 창지기",
+    "species": "리자드맨",
+    "race": "리자드맨",
+    "faction": "안개습지",
+    "description": "물속에서 창끝만 내밀고 기다리는 리자드맨. 갈대가 한꺼번에 쓰러지면 비늘 덮인 사냥꾼이 모습을 드러낸다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m031.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "리자드맨"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m032",
+    "name": "나무상자 미믹",
+    "title": "보물인 척하는 이빨",
+    "species": "미믹",
+    "race": "미믹",
+    "faction": "무너진 성채",
+    "description": "보물 상자로 위장해 탐욕스러운 손길을 기다리는 미믹. 뚜껑이 열리는 순간 금화 대신 빽빽한 이빨이 드러난다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m032.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "미믹"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m033",
+    "name": "바람깃 하피",
+    "title": "절벽 둥지의 노래",
+    "species": "하피",
+    "race": "하피",
+    "faction": "붉은바위 군락",
+    "description": "절벽에서 날카로운 비명을 지르는 하피. 폭풍 같은 날갯짓 뒤로 갈고리 발톱이 먹잇감을 움켜쥔다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m033.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "하피"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m034",
+    "name": "잿불 임프",
+    "title": "화덕 틈의 장난불",
+    "species": "임프",
+    "race": "임프",
+    "faction": "붉은바위 군락",
+    "description": "꺼지지 않는 잿불 속에 숨어 사는 임프. 작은 몸을 얕보는 순간 휘어진 뿔과 날카로운 발톱이 달려든다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m034.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "임프"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m035",
+    "name": "뿌리 트렌트",
+    "title": "뒤틀린 숲의 분노",
+    "species": "트렌트",
+    "race": "트렌트",
+    "faction": "그늘숲",
+    "description": "오염된 뿌리에서 깨어난 분노의 트렌트. 입처럼 갈라진 나무껍질로 포효하며 숲길 전체를 뒤집는다.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m035.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "트렌트"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m036",
+    "name": "뼈주술 오크",
+    "title": "부족의 영혼부름꾼",
+    "species": "오크",
+    "race": "오크",
+    "faction": "붉은바위 군락",
+    "description": "뼈 지팡이로 굶주린 영혼을 부리는 오크 주술사. 푸른 불꽃 속에서 죽은 자들의 비명이 끝없이 새어 나온다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m036.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m037",
+    "name": "연금 고블린",
+    "title": "연두 연기의 실험가",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "독을 끓여 적의 요새에 흘려보내는 고블린. 연두색 연기가 피어오른 뒤에는 단단한 자물쇠도 녹아내린다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m037.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m038",
+    "name": "바실리스크",
+    "title": "석화의 황금 눈",
+    "species": "바실리스크",
+    "race": "바실리스크",
+    "faction": "안개습지",
+    "description": "황금 눈으로 살아 있는 것을 돌로 바꾸는 괴수. 폐허를 채운 조각상들은 모두 마지막 도망 자세로 굳어 있다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m038.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "바실리스크"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m039",
+    "name": "서리 정령",
+    "title": "빙굴의 차가운 심장",
+    "species": "얼음 정령",
+    "race": "얼음 정령",
+    "faction": "서리굴",
+    "description": "무너진 빙굴에서 얼음 조각을 모아 몸을 만든 정령. 둥근 핵이 빛날 때마다 주위의 공기가 서릿가루로 변한다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m039.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "얼음 정령"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m040",
+    "name": "살아 있는 갑옷",
+    "title": "빈 성의 철걸음",
+    "species": "마법 갑옷",
+    "race": "마법 갑옷",
+    "faction": "달무덤",
+    "description": "주인 없이 성의 회랑을 순찰하는 마법 갑옷. 텅 빈 투구가 돌아서면 무거운 쇳소리가 길을 가로막는다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m040.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "마법 갑옷"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m041",
+    "name": "미궁 미노타우로스",
+    "title": "돌회랑의 수문장",
+    "species": "미노타우로스",
+    "race": "미노타우로스",
+    "faction": "무너진 성채",
+    "description": "미궁의 벽을 들이받으며 침입자를 추격하는 황소 괴물. 도끼가 돌바닥을 긁는 소리는 출구에서도 들려온다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m041.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "미노타우로스"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m042",
+    "name": "다리 트롤",
+    "title": "이끼다리의 거구",
+    "species": "트롤",
+    "race": "트롤",
+    "faction": "그늘숲",
+    "description": "돌다리 아래서 여행자를 낚아채는 거대한 트롤. 이끼 덮인 몽둥이 하나로 수레와 방패를 함께 부순다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m042.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "트롤"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m043",
+    "name": "흑석 가고일",
+    "title": "첨탑의 날개돌",
+    "species": "가고일",
+    "race": "가고일",
+    "faction": "무너진 성채",
+    "description": "해가 지면 석상에서 깨어나는 성채의 포식자. 검은 돌날개가 펼쳐지고 발톱이 지붕을 긁는 소리가 울린다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m043.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "가고일"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m044",
+    "name": "달울음 늑대인간",
+    "title": "보름달의 추적자",
+    "species": "늑대인간",
+    "race": "늑대인간",
+    "faction": "그늘숲",
+    "description": "보름달 아래 이성을 잃은 늑대인간. 길게 찢어진 울음 뒤에는 발톱이 나무껍질을 찢는 소리만 남는다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m044.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "늑대인간"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m045",
+    "name": "절벽 와이번",
+    "title": "바람골의 비늘날개",
+    "species": "와이번",
+    "race": "와이번",
+    "faction": "붉은바위 군락",
+    "description": "벼랑 사이로 급강하해 사냥하는 와이번. 독가시 꼬리가 지나간 뒤에는 바람조차 날카롭게 갈라진다.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m045.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "와이번"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m046",
+    "name": "그롬바르",
+    "title": "붉은엄니의 오크 대장",
+    "species": "오크",
+    "race": "오크",
+    "faction": "붉은바위 군락",
+    "description": "공포와 힘으로 부족들을 굴복시킨 오크 대장. 전쟁도끼를 치켜들 때마다 붉은 협곡 전체에 포효가 울린다.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m046.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m047",
+    "name": "기즐락",
+    "title": "녹슨왕관의 고블린 왕",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "빼앗은 무기로 왕좌를 쌓은 잔혹한 고블린 왕. 삐뚤어진 왕관 아래의 눈은 신하의 작은 두려움도 놓치지 않는다.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m047.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m048",
+    "name": "키메라",
+    "title": "세 야성의 합성수",
+    "species": "키메라",
+    "race": "키메라",
+    "faction": "서리굴",
+    "description": "사자의 힘과 산양의 뿔, 용의 날개를 지닌 합성수. 각기 다른 본능이 한 몸에서 깨어나 바위산을 뒤흔든다.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m048.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "키메라"
+    ],
+    "creatureGroup": "beast"
+  },
+  {
+    "id": "m049",
+    "name": "모르티스",
+    "title": "푸른왕관의 리치",
+    "species": "리치",
+    "race": "리치",
+    "faction": "달무덤",
+    "description": "멸망한 왕국의 영혼을 묶어 둔 해골 마법왕. 푸른 왕관이 타오르면 무덤 아래 잠든 병사들이 다시 눈을 뜬다.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m049.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "리치"
+    ],
+    "creatureGroup": "monster"
+  },
+  {
+    "id": "m050",
+    "name": "네르가스",
+    "title": "늪왕관의 세 머리 히드라",
+    "species": "히드라",
+    "race": "히드라",
+    "faction": "안개습지",
+    "description": "가라앉은 왕궁을 차지한 세 머리의 늪 괴수. 서로 다른 방향을 노리는 독니 때문에 어느 쪽으로도 도망칠 수 없다.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m050.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "히드라"
+    ],
+    "creatureGroup": "beast"
+  }
+];
   const PROFESSIONS = {
     mage:{name:'마법사',icon:'mage'}, archer:{name:'궁수',icon:'archer'},
     warrior:{name:'전사',icon:'warrior'}, cook:{name:'요리사',icon:'cook'},
@@ -4229,7 +5181,7 @@
     other:[6,11,16,31,81,82,86,91,92,97,116,141]
   };
   const professionById = Object.fromEntries(Object.entries(professionGroups).flatMap(([profession,ids])=>ids.map(id=>[`c${String(id).padStart(3,'0')}`,profession])));
-  const CARDS = [...characters,...expandedCharacters,...youngElves,...variedCharacters,...widerWorldCharacters,...radiantCharacters].map(card=>({...card,profession:card.profession||professionById[card.id]||'other'})).concat(items);
+  const CARDS = [...characters,...expandedCharacters,...youngElves,...variedCharacters,...widerWorldCharacters,...radiantCharacters].map(card=>({...card,profession:card.profession||professionById[card.id]||'other'})).concat(items,monsters);
   const BY_ID = Object.fromEntries(CARDS.map(card=>[card.id,card]));
   const random = () => { if(root.crypto?.getRandomValues) { const x=new Uint32Array(1); root.crypto.getRandomValues(x); return x[0]/4294967296; } return Math.random(); };
   function drawCard(rng=random) {

@@ -13,14 +13,14 @@ test('fixed order has unique existing IDs and places future cards last by Korean
   assert.deepEqual([additions[0],last,additions[1],first,additions[2]].sort(compareCardOrder).map(c=>c.id),
     [first.id,last.id,'future-b','future-z','future-a']);
 });
-test('350 unique cards, 300 characters with 150 men and 150 women, 50 items',()=>{
-  assert.equal(CARDS.length,350);assert.equal(new Set(CARDS.map(c=>c.id)).size,350);
+test('400 unique cards, 300 characters, 50 items and 50 monsters',()=>{
+  assert.equal(CARDS.length,400);assert.equal(new Set(CARDS.map(c=>c.id)).size,400);
   assert.equal(CARDS.filter(c=>c.type==='character').length,300);
   assert.equal(CARDS.filter(c=>c.type==='item').length,50);
   assert.equal(CARDS.filter(c=>c.gender==='남성').length,150);
   assert.equal(CARDS.filter(c=>c.gender==='여성').length,150);
-  assert.equal(new Set(CARDS.map(c=>c.name)).size,350);
-  assert.equal(new Set(CARDS.map(c=>c.art)).size,350);
+  assert.equal(new Set(CARDS.map(c=>c.name)).size,400);
+  assert.equal(new Set(CARDS.map(c=>c.art)).size,400);
   for(const c of CARDS){assert.ok(c.name&&c.title&&c.description.length>20&&c.art);assert.ok(RARITIES.some(r=>r.id===c.rarity));}
 });
 test('expansion adds 15 mature humans, 15 elderly humans and 20 elves',()=>{
@@ -157,16 +157,17 @@ function bootGame(saved,roll=0,cards=CARDS){
   });
   const elements=Object.fromEntries([...html.matchAll(/id="([^"]+)"/g)].map(([,id])=>[id,element()]));
   const nav=['summon','inventory','codex'].map(view=>Object.assign(element(),{dataset:{view}}));
+  const types=['all','character','item','monster','favorite'].map(type=>Object.assign(element(),{dataset:{type}}));
   let raw=saved?JSON.stringify(saved):null;
   vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../js/game.js'),'utf8'),{
     GachaCatalog:{CARDS:cards,RARITIES,PROFESSIONS,BY_ID:Object.fromEntries(cards.map(card=>[card.id,card])),drawSummon:progress=>drawSummon(progress,()=>roll)},
     GachaCardOrder,
-    document:{body:element(),getElementById(id){assert.ok(elements[id],`HTML contains #${id}`);return elements[id];},querySelectorAll:selector=>selector==='.nav-button'?nav:[]},
+    document:{body:element(),getElementById(id){assert.ok(elements[id],`HTML contains #${id}`);return elements[id];},querySelectorAll:selector=>selector==='.nav-button'?nav:selector==='[data-type]'?types:[]},
     localStorage:{getItem:()=>raw,setItem:(key,value)=>{raw=value;}},
     matchMedia:()=>({matches:true}),ResizeObserver:class{observe(){}},navigator:{},
     setTimeout:()=>0,clearTimeout(){}
   });
-  return {elements,nav,html,saved:()=>JSON.parse(raw)};
+  return {elements,nav,types,html,saved:()=>JSON.parse(raw)};
 }
 const savedGame=()=>({version:1,owned:{c001:{count:2},c002:{count:1},i001:{count:7}},favorites:[],cardsSinceHigh:95});
 const visibleCardIds=game=>[...game.elements.collectionGrid.innerHTML.matchAll(/data-card="([^"]+)"/g)].map(([,id])=>id);
@@ -178,20 +179,20 @@ test('inventory and codex keep the fixed order across filters, navigation and re
   assert.match(game.html,/<script defer src="js\/card-order.js"><\/script>\s*<script defer src="js\/game.js">/);
   for(const nav of [game.nav[1],game.nav[2],game.nav[1]]){
     nav.listeners.click();
-    assert.deepEqual(visibleCardIds(game),CARD_ORDER);
+    assert.deepEqual(visibleCardIds(game).filter(id=>BY_ID[id].type!=='monster'),CARD_ORDER);
   }
   game.elements.rarityFilters.listeners.click({target:{closest:()=>({dataset:{rarity:'SSR'}})}});
   assert.deepEqual(visibleCardIds(game),CARD_ORDER.filter(id=>BY_ID[id].rarity==='SSR'));
   game.elements.rarityFilters.listeners.click({target:{closest:()=>({dataset:{rarity:'all'}})}});
   for(const sort of ['count','recent']){
     game.elements.sortSelect.listeners.change({target:{value:sort}});
-    assert.deepEqual(visibleCardIds(game),CARD_ORDER);
+    assert.deepEqual(visibleCardIds(game).filter(id=>BY_ID[id].type!=='monster'),CARD_ORDER);
   }
   game.elements.sortSelect.listeners.change({target:{value:'name'}});
   assert.deepEqual(visibleCardIds(game),[...CARDS].sort((a,b)=>a.name.localeCompare(b.name,'ko')).map(c=>c.id));
   const reloaded=bootGame(saved);
   reloaded.nav[2].listeners.click();
-  assert.deepEqual(visibleCardIds(reloaded),CARD_ORDER);
+  assert.deepEqual(visibleCardIds(reloaded).filter(id=>BY_ID[id].type!=='monster'),CARD_ORDER);
 });
 
 test('new cards follow existing cards within their rarity while selected sort priorities still apply',()=>{
@@ -225,7 +226,7 @@ test('game shows pity progress, owned types without duplicates, exact rates, and
   assert.equal(elements.itemTypeCount.textContent,'1종');
   nav[2].listeners.click();
   assertDescending();
-  assert.equal(elements.collectionSubtitle.textContent,'300명의 동료와 50가지 보물.');
+  assert.equal(elements.collectionSubtitle.textContent,'300명의 동료 · 50가지 보물 · 50종의 몬스터.');
   assert.equal(elements.characterTypeCount.textContent,'300종');
   assert.equal(elements.itemTypeCount.textContent,'50종');
   nav[1].listeners.click();
@@ -267,4 +268,36 @@ test('game leaves natural highs unlabelled and starts old saves at a fresh pity 
   const game=bootGame(legacy);
   assert.equal(game.elements.guaranteeProgress.textContent,'SR확정 0/100');
   assert.match(game.elements.bonusProgress.textContent,/확정까지 100장/);
+});
+
+test('monster expansion has exactly C20 N15 R10 E5, one ghost and unique beasts',()=>{
+  const monsters=CARDS.filter(c=>c.type==='monster');
+  assert.equal(monsters.length,50);
+  assert.deepEqual(Object.fromEntries(RARITIES.map(r=>[r.id,monsters.filter(c=>c.rarity===r.id).length])),{C:20,N:15,R:10,E:5,SR:0,SSR:0});
+  for(let i=1;i<=50;i++)assert.ok(BY_ID['m'+String(i).padStart(3,'0')]);
+  for(const c of monsters){assert.ok(c.species&&c.faction&&c.tags.includes('몬스터'));assert.equal(c.gender,undefined);}
+  assert.equal(monsters.filter(c=>c.species==='유령').length,1);
+  const beasts=monsters.filter(c=>c.creatureGroup==='beast');
+  assert.equal(new Set(beasts.map(c=>c.species)).size,beasts.length);
+  for(const species of ['뱀','거미','박쥐','들쥐','멧돼지','늑대'])assert.equal(monsters.filter(c=>c.species===species).length,1);
+});
+test('monster inventory, codex, search, details and saves use their own type',()=>{
+  const game=bootGame({version:1,owned:{c001:{count:1},m001:{count:3},m050:{count:1}},favorites:['m050']});
+  game.nav[1].listeners.click();
+  assert.equal(game.elements.monsterTypeCount.textContent,'2종');
+  game.types.find(b=>b.dataset.type==='monster').listeners.click();
+  assert.deepEqual(new Set(visibleCardIds(game)),new Set(['m001','m050']));
+  assert.doesNotMatch(game.elements.collectionGrid.innerHTML,/undefined/);
+  game.elements.collectionGrid.listeners.click({target:{closest:()=>({dataset:{card:'m001'}})}});
+  assert.match(game.elements.detailContent.innerHTML,/오크/);
+  assert.doesNotMatch(game.elements.detailContent.innerHTML,/undefined|TREASURES OF THE FOREST/);
+  game.nav[2].listeners.click();
+  assert.equal(game.elements.monsterTypeCount.textContent,'50종');
+  assert.equal(visibleCardIds(game).length,50);
+  game.elements.rarityFilters.listeners.click({target:{closest:()=>({dataset:{rarity:'E'}})}});
+  assert.equal(visibleCardIds(game).length,5);
+  assert.ok(visibleCardIds(game).every(id=>BY_ID[id].type==='monster'&&BY_ID[id].rarity==='E'));
+  game.elements.rarityFilters.listeners.click({target:{closest:()=>({dataset:{rarity:'all'}})}});
+  game.elements.searchInput.listeners.input({target:{value:'거미'}});
+  assert.deepEqual(visibleCardIds(game),['m010']);
 });
