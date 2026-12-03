@@ -73,24 +73,26 @@ html, body { height: 100%; overscroll-behavior: none; }
 .rarity-chip span { display: none; }
 .rarity-dot { width: 5px; height: 5px; }
 .collection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; padding: 5px 4px 20px; overscroll-behavior-y: contain; scrollbar-width: thin; }
-.collection-grid .card-name, .draw-slot .card-name { font-size: 18px; }
-.collection-grid .card-title, .draw-slot .card-title { font-size: 10px; }
-.collection-grid .card-info, .draw-slot .card-info { left: 12px; right: 12px; bottom: 16px; }
+.collection-grid .card-name { font-size: 18px; }
+.collection-grid .card-title { font-size: 10px; }
+.collection-grid .card-info { left: 12px; right: 12px; bottom: 16px; }
 .collection-bottom { flex-shrink: 0; font-size: 8px; padding: 12px 0; gap: 8px; }
 
-.draw-view { padding: 22px 16px 0; overflow: hidden; }
-.draw-heading { width: 100%; margin-bottom: 16px; }
+.draw-view { padding: 12px 12px 0; overflow: hidden; }
+.draw-heading { width: 100%; margin-bottom: 6px; }
 .draw-heading > .eyebrow { font-size: 8px; letter-spacing: 2px; }
-.draw-heading h2 { font-size: 25px; margin: 9px 0; }
-.draw-heading > p:last-child { font-size: 11px; line-height: 1.6; }
-.draw-grid { width: 100%; max-width: none; max-height: none; margin: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; grid-auto-rows: max-content; align-content: start; align-items: start; gap: 16px 14px; padding: 8px 4px 20px; overflow-x: hidden; overflow-y: auto; overscroll-behavior-y: contain; scrollbar-width: thin; }
-.draw-grid > .draw-slot.game-card { width: 100%; height: auto; max-width: none; max-height: none; aspect-ratio: .7; align-self: start; }
-.draw-slot .card-stars { font-size: 8px; letter-spacing: 2px; margin-top: 8px; }
-.draw-slot .card-rarity { font-size: 18px; top: 9px; left: 9px; }
-.draw-slot .card-type-icon { display: grid; }
-.draw-slot .card-new { top: 43px; right: 9px; font-size: 8px; }
-.guaranteed-label { top: 46px; left: 9px; font-size: 9px; padding: 3px 5px; }
-.draw-bottom { height: auto; min-height: 100px; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 12px 0 14px; border-top: 1px solid #d9c28b26; }
+.draw-heading h2 { font-size: 23px; margin: 7px 0; }
+.draw-heading > p:last-child { font-size: 10px; line-height: 1.5; }
+/* Size all ten cards against the available width AND height; never scroll results. */
+.draw-grid { width: 100%; max-width: none; max-height: none; margin: 0; align-content: center; align-items: center; gap: 8px; padding: 8px 4px; overflow: hidden; }
+.draw-grid > .draw-slot.game-card { width: 100%; height: 100%; max-width: none; max-height: none; aspect-ratio: .7; grid-column: span 2; align-self: center; }
+.draw-slot .card-info { left: 6px; right: 6px; bottom: 8px; }
+.draw-slot .card-name { font-size: clamp(9px, calc(var(--draw-card-width) * .13), 17px); line-height: 1.25; }
+.draw-slot .card-title, .draw-slot .card-stars, .draw-slot .card-type-icon { display: none; }
+.draw-slot .card-rarity { font-size: clamp(11px, calc(var(--draw-card-width) * .17), 19px); top: 5px; left: 5px; min-width: 0; padding: .15em .25em; }
+.draw-slot .card-new { top: 6px; right: 5px; font-size: 6px; padding: 2px 3px; }
+.guaranteed-label { top: 30px; left: 5px; font-size: 7px; padding: 2px 3px; }
+.draw-bottom { height: auto; min-height: 84px; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 8px 0 10px; border-top: 1px solid #d9c28b26; }
 #revealCounter { width: 100%; text-align: center; font-size: 11px; }
 .draw-bottom > div { width: 100%; gap: 10px; justify-content: center; }
 .draw-bottom .outline-button, .draw-bottom .gold-button { flex: 1; min-height: 46px; padding: 10px 8px; font-size: 12px; }
@@ -132,7 +134,8 @@ html, body { height: 100%; overscroll-behavior: none; }
   .collection-grid { flex: none; overflow: visible; }
   .collection-topline .eyebrow { display: none; }
   .collection-topline h2 { font-size: 24px; margin-top: 0; }
-  .draw-view { padding-top: 16px; }
+  .draw-view { padding-top: 8px; }
+  .draw-heading > .eyebrow { display: none; }
 }
 @media (max-height: 680px) {
   .summon-panel { padding-top: 16px; }
@@ -145,9 +148,10 @@ html, body { height: 100%; overscroll-behavior: none; }
   .summon-button { min-height: 54px; font-size: 15px; }
 }
 @media (max-height: 540px) {
-  .draw-view { overflow-y: auto; }
-  .draw-grid { flex: none; overflow: visible; }
-  .draw-bottom { position: sticky; bottom: 0; min-height: 92px; background: #0a241ff5; z-index: 10; }
+  .draw-heading h2 { font-size: 18px; margin: 4px 0; }
+  .draw-heading > p:last-child { display: none; }
+  .draw-grid { gap: 6px; padding: 4px; }
+  .draw-bottom { min-height: 70px; padding: 4px 0; gap: 3px; }
 }
 @media (max-width: 359px) {
   .game-header { padding: 0 12px; }
@@ -158,8 +162,8 @@ html, body { height: 100%; overscroll-behavior: none; }
   .collection-topline { gap: 8px; }
   .collection-progress { width: 98px; font-size: 8px; }
   .collection-topline h2 { font-size: 22px; }
-  .collection-grid, .draw-grid { column-gap: 10px; }
-  .collection-grid .card-name, .draw-slot .card-name { font-size: 16px; }
-  .collection-grid .card-title, .draw-slot .card-title { font-size: 9px; }
+  .collection-grid { column-gap: 10px; }
+  .collection-grid .card-name { font-size: 16px; }
+  .collection-grid .card-title { font-size: 9px; }
   .draw-heading h2 { font-size: 23px; }
 }

@@ -138,6 +138,28 @@
     });
     state.total+=10;state.draws++;unread+=10;persist();updateCounts();showView('draw');renderDraw();
   }
+  function sizeDrawGrid(){
+    const grid=$('drawGrid');
+    if(!grid.clientWidth||!grid.clientHeight)return;
+    const style=getComputedStyle(grid),gapX=parseFloat(style.columnGap)||0,gapY=parseFloat(style.rowGap)||0;
+    const width=grid.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);
+    const height=grid.clientHeight-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom);
+    const count=state.pending?.length||10;
+    let best={columns:5,rows:2,width:0};
+    for(const columns of [2,3,4,5]){
+      const rows=Math.ceil(count/columns);
+      const cardWidth=Math.min((width-gapX*(columns-1))/columns,(height-gapY*(rows-1))/rows*.7);
+      if(cardWidth>best.width)best={columns,rows,width:cardWidth};
+    }
+    const cardWidth=Math.max(1,Math.floor(best.width*10)/10);
+    grid.style.setProperty('--draw-card-width',`${cardWidth}px`);
+    // Half-card tracks keep an incomplete final row centered.
+    grid.style.gridTemplateColumns=`repeat(${best.columns*2},${Math.max(0,(cardWidth-gapX)/2)}px)`;
+    grid.style.gridTemplateRows=`repeat(${best.rows},${cardWidth/.7}px)`;
+    [...grid.children].forEach(slot=>slot.style.gridColumn='span 2');
+    const remainder=count%best.columns;
+    if(remainder)grid.children[count-remainder].style.gridColumn=`${best.columns-remainder+1} / span 2`;
+  }
   async function renderDraw(){
     if(!state.pending)return;
     const sequence=++dealSequence;
@@ -145,7 +167,7 @@
     busy=false;$('revealAllButton').disabled=false;
     $('drawGrid').innerHTML=state.pending.map((entry,i)=>{const card=BY_ID[entry.id];return `<button class="draw-slot game-card tier-${card.rarity}${entry.revealed?' is-revealed':''}" style="--rarity:${tier(card.rarity).color}" data-draw="${i}" aria-label="${entry.revealed?`${tier(card.rarity).name} ${card.name} 상세 보기`:`${i+1}번째 카드 공개`}">${entry.guaranteed?'<span class="guaranteed-label">SR 확정</span>':''}<span class="card-inner">${cardBack()}<span class="card-front" aria-hidden="${!entry.revealed}">${cardFace(card,{isNew:entry.isNew})}</span></span></button>`;}).join('');
     finishDrawUI();
-    $('drawGrid').scrollTop=0;
+    sizeDrawGrid();
     if(motionReduced()||state.pending.some(entry=>entry.revealed))return;
     busy=true;$('revealAllButton').disabled=true;
     const grid=$('drawGrid'),bounds=grid.getBoundingClientRect(),slots=[...grid.children];
@@ -311,6 +333,7 @@
   });
   $('detailDialog').addEventListener('close',()=>{clearTimeout(detailTimer);$('revealParticles').innerHTML='';detailReady=true;});
   $('fireflies').innerHTML=Array.from({length:25},(_,i)=>`<i class="firefly" style="left:${8+Math.random()*84}%;top:${15+Math.random()*75}%;animation-delay:${-Math.random()*10}s;animation-duration:${5+Math.random()*8}s;width:${i%4===0?4:2}px;height:${i%4===0?4:2}px"></i>`).join('');
+  new ResizeObserver(sizeDrawGrid).observe($('drawGrid'));
   updateSettingsUI();updateCounts();
   if('serviceWorker' in navigator && location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();
