@@ -1,6 +1,7 @@
 (() => {
   'use strict';
   const {CARDS,BY_ID,RARITIES,PROFESSIONS,drawSummon}=GachaCatalog;
+  const {compareCardOrder}=GachaCardOrder;
   const CHARACTER_COUNT=CARDS.filter(c=>c.type==='character').length;
   const ITEM_COUNT=CARDS.filter(c=>c.type==='item').length;
   const $=id=>document.getElementById(id);
@@ -88,7 +89,7 @@
   }
   function updateCounts(){
     const unique=Object.keys(state.owned).length;
-    $('totalDrawCount').textContent=state.total.toLocaleString('ko-KR');
+    $('guaranteeProgress').textContent=`SR확정 ${state.cardsSinceHigh}/100`;
     $('bonusProgress').textContent=`SR 확정까지 ${100-state.cardsSinceHigh}장 · SR·SSR 획득 시 초기화`;
     $('progressText').textContent=`수집한 카드 ${unique} / ${CARDS.length}`;
     $('progressFill').style.width=`${unique/CARDS.length*100}%`;
@@ -256,7 +257,7 @@
     document.querySelectorAll('[data-type]').forEach(b=>b.classList.toggle('active',b.dataset.type===typeFilter));
     let list=CARDS.filter(c=>(codex||state.owned[c.id])&&(typeFilter==='all'||(typeFilter==='favorite'?state.favorites.includes(c.id):c.type===typeFilter))&&(rarityFilter==='all'||c.rarity===rarityFilter)&&(!search||`${c.name} ${c.title} ${PROFESSIONS[c.profession]?.name||''} ${c.faction} ${c.description} ${c.race||""} ${c.ageGroup||""} ${c.edition||""} ${(c.tags||[]).join(" ")}`.toLowerCase().includes(search)));
     list.sort((a,b)=>{
-      const order=a.id.localeCompare(b.id);
+      const order=compareCardOrder(a,b);
       if(sort==='name')return a.name.localeCompare(b.name,'ko');
       if(sort==='recent')return (state.owned[b.id]?.last||0)-(state.owned[a.id]?.last||0)||order;
       if(sort==='count')return (state.owned[b.id]?.count||0)-(state.owned[a.id]?.count||0)||rank(b.rarity)-rank(a.rarity)||order;

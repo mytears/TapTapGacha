@@ -1,6 +1,18 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
 const {CARDS,RARITIES,PROFESSIONS,BY_ID,drawCard,drawTen,drawSummon}=require('../js/catalog.js');
+const GachaCardOrder=require('../js/card-order.js');
+const {CARD_ORDER,compareCardOrder}=GachaCardOrder;
+
+test('fixed order has unique existing IDs and places future cards last by Korean name',()=>{
+  assert.equal(CARD_ORDER.length,350);
+  assert.equal(new Set(CARD_ORDER).size,CARD_ORDER.length);
+  assert.ok(CARD_ORDER.every(id=>BY_ID[id]));
+  const first=BY_ID[CARD_ORDER[0]],last=BY_ID[CARD_ORDER.at(-1)];
+  const additions=[{id:'future-a',name:'하늘'},{id:'future-z',name:'가람'},{id:'future-b',name:'가람'}];
+  assert.deepEqual([additions[0],last,additions[1],first,additions[2]].sort(compareCardOrder).map(c=>c.id),
+    [first.id,last.id,'future-b','future-z','future-a']);
+});
 test('350 unique cards, 300 characters with 150 men and 150 women, 50 items',()=>{
   assert.equal(CARDS.length,350);assert.equal(new Set(CARDS.map(c=>c.id)).size,350);
   assert.equal(CARDS.filter(c=>c.type==='character').length,300);
@@ -133,7 +145,7 @@ test('all natural high cards stay unchanged without a guarantee',()=>{
 });
 
 // Run the game entry point with its real HTML IDs and event handlers.
-function bootGame(saved,roll=0){
+function bootGame(saved,roll=0,cards=CARDS){
   const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
   const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
   const element=()=>({
@@ -147,7 +159,8 @@ function bootGame(saved,roll=0){
   const nav=['summon','inventory','codex'].map(view=>Object.assign(element(),{dataset:{view}}));
   let raw=saved?JSON.stringify(saved):null;
   vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../js/game.js'),'utf8'),{
-    GachaCatalog:{CARDS,RARITIES,PROFESSIONS,BY_ID,drawSummon:progress=>drawSummon(progress,()=>roll)},
+    GachaCatalog:{CARDS:cards,RARITIES,PROFESSIONS,BY_ID:Object.fromEntries(cards.map(card=>[card.id,card])),drawSummon:progress=>drawSummon(progress,()=>roll)},
+    GachaCardOrder,
     document:{body:element(),getElementById(id){assert.ok(elements[id],`HTML contains #${id}`);return elements[id];},querySelectorAll:selector=>selector==='.nav-button'?nav:[]},
     localStorage:{getItem:()=>raw,setItem:(key,value)=>{raw=value;}},
     matchMedia:()=>({matches:true}),ResizeObserver:class{observe(){}},navigator:{},
@@ -156,8 +169,47 @@ function bootGame(saved,roll=0){
   return {elements,nav,html,saved:()=>JSON.parse(raw)};
 }
 const savedGame=()=>({version:1,owned:{c001:{count:2},c002:{count:1},i001:{count:7}},favorites:[],cardsSinceHigh:95});
+const visibleCardIds=game=>[...game.elements.collectionGrid.innerHTML.matchAll(/data-card="([^"]+)"/g)].map(([,id])=>id);
 
-test('game shows total copies, owned types without duplicates, exact rates, and no backup actions',()=>{
+test('inventory and codex keep the fixed order across filters, navigation and reloads',()=>{
+  const owned=Object.fromEntries(CARDS.map(c=>[c.id,{count:1,last:10}]));
+  const saved={version:1,owned,favorites:[]};
+  const game=bootGame(saved);
+  assert.match(game.html,/<script defer src="js\/card-order.js"><\/script>\s*<script defer src="js\/game.js">/);
+  for(const nav of [game.nav[1],game.nav[2],game.nav[1]]){
+    nav.listeners.click();
+    assert.deepEqual(visibleCardIds(game),CARD_ORDER);
+  }
+  game.elements.rarityFilters.listeners.click({target:{closest:()=>({dataset:{rarity:'SSR'}})}});
+  assert.deepEqual(visibleCardIds(game),CARD_ORDER.filter(id=>BY_ID[id].rarity==='SSR'));
+  game.elements.rarityFilters.listeners.click({target:{closest:()=>({dataset:{rarity:'all'}})}});
+  for(const sort of ['count','recent']){
+    game.elements.sortSelect.listeners.change({target:{value:sort}});
+    assert.deepEqual(visibleCardIds(game),CARD_ORDER);
+  }
+  game.elements.sortSelect.listeners.change({target:{value:'name'}});
+  assert.deepEqual(visibleCardIds(game),[...CARDS].sort((a,b)=>a.name.localeCompare(b.name,'ko')).map(c=>c.id));
+  const reloaded=bootGame(saved);
+  reloaded.nav[2].listeners.click();
+  assert.deepEqual(visibleCardIds(reloaded),CARD_ORDER);
+});
+
+test('new cards follow existing cards within their rarity while selected sort priorities still apply',()=>{
+  const additions=[{...BY_ID.c010,id:'future-a',name:'하늘'},{...BY_ID.c010,id:'future-z',name:'가람'}];
+  const game=bootGame({version:1,owned:{c001:{count:8,last:20},c010:{count:1,last:10}},favorites:[]},0,[...additions,...CARDS]);
+  game.nav[2].listeners.click();
+  const existingSSR=CARD_ORDER.filter(id=>BY_ID[id].rarity==='SSR');
+  assert.deepEqual(visibleCardIds(game).slice(0,existingSSR.length+2),[...existingSSR,'future-z','future-a']);
+  assert.equal(BY_ID[visibleCardIds(game)[existingSSR.length+2]].rarity,'SR');
+  game.nav[1].listeners.click();
+  assert.deepEqual(visibleCardIds(game),['c010','c001']);
+  for(const sort of ['count','recent']){
+    game.elements.sortSelect.listeners.change({target:{value:sort}});
+    assert.deepEqual(visibleCardIds(game),['c001','c010']);
+  }
+});
+
+test('game shows pity progress, owned types without duplicates, exact rates, and no backup actions',()=>{
   const {elements,nav,html}=bootGame(savedGame());
   assert.match(html,/<select id="sortSelect"[^>]*><option value="rarity">/);
   assert.doesNotMatch(html,/<option value="shuffle">/);
@@ -166,7 +218,7 @@ test('game shows total copies, owned types without duplicates, exact rates, and 
     assert.ok(ranks.length>0);
     assert.ok(ranks.every((rank,index)=>index===0||ranks[index-1]>=rank));
   };
-  assert.equal(elements.totalDrawCount.textContent,'10');
+  assert.equal(elements.guaranteeProgress.textContent,'SR확정 95/100');
   nav[1].listeners.click();
   assertDescending();
   assert.equal(elements.characterTypeCount.textContent,'2종');
@@ -195,7 +247,7 @@ test('game persists pity and pending guarantee across reload without drawing aga
   assert.equal(saved.pending[4].guaranteed,true);
   assert.match(game.elements.drawGrid.innerHTML,/guaranteed-label/);
   const reloaded=bootGame(saved);
-  assert.equal(reloaded.elements.totalDrawCount.textContent,'20');
+  assert.equal(reloaded.elements.guaranteeProgress.textContent,'SR확정 5/100');
   assert.match(reloaded.elements.bonusProgress.textContent,/확정까지 95장/);
   reloaded.elements.summonButton.listeners.click();
   assert.equal(reloaded.saved().total,20);
@@ -207,11 +259,12 @@ test('game leaves natural highs unlabelled and starts old saves at a fresh pity 
     const game=bootGame(savedGame(),roll);
     game.elements.drawAgainButton.listeners.click();
     assert.equal(game.saved().cardsSinceHigh,0);
+    assert.equal(game.elements.guaranteeProgress.textContent,'SR확정 0/100');
     assert.ok(game.saved().pending.every(entry=>!entry.guaranteed));
     assert.doesNotMatch(game.elements.drawGrid.innerHTML,/guaranteed-label/);
   }
   const legacy=savedGame();delete legacy.cardsSinceHigh;
   const game=bootGame(legacy);
-  assert.equal(game.elements.totalDrawCount.textContent,'10');
+  assert.equal(game.elements.guaranteeProgress.textContent,'SR확정 0/100');
   assert.match(game.elements.bonusProgress.textContent,/확정까지 100장/);
 });

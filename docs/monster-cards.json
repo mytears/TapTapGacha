@@ -1,0 +1,952 @@
+[
+  {
+    "id": "m001",
+    "name": "이끼길 오크",
+    "title": "숲길의 정찰꾼",
+    "species": "오크",
+    "race": "오크",
+    "faction": "이끼엄니 부족",
+    "description": "쓰러진 나무 사이로 발자국을 읽는 오크. 낯선 발소리가 들리면 창을 고쳐 쥐고 숲의 경계를 살핀다.",
+    "appearance": "A stocky moss-green orc scout with broad nose, lower tusks, leather jerkin, faded olive hood pushed back and wooden spear, crouching beside ferns and an old stone waymarker on a sunlit woodland trail.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m001.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ]
+  },
+  {
+    "id": "m002",
+    "name": "돌망치 오크",
+    "title": "채석장의 일꾼",
+    "species": "오크",
+    "race": "오크",
+    "faction": "이끼엄니 부족",
+    "description": "커다란 돌망치로 무너진 길을 다듬는 오크. 성질은 급하지만 작은 숲짐승이 지나갈 때는 망치를 내려놓는다.",
+    "appearance": "A bulky olive-skinned orc with blunt tusks, shaved head, patched linen and leather apron, bracing a crude stone mallet on his shoulder at an abandoned medieval quarry, ochre cliffs and dusty sunlight.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m002.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ]
+  },
+  {
+    "id": "m003",
+    "name": "잿불 오크",
+    "title": "야영지의 불지기",
+    "species": "오크",
+    "race": "오크",
+    "faction": "이끼엄니 부족",
+    "description": "야영지의 잿불이 꺼지지 않도록 지키는 오크. 투박한 냄비로 끓인 버섯 수프만큼은 부족 모두가 인정한다.",
+    "appearance": "A round-bellied green orc with tiny tusks and tied dark hair, rough wool tunic, stirring an iron cooking pot with one wooden ladle beside a small campfire, twilight forest camp, amber firelight.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m003.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ]
+  },
+  {
+    "id": "m004",
+    "name": "주머니 고블린",
+    "title": "길가의 수집꾼",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "반짝이는 물건이라면 낡은 단추도 놓치지 않는 고블린. 터질 듯한 자루 속에는 주인조차 잊은 보물이 쌓여 있다.",
+    "appearance": "A small wiry pea-green goblin with huge pointed ears and hooked nose, patched burgundy vest, hoisting a burlap sack filled with buttons and spoons beside a broken cart on a medieval country road.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m004.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ]
+  },
+  {
+    "id": "m005",
+    "name": "갱도 고블린",
+    "title": "낡은 광산의 곡괭이",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "폐광의 좁은 틈을 누비며 광석을 캐는 고블린. 곡괭이보다 큰 수정 조각을 발견하면 며칠 동안 자랑한다.",
+    "appearance": "A skinny ochre-green goblin miner wearing a battered leather cap and rough work clothes, carrying one small iron pickaxe, bending to inspect a quartz seam in an old timber-supported mine, warm lantern light.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m005.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ]
+  },
+  {
+    "id": "m006",
+    "name": "버섯 고블린",
+    "title": "숲속의 채집꾼",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "비가 그친 숲에서 가장 먼저 모습을 드러내는 고블린. 독버섯과 먹는 버섯을 구별하는 솜씨는 놀랍도록 정확하다.",
+    "appearance": "A squat green goblin with floppy long ears, brown hood and woven mushroom basket, reaching toward a chanterelle beneath giant oak roots, morning mist and honey sunlight, playful side profile.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m006.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ]
+  },
+  {
+    "id": "m007",
+    "name": "풀숲 뱀",
+    "title": "초록 비늘의 잠복자",
+    "species": "뱀",
+    "race": "뱀",
+    "faction": "안개습지",
+    "description": "풀잎 사이에서 햇볕을 즐기는 작은 뱀. 몸을 움직일 때마다 비늘의 초록빛이 나뭇잎처럼 반짝인다.",
+    "appearance": "One emerald grass serpent with a pale cream underside, coherent single continuous body coiled in tall grasses, head raised inquisitively, dew drops and distant medieval stone wall, low close perspective, no limbs.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m007.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "뱀"
+    ]
+  },
+  {
+    "id": "m008",
+    "name": "돌무늬 뱀",
+    "title": "폐허의 틈새지기",
+    "species": "뱀",
+    "race": "뱀",
+    "faction": "무너진 성채",
+    "description": "성벽의 갈라진 틈을 보금자리로 삼은 뱀. 돌과 닮은 무늬 덕분에 눈앞에 있어도 쉽게 알아채기 어렵다.",
+    "appearance": "One thick sandy-brown adder with distinct diamond scales, a single continuous coiled body resting on warm broken castle masonry, head lifted, small wildflowers and sunlit ruined arch in background, no limbs.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m008.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "뱀"
+    ]
+  },
+  {
+    "id": "m009",
+    "name": "이슬 거미",
+    "title": "풀잎의 그물장이",
+    "species": "거미",
+    "race": "거미",
+    "faction": "그늘숲",
+    "description": "새벽 이슬을 머금은 거미줄을 짓는 숲거미. 바람이 불면 은빛 그물이 작은 보석처럼 흔들린다.",
+    "appearance": "One small amber woodland spider, clearly two body segments and eight jointed legs, hanging on an intricate dew-beaded web between fern fronds, face readable, golden backlit morning woodland, enchanted storybook creature.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m009.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "거미"
+    ]
+  },
+  {
+    "id": "m010",
+    "name": "광산 거미",
+    "title": "갱도의 그림자",
+    "species": "거미",
+    "race": "거미",
+    "faction": "검은갱도",
+    "description": "빛이 닿지 않는 갱도에서 은실을 늘어뜨리는 거미. 등불이 다가오면 바위 틈으로 조용히 물러난다.",
+    "appearance": "One charcoal-gray cave spider with eight well-separated legs and small amber eyes, crawling over a timber beam in a deserted medieval mine, silky threads and a distant warm lantern, detailed blue-gray stone.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m010.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "거미"
+    ]
+  },
+  {
+    "id": "m011",
+    "name": "촛불 유령",
+    "title": "빈 예배당의 불빛",
+    "species": "유령",
+    "race": "유령",
+    "faction": "달무덤",
+    "description": "아무도 없는 예배당의 촛불을 돌보는 작은 유령. 문틈으로 바람이 들어오면 두 손으로 불꽃을 감싼다.",
+    "appearance": "One small translucent ivory ghost with a softly tapering floating wisp body and expressive dark eyes, cradling a single glowing candle in a ruined medieval chapel, blue moonlight mixed with amber candlelight, wistful not horrific.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m011.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "유령"
+    ]
+  },
+  {
+    "id": "m012",
+    "name": "우물 유령",
+    "title": "물소리의 메아리",
+    "species": "유령",
+    "race": "유령",
+    "faction": "달무덤",
+    "description": "오래된 우물에서 메아리를 흉내 내는 유령. 가끔 물을 길으러 온 이에게 잊힌 마을의 노래를 들려준다.",
+    "appearance": "One pale aqua spectral wisp with flowing translucent shroud and curious eyes, emerging gently above a moss-covered stone well, moonlit medieval village garden, sparkling droplets, diagonal floating pose.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m012.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "유령"
+    ]
+  },
+  {
+    "id": "m013",
+    "name": "새잎 슬라임",
+    "title": "숲바닥의 말랑이",
+    "species": "슬라임",
+    "race": "슬라임",
+    "faction": "그늘숲",
+    "description": "낙엽 아래에서 통통 튀어 다니는 초록 슬라임. 머리에 붙은 새잎을 누구보다 소중한 장식으로 여긴다.",
+    "appearance": "One translucent spring-green slime with two simple bright eyes and a single tiny leaf on its head, bouncing on moss beside acorns, lush forest floor, rich jelly reflections, golden woodland daylight.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m013.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "슬라임"
+    ]
+  },
+  {
+    "id": "m014",
+    "name": "물방울 슬라임",
+    "title": "샘가의 작은 물결",
+    "species": "슬라임",
+    "race": "슬라임",
+    "faction": "안개습지",
+    "description": "맑은 샘 주변을 떠나지 않는 푸른 슬라임. 빗방울을 만나면 몸속에서 작은 무지개가 피어난다.",
+    "appearance": "One sapphire-blue translucent water slime with expressive simple eyes, splashing gently in a medieval woodland spring, rounded single jelly body, lily pads and old stone fountain behind, sparkling clear daylight.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m014.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "슬라임"
+    ]
+  },
+  {
+    "id": "m015",
+    "name": "황혼 박쥐",
+    "title": "종탑의 날갯짓",
+    "species": "박쥐",
+    "race": "박쥐",
+    "faction": "무너진 성채",
+    "description": "해가 지면 낡은 종탑을 빠져나오는 박쥐. 작은 날개로 어둠을 가르며 숲의 밤을 깨운다.",
+    "appearance": "One brown furry bat with large ears and exactly two membranous wings spread in flight, swooping beneath an old bronze bell in a medieval stone bell tower, purple twilight and golden rim lighting.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m015.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "박쥐"
+    ]
+  },
+  {
+    "id": "m016",
+    "name": "하수구 들쥐",
+    "title": "배수로의 잽싼 발",
+    "species": "들쥐",
+    "race": "들쥐",
+    "faction": "무너진 성채",
+    "description": "성 아래 배수로를 제집처럼 누비는 커다란 들쥐. 빵 부스러기 하나도 동료들과 나누는 습관이 있다.",
+    "appearance": "One oversized russet sewer rat, alert whiskered face, four paws and one curved tail, standing on wet cobblestones beside a fallen bread crust, medieval arched drainage tunnel, warm sunlight shaft through grate.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m016.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "들쥐"
+    ]
+  },
+  {
+    "id": "m017",
+    "name": "걸음버섯",
+    "title": "축축한 숲의 산책자",
+    "species": "버섯괴물",
+    "race": "버섯괴물",
+    "faction": "그늘숲",
+    "description": "비 오는 날에만 짧은 다리를 드러내는 버섯 괴물. 느린 걸음으로 움직여도 아침이면 엉뚱한 숲에서 발견된다.",
+    "appearance": "One walking mushroom creature with a wide red cap dotted with cream flecks, stout ivory stem face, two stubby root arms and two little root feet, stepping across a mossy fallen log, rainy woodland and warm sunbreak.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m017.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "버섯괴물"
+    ]
+  },
+  {
+    "id": "m018",
+    "name": "흙귀 코볼트",
+    "title": "동굴의 돌멩이꾼",
+    "species": "코볼트",
+    "race": "코볼트",
+    "faction": "검은갱도",
+    "description": "동굴 입구에 반듯한 돌을 모으는 코볼트. 자기 키보다 높은 돌탑을 쌓는 것이 평생의 목표다.",
+    "appearance": "One small rust-orange reptilian kobold with a long snout, little horns and one tail, ragged leather vest, hugging a smooth stone beside a stacked cairn at a cave entrance, sandy warm palette, curious hunched pose.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m018.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "코볼트"
+    ]
+  },
+  {
+    "id": "m019",
+    "name": "녹슨 해골",
+    "title": "잊힌 보초병",
+    "species": "해골",
+    "race": "해골",
+    "faction": "달무덤",
+    "description": "누구의 명령인지도 잊은 채 문을 지키는 해골. 녹슨 투구가 눈을 가리면 잠깐 멈춰 고쳐 쓴다.",
+    "appearance": "One animated ivory skeleton guard with a dented iron helmet and patched blue tabard, holding a blunt rusty short sword downward, standing at a mossy medieval crypt door, charming expressive eye sockets, no flesh or gore.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m019.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "해골"
+    ]
+  },
+  {
+    "id": "m020",
+    "name": "가시등 멧돼지",
+    "title": "덤불의 돌진꾼",
+    "species": "멧돼지",
+    "race": "멧돼지",
+    "faction": "그늘숲",
+    "description": "등에 뻣뻣한 가시털이 솟은 숲멧돼지. 도토리를 찾다가도 낯선 소리가 들리면 곧바로 귀를 세운다.",
+    "appearance": "One stout dark brown wild boar monster with a spiny bristled back and two modest ivory tusks, four legs firmly on ground, rooting near oak roots and scattered acorns, dynamic low angle in golden autumn woodland.",
+    "type": "monster",
+    "rarity": "C",
+    "art": "assets/cards/m020.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "멧돼지"
+    ]
+  },
+  {
+    "id": "m021",
+    "name": "철방패 오크",
+    "title": "협곡의 문지기",
+    "species": "오크",
+    "race": "오크",
+    "faction": "붉은바위 군락",
+    "description": "좁은 협곡을 커다란 철방패로 지키는 오크. 물러서는 법은 몰라도 길 잃은 새끼 짐승에게는 길을 내준다.",
+    "appearance": "A muscular dark olive orc with square jaw and two tusks, battered iron shoulder plate and leather armor, planting one round iron shield before him at a canyon gate, warm red rock and wind-blown dust.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m021.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ]
+  },
+  {
+    "id": "m022",
+    "name": "사냥꾼 오크",
+    "title": "황무지의 추적자",
+    "species": "오크",
+    "race": "오크",
+    "faction": "붉은바위 군락",
+    "description": "바람에 실린 냄새로 먹잇감의 길을 읽는 오크. 오래된 뼈 장식 하나마다 지나온 황무지의 이야기가 담겼다.",
+    "appearance": "A lean gray-green orc hunter with braided black hair and lower tusks, fur mantle and weathered leather, holding one crude longbow lowered while scanning rolling moorland, sunrise, three-quarter standing pose.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m022.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ]
+  },
+  {
+    "id": "m023",
+    "name": "장난꾼 고블린",
+    "title": "덫줄의 매듭장이",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "길목마다 엉뚱한 덫을 설치하는 고블린. 정작 자신이 놓은 덫에 먼저 걸려 동료들의 웃음거리가 되곤 한다.",
+    "appearance": "A yellow-green goblin trapper with broad ears, crooked grin, rust-red hood and tool belt, crouching while tying a simple rope snare between roots beside a medieval forest road, expressive hands, warm dappled light.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m023.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ]
+  },
+  {
+    "id": "m024",
+    "name": "횃불 고블린",
+    "title": "땅굴의 길잡이",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "복잡한 땅굴을 횃불 하나로 찾아가는 고블린. 겁이 날수록 더 큰 소리로 노래를 부른다.",
+    "appearance": "A blue-green goblin with long ears and narrow amber eyes, patched navy cape and leather boots, holding a resin torch high while descending a stone dungeon stair, strong amber-blue lighting, dynamic upward view.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m024.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ]
+  },
+  {
+    "id": "m025",
+    "name": "늪 독사",
+    "title": "독안개의 비늘",
+    "species": "뱀",
+    "race": "뱀",
+    "faction": "안개습지",
+    "description": "늪의 짙은 안개 속에서 소리 없이 미끄러지는 독사. 목의 노란 무늬가 보이면 숲짐승들도 길을 바꾼다.",
+    "appearance": "One long jade and yellow marsh viper with a narrow angular head and yellow neck markings, single coherent body winding around a fallen branch above marsh water, faint green mist, luminous reeds, no limbs.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m025.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "뱀"
+    ]
+  },
+  {
+    "id": "m026",
+    "name": "붉은등 거미",
+    "title": "버려진 탑의 사냥꾼",
+    "species": "거미",
+    "race": "거미",
+    "faction": "그늘숲",
+    "description": "버려진 망루의 창문마다 튼튼한 거미줄을 친 거미. 붉은 등무늬가 어둠 속에서 작은 경고처럼 빛난다.",
+    "appearance": "One large midnight-blue spider with a vivid crimson marking on its rounded abdomen, exactly eight legs, clinging sideways to an abandoned medieval watchtower window, web strands, sunset streaming through ivy.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m026.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "거미"
+    ]
+  },
+  {
+    "id": "m027",
+    "name": "등불 망령",
+    "title": "안개길의 떠도는 빛",
+    "species": "유령",
+    "race": "유령",
+    "faction": "달무덤",
+    "description": "안개가 내려앉은 길에서 등불을 흔드는 망령. 그 빛을 따라간 여행자는 늘 낯익은 갈림길로 돌아온다.",
+    "appearance": "One slender floating teal ghost wearing a tattered translucent hooded cloak with no visible legs, carrying a small brass lantern, drifting over a foggy medieval cobbled path, readable wistful face, violet dusk and amber light.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m027.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "유령"
+    ]
+  },
+  {
+    "id": "m028",
+    "name": "해골 궁수",
+    "title": "성벽 위의 빈 시선",
+    "species": "해골",
+    "race": "해골",
+    "faction": "무너진 성채",
+    "description": "무너진 성벽 위에서 시위를 당기는 해골 궁수. 화살을 놓칠 때마다 고개를 갸웃하며 바람 탓을 한다.",
+    "appearance": "One animated skeleton archer with a weathered green hood and leather quiver, drawing a single simple wooden bow on an ivy-covered ruined battlement, readable full skeleton head, gold afternoon sky, no gore.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m028.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "해골"
+    ]
+  },
+  {
+    "id": "m029",
+    "name": "누더기 좀비",
+    "title": "폐농장의 느린 발",
+    "species": "좀비",
+    "race": "좀비",
+    "faction": "달무덤",
+    "description": "버려진 농장 주변을 느릿하게 걷는 좀비. 생전의 버릇이 남아 삐뚤어진 울타리를 보면 조용히 바로 세운다.",
+    "appearance": "One non-gory gray-green zombie farmhand with sleepy pale eyes, intact skin, ragged brown tunic and straw hat, leaning on a wooden fence at an abandoned medieval farm, misty golden dawn, endearing melancholy, no wounds.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m029.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "좀비"
+    ]
+  },
+  {
+    "id": "m030",
+    "name": "그늘늑대",
+    "title": "달그늘의 송곳니",
+    "species": "늑대",
+    "race": "늑대",
+    "faction": "그늘숲",
+    "description": "달빛이 닿지 않는 숲 가장자리를 달리는 늑대. 검푸른 털 사이로 은빛 눈동자만 또렷하게 떠오른다.",
+    "appearance": "One powerful midnight-blue fantasy wolf with silver eyes and thick dark fur, four legs, prowling across a fallen tree above a woodland stream, crescent moon, cool indigo shadows and silver rimlight.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m030.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "늑대"
+    ]
+  },
+  {
+    "id": "m031",
+    "name": "갈대 리자드맨",
+    "title": "늪지의 창지기",
+    "species": "리자드맨",
+    "race": "리자드맨",
+    "faction": "안개습지",
+    "description": "갈대숲 깊숙한 곳에서 물길을 지키는 리자드맨. 비늘에 걸린 물방울이 움직일 때마다 은은하게 반짝인다.",
+    "appearance": "One upright teal-scaled lizardfolk warrior with reptile snout, ochre dorsal crest and one long tail, woven reed armor, holding one fishing spear, knee-deep in a marsh beside ancient stone ruins, hazy golden noon.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m031.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "리자드맨"
+    ]
+  },
+  {
+    "id": "m032",
+    "name": "나무상자 미믹",
+    "title": "보물인 척하는 이빨",
+    "species": "미믹",
+    "race": "미믹",
+    "faction": "무너진 성채",
+    "description": "먼지 쌓인 나무상자로 변장한 미믹. 동전 소리가 들리면 참지 못하고 뚜껑 사이로 혀를 내민다.",
+    "appearance": "One living medieval oak treasure chest mimic, iron bands, lid opened like a mouth with stylized ivory teeth and one curling purple tongue, small gleaming eyes in wood grain, dusty castle storage room, warm window beam, no gore.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m032.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "미믹"
+    ]
+  },
+  {
+    "id": "m033",
+    "name": "바람깃 하피",
+    "title": "절벽 둥지의 노래",
+    "species": "하피",
+    "race": "하피",
+    "faction": "붉은바위 군락",
+    "description": "바람이 센 절벽에서 노래하는 하피. 흩어진 깃털은 먼 항구까지 날아가 폭풍이 다가옴을 알린다.",
+    "appearance": "One avian harpy monster with feather-covered torso, expressive face, copper feather crest, exactly two large feathered wings instead of arms and two bird talons, perched on a windswept medieval coastal ruin, fully feathered, no nudity.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m033.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "하피"
+    ]
+  },
+  {
+    "id": "m034",
+    "name": "잿불 임프",
+    "title": "화덕 틈의 장난불",
+    "species": "임프",
+    "race": "임프",
+    "faction": "붉은바위 군락",
+    "description": "꺼진 화덕 속에서 불씨를 훔치는 작은 임프. 꼬리 끝의 불꽃을 감추려다 늘 그을음 자국을 남긴다.",
+    "appearance": "One small brick-red imp with two short horns, two tiny bat wings, two arms, two legs and one thin arrow-tipped tail, charcoal-brown vest, balancing beside a medieval blacksmith furnace, playful sparks, detailed storybook style.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m034.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "임프"
+    ]
+  },
+  {
+    "id": "m035",
+    "name": "뿌리 트렌트",
+    "title": "옛 숲의 작은 파수꾼",
+    "species": "트렌트",
+    "race": "트렌트",
+    "faction": "그늘숲",
+    "description": "오래된 나무 그루터기에서 깨어난 작은 트렌트. 숲길에 떨어진 씨앗을 주워 촉촉한 흙 속에 묻어 준다.",
+    "appearance": "One short stout tree creature made of twisting oak roots and textured bark, mossy brow and amber eyes, two branch arms and two root legs, tenderly cupping an acorn, ancient woodland with sunbeams and fern-filled foreground.",
+    "type": "monster",
+    "rarity": "N",
+    "art": "assets/cards/m035.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "트렌트"
+    ]
+  },
+  {
+    "id": "m036",
+    "name": "뼈주술 오크",
+    "title": "부족의 영혼부름꾼",
+    "species": "오크",
+    "race": "오크",
+    "faction": "붉은바위 군락",
+    "description": "뼈 장식을 흔들어 조상의 목소리를 듣는 오크 주술사. 밤하늘에 피워 올린 푸른 불꽃으로 부족의 길을 점친다.",
+    "appearance": "One imposing blue-green orc shaman with long ivory tusks, braided white hair and bone-beaded robes, raising one carved staff with a small turquoise spirit flame, standing among ancient stone circles at dusk, rich layered costume.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m036.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ]
+  },
+  {
+    "id": "m037",
+    "name": "연금 고블린",
+    "title": "연두 연기의 실험가",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "허름한 작업실에서 수상한 물약을 만드는 고블린. 폭발로 천장이 날아가도 실험 기록만큼은 꼭 챙긴다.",
+    "appearance": "One clever lime-green goblin alchemist with long ears, brass goggles pushed onto forehead, plum leather coat, examining one glowing chartreuse flask in a cluttered medieval stone laboratory, illuminated glassware and warm lamplight.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m037.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ]
+  },
+  {
+    "id": "m038",
+    "name": "바실리스크",
+    "title": "석화의 황금 눈",
+    "species": "바실리스크",
+    "race": "바실리스크",
+    "faction": "안개습지",
+    "description": "황금빛 눈으로 폐허를 지배하는 바실리스크. 그 눈길이 스친 돌기둥에는 아직도 잎사귀의 무늬가 남아 있다.",
+    "appearance": "One basilisk monster: a muscular emerald reptile with exactly four clawed legs, one curling tail, small crownlike crest and piercing gold eyes, crawling across ancient pale stone statues in a ruined courtyard, dramatic gold-green light.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m038.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "바실리스크"
+    ]
+  },
+  {
+    "id": "m039",
+    "name": "서리거미",
+    "title": "얼음실의 포식자",
+    "species": "거미",
+    "race": "거미",
+    "faction": "서리굴",
+    "description": "차가운 동굴에서 얼음 같은 실을 뽑아내는 거미. 푸른 거미줄에 맺힌 서리는 봄이 와도 녹지 않는다.",
+    "appearance": "One large icy-white spider with exactly eight crystalline jointed legs and an indigo patterned abdomen, crouching on frost-laced silk in a blue ice cavern, clear readable spider anatomy, small sapphire eyes, luminous snow sparkle.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m039.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "거미"
+    ]
+  },
+  {
+    "id": "m040",
+    "name": "검은갑옷 망령",
+    "title": "빈 투구의 기사",
+    "species": "유령",
+    "race": "유령",
+    "faction": "달무덤",
+    "description": "주인을 잃은 갑옷 안에 머무는 전장의 망령. 깨진 검을 들어 오래전에 끝난 결투의 상대를 기다린다.",
+    "appearance": "One ghost knight made of floating weathered black medieval armor, blue spectral light inside empty visor and trailing mist below the waist, holding one broken sword downward, ruined moonlit chapel, dignified eerie posture, no gore.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m040.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "유령"
+    ]
+  },
+  {
+    "id": "m041",
+    "name": "미궁 미노타우로스",
+    "title": "돌회랑의 수문장",
+    "species": "미노타우로스",
+    "race": "미노타우로스",
+    "faction": "무너진 성채",
+    "description": "끝없는 돌회랑을 지키는 황소 머리의 괴물. 미궁의 벽에 새긴 표식은 잃어버린 출구를 찾으려던 흔적이다.",
+    "appearance": "One massive brown-furred minotaur with unmistakable bull head, exactly two curved ivory horns and two powerful arms, leather chest harness and iron belt, gripping one broad axe in a torchlit medieval stone labyrinth, low heroic angle.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m041.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "미노타우로스"
+    ]
+  },
+  {
+    "id": "m042",
+    "name": "다리 트롤",
+    "title": "이끼다리의 거구",
+    "species": "트롤",
+    "race": "트롤",
+    "faction": "그늘숲",
+    "description": "오래된 돌다리 아래 사는 커다란 트롤. 다리를 건너는 이에게 통행료 대신 재미있는 이야기를 요구한다.",
+    "appearance": "One huge moss-gray troll with long broad nose, heavy brow and shaggy green moss on shoulders, rough cloth tunic and wooden club, crouching beside an old arched stone bridge over a lively stream, golden forest morning.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m042.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "트롤"
+    ]
+  },
+  {
+    "id": "m043",
+    "name": "흑석 가고일",
+    "title": "첨탑의 날개돌",
+    "species": "가고일",
+    "race": "가고일",
+    "faction": "무너진 성채",
+    "description": "낮에는 조각상처럼 잠드는 검은 돌의 가고일. 달이 떠오르면 갈라진 날개를 펴 성채의 지붕을 맴돈다.",
+    "appearance": "One living charcoal stone gargoyle with two curved horns, two angular batlike stone wings, two arms and two crouching legs, perched on a gothic medieval cathedral spire, stone cracks glowing faint amber, dramatic violet sunset.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m043.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "가고일"
+    ]
+  },
+  {
+    "id": "m044",
+    "name": "달울음 늑대인간",
+    "title": "보름달의 추적자",
+    "species": "늑대인간",
+    "race": "늑대인간",
+    "faction": "그늘숲",
+    "description": "달이 둥글게 차면 모습을 드러내는 늑대인간. 거친 울음 속에는 돌아갈 마을을 그리는 마음이 남아 있다.",
+    "appearance": "One upright silver-gray werewolf with a powerful wolf head, two arms and two legs, thick fur and torn medieval hunter vest with cloth trousers, howling atop a woodland rock under a large moon, indigo and silver, no gore.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m044.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "늑대인간"
+    ]
+  },
+  {
+    "id": "m045",
+    "name": "절벽 와이번",
+    "title": "바람골의 비늘날개",
+    "species": "와이번",
+    "race": "와이번",
+    "faction": "붉은바위 군락",
+    "description": "깎아지른 절벽 사이를 활공하는 와이번. 날갯짓 한 번에 골짜기의 안개가 커다란 물결처럼 갈라진다.",
+    "appearance": "One ochre and teal wyvern with exactly two large leathery wings as forelimbs, exactly two hind legs, one long spined tail and a dragonlike head, banking through misty medieval mountain cliffs, dynamic diagonal portrait, sunrise glow.",
+    "type": "monster",
+    "rarity": "R",
+    "art": "assets/cards/m045.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "와이번"
+    ]
+  },
+  {
+    "id": "m046",
+    "name": "그롬바르",
+    "title": "붉은엄니의 오크 대장",
+    "species": "오크",
+    "race": "오크",
+    "faction": "붉은바위 군락",
+    "description": "흩어진 부족들을 하나의 깃발 아래 모은 오크 대장. 붉은 협곡에 울리는 전쟁 북소리는 그의 귀환을 알린다.",
+    "appearance": "One epic orc warlord with deep olive skin, massive lower tusks, braided black mane, ornate weathered bronze plate and crimson cloak, lifting one great battleaxe on a red canyon fortress rampart, storm clouds pierced by gold sunlight, commanding full-body low angle.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m046.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "오크"
+    ]
+  },
+  {
+    "id": "m047",
+    "name": "기즐락",
+    "title": "녹슨왕관의 고블린 왕",
+    "species": "고블린",
+    "race": "고블린",
+    "faction": "녹슨동전 무리",
+    "description": "주워 모은 보물로 왕좌를 만든 고블린 왕. 삐뚤어진 왕관 아래 번뜩이는 눈은 누구의 속임수도 놓치지 않는다.",
+    "appearance": "One epic goblin king with vivid green skin, exaggerated long ears and cunning amber eyes, crooked ornate brass crown and deep violet embroidered royal coat, lounging on a throne built from medieval shields and treasure chests, golden torchlit underground hall, regal whimsical detail.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m047.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "고블린"
+    ]
+  },
+  {
+    "id": "m048",
+    "name": "아라크네아",
+    "title": "은실 궁전의 거미 여왕",
+    "species": "거미",
+    "race": "거미",
+    "faction": "서리굴",
+    "description": "은빛 거미줄로 거대한 궁전을 엮은 거미 여왕. 수천 가닥 실의 떨림으로 숲 끝에서 일어나는 일까지 알아낸다.",
+    "appearance": "One epic gigantic spider queen, fully arachnid with NO human torso, two body segments, exactly eight graceful ivory-and-amethyst legs, ornate pearl patterned abdomen and small crownlike chitin crest, posed within a luminous silver web cathedral between ancient trees, violet and golden moonbeams.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m048.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "거미"
+    ]
+  },
+  {
+    "id": "m049",
+    "name": "모르티스",
+    "title": "푸른왕관의 리치",
+    "species": "리치",
+    "race": "리치",
+    "faction": "달무덤",
+    "description": "잊힌 왕국의 기록을 지키는 해골 마법왕. 푸른 불꽃이 타오르는 왕관 아래에서 사라진 역사의 이름들을 되뇐다.",
+    "appearance": "One epic skeletal lich mage with readable ivory skull and blue glowing eye sockets, elegant worn midnight-blue and antique gold robes, floating blue-flame crown, holding one open ancient tome and one bone staff, grand ruined medieval library with magical sapphire lights, no gore.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m049.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "리치"
+    ]
+  },
+  {
+    "id": "m050",
+    "name": "네르가스",
+    "title": "늪왕관의 세 머리 히드라",
+    "species": "히드라",
+    "race": "히드라",
+    "faction": "안개습지",
+    "description": "세 개의 머리로 깊은 늪을 지키는 히드라. 물결 아래 잠긴 왕관 모양의 유적을 자신의 둥지로 삼았다.",
+    "appearance": "One epic emerald hydra with exactly THREE distinct serpent heads on three long necks joined to ONE bulky reptilian body, exactly four legs and one tail, rising from a misty swamp around sunken medieval crown-shaped ruins, all three heads fully visible, gold-green scales, dramatic sunrise shafts.",
+    "type": "monster",
+    "rarity": "E",
+    "art": "assets/cards/m050.webp",
+    "edition": "숲 너머의 몬스터",
+    "tags": [
+      "몬스터",
+      "숲 너머의 몬스터",
+      "히드라"
+    ]
+  }
+]

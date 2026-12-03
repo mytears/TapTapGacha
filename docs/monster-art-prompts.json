@@ -1,0 +1,512 @@
+{
+  "tool": "Built-in image_gen.imagegen",
+  "edition": "숲 너머의 몬스터",
+  "distribution": {
+    "C": 20,
+    "N": 15,
+    "R": 10,
+    "E": 5
+  },
+  "cards": [
+    {
+      "id": "m001",
+      "name": "이끼길 오크",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Reference image is STYLE ONLY: match its delicate confident ink linework, painterly cel shading, rich natural texture, warm golden rim light, colorful storybook anime fantasy atmosphere. Do NOT copy the human character. Output exactly 1024x1536 portrait, full bleed illustration, no frame, no text, no letters, no watermark. Subject: a single stocky moss-green ORC SCOUT with a broad nonhuman nose, small lower tusks and pointed ears, rough brown leather jerkin, faded olive hood pushed back, one simple wooden spear. He crouches alertly beside ferns and an old mossy stone waymarker on a sunlit medieval woodland trail, head and upper body clearly readable, three-quarter view. Common-tier humble gear, charming but unmistakably monstrous, no giant magic effects. Detailed immersive background, appealing expressive face, coherent anatomy, no gore, no modern objects, not photorealistic, not 3D.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m001.png",
+      "runtime": "assets/cards/m001.webp",
+      "thumbnail": "assets/thumbs/m001.webp"
+    },
+    {
+      "id": "m002",
+      "name": "돌망치 오크",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: A bulky olive-skinned orc with blunt tusks, shaved head, patched linen and leather apron, bracing a crude stone mallet on his shoulder at an abandoned medieval quarry, ochre cliffs and dusty sunlight. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m002.png",
+      "runtime": "assets/cards/m002.webp",
+      "thumbnail": "assets/thumbs/m002.webp"
+    },
+    {
+      "id": "m003",
+      "name": "잿불 오크",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: A round-bellied green orc with tiny tusks and tied dark hair, rough wool tunic, stirring an iron cooking pot with one wooden ladle beside a small campfire, twilight forest camp, amber firelight. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m003.png",
+      "runtime": "assets/cards/m003.webp",
+      "thumbnail": "assets/thumbs/m003.webp"
+    },
+    {
+      "id": "m004",
+      "name": "주머니 고블린",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: A small wiry pea-green goblin with huge pointed ears and hooked nose, patched burgundy vest, hoisting a burlap sack filled with buttons and spoons beside a broken cart on a medieval country road. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m004.png",
+      "runtime": "assets/cards/m004.webp",
+      "thumbnail": "assets/thumbs/m004.webp"
+    },
+    {
+      "id": "m005",
+      "name": "갱도 고블린",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: A skinny ochre-green goblin miner wearing a battered leather cap and rough work clothes, carrying one small iron pickaxe, bending to inspect a quartz seam in an old timber-supported mine, warm lantern light. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m005.png",
+      "runtime": "assets/cards/m005.webp",
+      "thumbnail": "assets/thumbs/m005.webp"
+    },
+    {
+      "id": "m006",
+      "name": "버섯 고블린",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: A squat green goblin with floppy long ears, brown hood and woven mushroom basket, reaching toward a chanterelle beneath giant oak roots, morning mist and honey sunlight, playful side profile. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m006.png",
+      "runtime": "assets/cards/m006.webp",
+      "thumbnail": "assets/thumbs/m006.webp"
+    },
+    {
+      "id": "m007",
+      "name": "풀숲 뱀",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One emerald grass serpent with a pale cream underside, coherent single continuous body coiled in tall grasses, head raised inquisitively, dew drops and distant medieval stone wall, low close perspective, no limbs. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m007.png",
+      "runtime": "assets/cards/m007.webp",
+      "thumbnail": "assets/thumbs/m007.webp"
+    },
+    {
+      "id": "m008",
+      "name": "돌무늬 뱀",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One thick sandy-brown adder with distinct diamond scales, a single continuous coiled body resting on warm broken castle masonry, head lifted, small wildflowers and sunlit ruined arch in background, no limbs. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m008.png",
+      "runtime": "assets/cards/m008.webp",
+      "thumbnail": "assets/thumbs/m008.webp"
+    },
+    {
+      "id": "m009",
+      "name": "이슬 거미",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One small amber woodland spider, clearly two body segments and eight jointed legs, hanging on an intricate dew-beaded web between fern fronds, face readable, golden backlit morning woodland, enchanted storybook creature. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m009.png",
+      "runtime": "assets/cards/m009.webp",
+      "thumbnail": "assets/thumbs/m009.webp"
+    },
+    {
+      "id": "m010",
+      "name": "광산 거미",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One charcoal-gray cave spider with eight well-separated legs and small amber eyes, crawling over a timber beam in a deserted medieval mine, silky threads and a distant warm lantern, detailed blue-gray stone. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m010.png",
+      "runtime": "assets/cards/m010.webp",
+      "thumbnail": "assets/thumbs/m010.webp"
+    },
+    {
+      "id": "m011",
+      "name": "촛불 유령",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One small translucent ivory ghost with a softly tapering floating wisp body and expressive dark eyes, cradling a single glowing candle in a ruined medieval chapel, blue moonlight mixed with amber candlelight, wistful not horrific. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m011.png",
+      "runtime": "assets/cards/m011.webp",
+      "thumbnail": "assets/thumbs/m011.webp"
+    },
+    {
+      "id": "m012",
+      "name": "우물 유령",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One pale aqua spectral wisp with flowing translucent shroud and curious eyes, emerging gently above a moss-covered stone well, moonlit medieval village garden, sparkling droplets, diagonal floating pose. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m012.png",
+      "runtime": "assets/cards/m012.webp",
+      "thumbnail": "assets/thumbs/m012.webp"
+    },
+    {
+      "id": "m013",
+      "name": "새잎 슬라임",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One translucent spring-green slime with two simple bright eyes and a single tiny leaf on its head, bouncing on moss beside acorns, lush forest floor, rich jelly reflections, golden woodland daylight. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m013.png",
+      "runtime": "assets/cards/m013.webp",
+      "thumbnail": "assets/thumbs/m013.webp"
+    },
+    {
+      "id": "m014",
+      "name": "물방울 슬라임",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One sapphire-blue translucent water slime with expressive simple eyes, splashing gently in a medieval woodland spring, rounded single jelly body, lily pads and old stone fountain behind, sparkling clear daylight. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m014.png",
+      "runtime": "assets/cards/m014.webp",
+      "thumbnail": "assets/thumbs/m014.webp"
+    },
+    {
+      "id": "m015",
+      "name": "황혼 박쥐",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One brown furry bat with large ears and exactly two membranous wings spread in flight, swooping beneath an old bronze bell in a medieval stone bell tower, purple twilight and golden rim lighting. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m015.png",
+      "runtime": "assets/cards/m015.webp",
+      "thumbnail": "assets/thumbs/m015.webp"
+    },
+    {
+      "id": "m016",
+      "name": "하수구 들쥐",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One oversized russet sewer rat, alert whiskered face, four paws and one curved tail, standing on wet cobblestones beside a fallen bread crust, medieval arched drainage tunnel, warm sunlight shaft through grate. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m016.png",
+      "runtime": "assets/cards/m016.webp",
+      "thumbnail": "assets/thumbs/m016.webp"
+    },
+    {
+      "id": "m017",
+      "name": "걸음버섯",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One walking mushroom creature with a wide red cap dotted with cream flecks, stout ivory stem face, two stubby root arms and two little root feet, stepping across a mossy fallen log, rainy woodland and warm sunbreak. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m017.png",
+      "runtime": "assets/cards/m017.webp",
+      "thumbnail": "assets/thumbs/m017.webp"
+    },
+    {
+      "id": "m018",
+      "name": "흙귀 코볼트",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One small rust-orange reptilian kobold with a long snout, little horns and one tail, ragged leather vest, hugging a smooth stone beside a stacked cairn at a cave entrance, sandy warm palette, curious hunched pose. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m018.png",
+      "runtime": "assets/cards/m018.webp",
+      "thumbnail": "assets/thumbs/m018.webp"
+    },
+    {
+      "id": "m019",
+      "name": "녹슨 해골",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One animated ivory skeleton guard with a dented iron helmet and patched blue tabard, holding a blunt rusty short sword downward, standing at a mossy medieval crypt door, charming expressive eye sockets, no flesh or gore. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m019.png",
+      "runtime": "assets/cards/m019.webp",
+      "thumbnail": "assets/thumbs/m019.webp"
+    },
+    {
+      "id": "m020",
+      "name": "가시등 멧돼지",
+      "rarity": "C",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One stout dark brown wild boar monster with a spiny bristled back and two modest ivory tusks, four legs firmly on ground, rooting near oak roots and scattered acorns, dynamic low angle in golden autumn woodland. Common tier: humble design, restrained atmosphere.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m020.png",
+      "runtime": "assets/cards/m020.webp",
+      "thumbnail": "assets/thumbs/m020.webp"
+    },
+    {
+      "id": "m021",
+      "name": "철방패 오크",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: A muscular dark olive orc with square jaw and two tusks, battered iron shoulder plate and leather armor, planting one round iron shield before him at a canyon gate, warm red rock and wind-blown dust. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m021.png",
+      "runtime": "assets/cards/m021.webp",
+      "thumbnail": "assets/thumbs/m021.webp"
+    },
+    {
+      "id": "m022",
+      "name": "사냥꾼 오크",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: A lean gray-green orc hunter with braided black hair and lower tusks, fur mantle and weathered leather, holding one crude longbow lowered while scanning rolling moorland, sunrise, three-quarter standing pose. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m022.png",
+      "runtime": "assets/cards/m022.webp",
+      "thumbnail": "assets/thumbs/m022.webp"
+    },
+    {
+      "id": "m023",
+      "name": "장난꾼 고블린",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: A yellow-green goblin trapper with broad ears, crooked grin, rust-red hood and tool belt, crouching while tying a simple rope snare between roots beside a medieval forest road, expressive hands, warm dappled light. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m023.png",
+      "runtime": "assets/cards/m023.webp",
+      "thumbnail": "assets/thumbs/m023.webp"
+    },
+    {
+      "id": "m024",
+      "name": "횃불 고블린",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: A blue-green goblin with long ears and narrow amber eyes, patched navy cape and leather boots, holding a resin torch high while descending a stone dungeon stair, strong amber-blue lighting, dynamic upward view. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m024.png",
+      "runtime": "assets/cards/m024.webp",
+      "thumbnail": "assets/thumbs/m024.webp"
+    },
+    {
+      "id": "m025",
+      "name": "늪 독사",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One long jade and yellow marsh viper with a narrow angular head and yellow neck markings, single coherent body winding around a fallen branch above marsh water, faint green mist, luminous reeds, no limbs. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m025.png",
+      "runtime": "assets/cards/m025.webp",
+      "thumbnail": "assets/thumbs/m025.webp"
+    },
+    {
+      "id": "m026",
+      "name": "붉은등 거미",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One large midnight-blue spider with a vivid crimson marking on its rounded abdomen, exactly eight legs, clinging sideways to an abandoned medieval watchtower window, web strands, sunset streaming through ivy. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m026.png",
+      "runtime": "assets/cards/m026.webp",
+      "thumbnail": "assets/thumbs/m026.webp"
+    },
+    {
+      "id": "m027",
+      "name": "등불 망령",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One slender floating teal ghost wearing a tattered translucent hooded cloak with no visible legs, carrying a small brass lantern, drifting over a foggy medieval cobbled path, readable wistful face, violet dusk and amber light. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m027.png",
+      "runtime": "assets/cards/m027.webp",
+      "thumbnail": "assets/thumbs/m027.webp"
+    },
+    {
+      "id": "m028",
+      "name": "해골 궁수",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One animated skeleton archer with a weathered green hood and leather quiver, drawing a single simple wooden bow on an ivy-covered ruined battlement, readable full skeleton head, gold afternoon sky, no gore. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m028.png",
+      "runtime": "assets/cards/m028.webp",
+      "thumbnail": "assets/thumbs/m028.webp"
+    },
+    {
+      "id": "m029",
+      "name": "누더기 좀비",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One non-gory gray-green zombie farmhand with sleepy pale eyes, intact skin, ragged brown tunic and straw hat, leaning on a wooden fence at an abandoned medieval farm, misty golden dawn, endearing melancholy, no wounds. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m029.png",
+      "runtime": "assets/cards/m029.webp",
+      "thumbnail": "assets/thumbs/m029.webp"
+    },
+    {
+      "id": "m030",
+      "name": "그늘늑대",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One powerful midnight-blue fantasy wolf with silver eyes and thick dark fur, four legs, prowling across a fallen tree above a woodland stream, crescent moon, cool indigo shadows and silver rimlight. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m030.png",
+      "runtime": "assets/cards/m030.webp",
+      "thumbnail": "assets/thumbs/m030.webp"
+    },
+    {
+      "id": "m031",
+      "name": "갈대 리자드맨",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One upright teal-scaled lizardfolk warrior with reptile snout, ochre dorsal crest and one long tail, woven reed armor, holding one fishing spear, knee-deep in a marsh beside ancient stone ruins, hazy golden noon. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m031.png",
+      "runtime": "assets/cards/m031.webp",
+      "thumbnail": "assets/thumbs/m031.webp"
+    },
+    {
+      "id": "m032",
+      "name": "나무상자 미믹",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One living medieval oak treasure chest mimic, iron bands, lid opened like a mouth with stylized ivory teeth and one curling purple tongue, small gleaming eyes in wood grain, dusty castle storage room, warm window beam, no gore. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m032.png",
+      "runtime": "assets/cards/m032.webp",
+      "thumbnail": "assets/thumbs/m032.webp"
+    },
+    {
+      "id": "m033",
+      "name": "바람깃 하피",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One avian harpy monster with feather-covered torso, expressive face, copper feather crest, exactly two large feathered wings instead of arms and two bird talons, perched on a windswept medieval coastal ruin, fully feathered, no nudity. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m033.png",
+      "runtime": "assets/cards/m033.webp",
+      "thumbnail": "assets/thumbs/m033.webp"
+    },
+    {
+      "id": "m034",
+      "name": "잿불 임프",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One small brick-red imp with two short horns, two tiny bat wings, two arms, two legs and one thin arrow-tipped tail, charcoal-brown vest, balancing beside a medieval blacksmith furnace, playful sparks, detailed storybook style. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m034.png",
+      "runtime": "assets/cards/m034.webp",
+      "thumbnail": "assets/thumbs/m034.webp"
+    },
+    {
+      "id": "m035",
+      "name": "뿌리 트렌트",
+      "rarity": "N",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One short stout tree creature made of twisting oak roots and textured bark, mossy brow and amber eyes, two branch arms and two root legs, tenderly cupping an acorn, ancient woodland with sunbeams and fern-filled foreground. Normal tier: modest gear or natural markings, gentle atmospheric effects.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m035.png",
+      "runtime": "assets/cards/m035.webp",
+      "thumbnail": "assets/thumbs/m035.webp"
+    },
+    {
+      "id": "m036",
+      "name": "뼈주술 오크",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One imposing blue-green orc shaman with long ivory tusks, braided white hair and bone-beaded robes, raising one carved staff with a small turquoise spirit flame, standing among ancient stone circles at dusk, rich layered costume. Rare tier: stronger silhouette, richer materials and restrained magical accents.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m036.png",
+      "runtime": "assets/cards/m036.webp",
+      "thumbnail": "assets/thumbs/m036.webp"
+    },
+    {
+      "id": "m037",
+      "name": "연금 고블린",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One clever lime-green goblin alchemist with long ears, brass goggles pushed onto forehead, plum leather coat, examining one glowing chartreuse flask in a cluttered medieval stone laboratory, illuminated glassware and warm lamplight. Rare tier: stronger silhouette, richer materials and restrained magical accents.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m037.png",
+      "runtime": "assets/cards/m037.webp",
+      "thumbnail": "assets/thumbs/m037.webp"
+    },
+    {
+      "id": "m038",
+      "name": "바실리스크",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One basilisk monster: a muscular emerald reptile with exactly four clawed legs, one curling tail, small crownlike crest and piercing gold eyes, crawling across ancient pale stone statues in a ruined courtyard, dramatic gold-green light. Rare tier: stronger silhouette, richer materials and restrained magical accents.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m038.png",
+      "runtime": "assets/cards/m038.webp",
+      "thumbnail": "assets/thumbs/m038.webp"
+    },
+    {
+      "id": "m039",
+      "name": "서리거미",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One large icy-white spider with exactly eight crystalline jointed legs and an indigo patterned abdomen, crouching on frost-laced silk in a blue ice cavern, clear readable spider anatomy, small sapphire eyes, luminous snow sparkle. Rare tier: stronger silhouette, richer materials and restrained magical accents.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m039.png",
+      "runtime": "assets/cards/m039.webp",
+      "thumbnail": "assets/thumbs/m039.webp"
+    },
+    {
+      "id": "m040",
+      "name": "검은갑옷 망령",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One ghost knight made of floating weathered black medieval armor, blue spectral light inside empty visor and trailing mist below the waist, holding one broken sword downward, ruined moonlit chapel, dignified eerie posture, no gore. Rare tier: stronger silhouette, richer materials and restrained magical accents.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m040.png",
+      "runtime": "assets/cards/m040.webp",
+      "thumbnail": "assets/thumbs/m040.webp"
+    },
+    {
+      "id": "m041",
+      "name": "미궁 미노타우로스",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One massive brown-furred minotaur with unmistakable bull head, exactly two curved ivory horns and two powerful arms, leather chest harness and iron belt, gripping one broad axe in a torchlit medieval stone labyrinth, low heroic angle. Rare tier: stronger silhouette, richer materials and restrained magical accents.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m041.png",
+      "runtime": "assets/cards/m041.webp",
+      "thumbnail": "assets/thumbs/m041.webp"
+    },
+    {
+      "id": "m042",
+      "name": "다리 트롤",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One huge moss-gray troll with long broad nose, heavy brow and shaggy green moss on shoulders, rough cloth tunic and wooden club, crouching beside an old arched stone bridge over a lively stream, golden forest morning. Rare tier: stronger silhouette, richer materials and restrained magical accents.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m042.png",
+      "runtime": "assets/cards/m042.webp",
+      "thumbnail": "assets/thumbs/m042.webp"
+    },
+    {
+      "id": "m043",
+      "name": "흑석 가고일",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One living charcoal stone gargoyle with two curved horns, two angular batlike stone wings, two arms and two crouching legs, perched on a gothic medieval cathedral spire, stone cracks glowing faint amber, dramatic violet sunset. Rare tier: stronger silhouette, richer materials and restrained magical accents.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m043.png",
+      "runtime": "assets/cards/m043.webp",
+      "thumbnail": "assets/thumbs/m043.webp"
+    },
+    {
+      "id": "m044",
+      "name": "달울음 늑대인간",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One upright silver-gray werewolf with a powerful wolf head, two arms and two legs, thick fur and torn medieval hunter vest with cloth trousers, howling atop a woodland rock under a large moon, indigo and silver, no gore. Rare tier: stronger silhouette, richer materials and restrained magical accents.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m044.png",
+      "runtime": "assets/cards/m044.webp",
+      "thumbnail": "assets/thumbs/m044.webp"
+    },
+    {
+      "id": "m045",
+      "name": "절벽 와이번",
+      "rarity": "R",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One ochre and teal wyvern with exactly two large leathery wings as forelimbs, exactly two hind legs, one long spined tail and a dragonlike head, banking through misty medieval mountain cliffs, dynamic diagonal portrait, sunrise glow. Rare tier: stronger silhouette, richer materials and restrained magical accents.",
+      "reference": "assets/cards/c001.webp",
+      "original": "assets/cards/m045.png",
+      "runtime": "assets/cards/m045.webp",
+      "thumbnail": "assets/thumbs/m045.webp"
+    },
+    {
+      "id": "m046",
+      "name": "그롬바르",
+      "rarity": "E",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One epic orc warlord with deep olive skin, massive lower tusks, braided black mane, ornate weathered bronze plate and crimson cloak, lifting one great battleaxe on a red canyon fortress rampart, storm clouds pierced by gold sunlight, commanding full-body low angle. Epic tier: majestic composition, elaborate visual storytelling and dramatic magical lighting.",
+      "reference": "assets/cards/c251.webp",
+      "original": "assets/cards/m046.png",
+      "runtime": "assets/cards/m046.webp",
+      "thumbnail": "assets/thumbs/m046.webp"
+    },
+    {
+      "id": "m047",
+      "name": "기즐락",
+      "rarity": "E",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One epic goblin king with vivid green skin, exaggerated long ears and cunning amber eyes, crooked ornate brass crown and deep violet embroidered royal coat, lounging on a throne built from medieval shields and treasure chests, golden torchlit underground hall, regal whimsical detail. Epic tier: majestic composition, elaborate visual storytelling and dramatic magical lighting.",
+      "reference": "assets/cards/c251.webp",
+      "original": "assets/cards/m047.png",
+      "runtime": "assets/cards/m047.webp",
+      "thumbnail": "assets/thumbs/m047.webp"
+    },
+    {
+      "id": "m048",
+      "name": "아라크네아",
+      "rarity": "E",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One epic gigantic spider queen, fully arachnid with NO human torso, two body segments, exactly eight graceful ivory-and-amethyst legs, ornate pearl patterned abdomen and small crownlike chitin crest, posed within a luminous silver web cathedral between ancient trees, violet and golden moonbeams. Epic tier: majestic composition, elaborate visual storytelling and dramatic magical lighting.",
+      "reference": "assets/cards/c251.webp",
+      "original": "assets/cards/m048.png",
+      "runtime": "assets/cards/m048.webp",
+      "thumbnail": "assets/thumbs/m048.webp"
+    },
+    {
+      "id": "m049",
+      "name": "모르티스",
+      "rarity": "E",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One epic skeletal lich mage with readable ivory skull and blue glowing eye sockets, elegant worn midnight-blue and antique gold robes, floating blue-flame crown, holding one open ancient tome and one bone staff, grand ruined medieval library with magical sapphire lights, no gore. Epic tier: majestic composition, elaborate visual storytelling and dramatic magical lighting.",
+      "reference": "assets/cards/c251.webp",
+      "original": "assets/cards/m049.png",
+      "runtime": "assets/cards/m049.webp",
+      "thumbnail": "assets/thumbs/m049.webp"
+    },
+    {
+      "id": "m050",
+      "name": "네르가스",
+      "rarity": "E",
+      "prompt": "Use case: stylized-concept. Create ONE new medieval fantasy monster card illustration for TapTap Gacha. Input image is STYLE REFERENCE ONLY: match delicate expressive ink linework, painterly cel shading, rich hand-painted texture, luminous natural colors, warm rim light, coherent storybook anime fantasy. Do not copy human subjects. Output exactly 1024x1536 portrait. Full bleed picture only, no card frame, no lettering, no logo, no watermark. One clearly readable main monster, distinctive silhouette, head fully in frame, immersive environment, refined 2D illustration, not photo, not 3D, no modern objects, no gore. SUBJECT: One epic emerald hydra with exactly THREE distinct serpent heads on three long necks joined to ONE bulky reptilian body, exactly four legs and one tail, rising from a misty swamp around sunken medieval crown-shaped ruins, all three heads fully visible, gold-green scales, dramatic sunrise shafts. Epic tier: majestic composition, elaborate visual storytelling and dramatic magical lighting.",
+      "reference": "assets/cards/c251.webp",
+      "original": "assets/cards/m050.png",
+      "runtime": "assets/cards/m050.webp",
+      "thumbnail": "assets/thumbs/m050.webp"
+    }
+  ]
+}
