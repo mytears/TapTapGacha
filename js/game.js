@@ -144,21 +144,18 @@
     const style=getComputedStyle(grid),gapX=parseFloat(style.columnGap)||0,gapY=parseFloat(style.rowGap)||0;
     const width=grid.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);
     const height=grid.clientHeight-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom);
-    const count=state.pending?.length||10;
-    let best={columns:5,rows:2,width:0};
-    for(const columns of [2,3,4,5]){
-      const rows=Math.ceil(count/columns);
-      const cardWidth=Math.min((width-gapX*(columns-1))/columns,(height-gapY*(rows-1))/rows*.7);
-      if(cardWidth>best.width)best={columns,rows,width:cardWidth};
-    }
-    const cardWidth=Math.max(1,Math.floor(best.width*10)/10);
+    const cardWidth=Math.max(1,Math.floor(Math.min((width-2*gapX)/3,(height-3*gapY)/4*.7)*10)/10);
     grid.style.setProperty('--draw-card-width',`${cardWidth}px`);
-    // Half-card tracks keep an incomplete final row centered.
-    grid.style.gridTemplateColumns=`repeat(${best.columns*2},${Math.max(0,(cardWidth-gapX)/2)}px)`;
-    grid.style.gridTemplateRows=`repeat(${best.rows},${cardWidth/.7}px)`;
-    [...grid.children].forEach(slot=>slot.style.gridColumn='span 2');
-    const remainder=count%best.columns;
-    if(remainder)grid.children[count-remainder].style.gridColumn=`${best.columns-remainder+1} / span 2`;
+    grid.classList.toggle('compact-cards',cardWidth<65);
+    // Four center cards, with three cards on each side offset by half a card row.
+    grid.style.gridTemplateColumns=`repeat(3,${cardWidth}px)`;
+    grid.style.gridTemplateRows=`repeat(8,${Math.max(0,(cardWidth/.7-gapY)/2)}px)`;
+    [...grid.children].forEach((slot,index)=>{
+      const column=index===9?2:index%3+1;
+      const row=index===9?7:Math.floor(index/3)*2+(column===2?1:2);
+      slot.style.gridColumn=String(column);
+      slot.style.gridRow=`${row} / span 2`;
+    });
   }
   async function renderDraw(){
     if(!state.pending)return;
@@ -200,7 +197,7 @@
     const finished=revealed===total;
     $('revealCounter').textContent=`${revealed} / ${total} 공개`;
     $('drawTitle').textContent=finished?'새로운 인연을 만났습니다':'운명의 문이 열렸습니다';
-    $('drawHint').textContent=finished?'모든 카드가 인벤토리에 담겼어요. 카드를 눌러 자세히 살펴보세요.':state.pending?.some(e=>e.guaranteed)?'SR·SSR 없이 100장에 도달해 SR 확정 카드가 포함되어 있어요.':'카드를 탭해 새로운 인연을 만나보세요';
+    $('drawHint').textContent=finished?'카드를 누르면 자세히 볼 수 있어요.':state.pending?.some(e=>e.guaranteed)?'이번 소환에 SR 확정 카드가 포함되어 있어요.':'카드를 탭해 새로운 인연을 만나보세요';
     $('revealAllButton').hidden=finished;$('drawDoneButton').hidden=!finished;$('drawAgainButton').hidden=!finished;
     $('drawDoneButton').disabled=busy;$('drawAgainButton').disabled=busy;
   }
@@ -234,7 +231,7 @@
     clearTimeout(detailTimer);detailCard=card;detailReady=!animate;
     const r=tier(card.rarity),owned=state.owned[card.id],favorite=state.favorites.includes(card.id);
     const locked=!owned,special=animate&&rank(r.id)>=4&&!motionReduced();
-    $('detailContent').innerHTML=`<div class="detail-layout" style="--rarity:${r.color}"><div class="detail-card-wrap ${animate?'revealing':locked?'':'unveiled'} ${locked?'':'tier-glow-'+r.id}" style="--rarity:${r.color}"><div class="reveal-aura" aria-hidden="true"><i class="aura-ring"></i><i class="aura-ring outer"></i><i class="aura-stars"></i></div><div class="detail-shaker ${special?'is-charging':''}"><div class="detail-flipper ${animate?'':'still'}">${animate?cardBack():''}<div class="game-card tier-${r.id}${locked?' is-locked':''}" style="--rarity:${r.color}">${cardFace(card,{hd:true,locked})}</div></div></div></div><div class="detail-text ${animate?'pending':''}"><p class="detail-category">${card.type!=='item'?card.faction:'TREASURES OF THE FOREST'}</p><span class="detail-rarity">${r.id} · ${r.name}</span><h2>${card.name}${isNew?'<span class="detail-new">NEW</span>':''}</h2><p class="detail-subtitle">${card.title}</p><p class="detail-description">${locked?'아직 만나지 못한 인연이에요. 소환으로 획득하면 온전한 모습과 이야기가 공개됩니다.':card.description}</p><div class="detail-meta"><span>${card.type==='character'?card.gender:card.type==='monster'?card.species:card.category}</span><span>${owned?`보유 ${owned.count.toLocaleString('ko-KR')}장`:'아직 발견하지 못했어요'}</span></div><div class="detail-actions"><button class="gold-button" id="detailContinue" ${animate?'disabled':''}>닫기</button>${owned?`<button class="favorite-button" id="favoriteButton" aria-label="${favorite?'즐겨찾기 해제':'즐겨찾기 추가'}" aria-pressed="${favorite}">${favorite?'♥':'♡'}</button>`:''}</div></div></div>`;
+    $('detailContent').innerHTML=`<div class="detail-layout" style="--rarity:${r.color}"><button type="button" id="enlargeCardButton" aria-label="${card.name} 카드 크게 보기" ${animate?'disabled':''} class="detail-card-wrap ${animate?'revealing':locked?'':'unveiled'} ${locked?'':'tier-glow-'+r.id}" style="--rarity:${r.color}"><div class="reveal-aura" aria-hidden="true"><i class="aura-ring"></i><i class="aura-ring outer"></i><i class="aura-stars"></i></div><div class="detail-shaker ${special?'is-charging':''}"><div class="detail-flipper ${animate?'':'still'}">${animate?cardBack():''}<div class="game-card tier-${r.id}${locked?' is-locked':''}" style="--rarity:${r.color}">${cardFace(card,{hd:true,locked})}</div></div></div></button><p class="detail-zoom-hint">카드를 누르면 크게 볼 수 있어요</p><div class="detail-text ${animate?'pending':''}"><p class="detail-category">${card.type!=='item'?card.faction:'TREASURES OF THE FOREST'}</p><span class="detail-rarity">${r.id} · ${r.name}</span><h2>${card.name}${isNew?'<span class="detail-new">NEW</span>':''}</h2><p class="detail-subtitle">${card.title}</p><p class="detail-description">${locked?'아직 만나지 못한 인연이에요. 소환으로 획득하면 온전한 모습과 이야기가 공개됩니다.':card.description}</p><div class="detail-meta"><span>${card.type==='character'?card.gender:card.type==='monster'?card.species:card.category}</span><span>${owned?`보유 ${owned.count.toLocaleString('ko-KR')}장`:'아직 발견하지 못했어요'}</span></div><div class="detail-actions"><button class="gold-button" id="detailContinue" ${animate?'disabled':''}>닫기</button>${owned?`<button class="favorite-button" id="favoriteButton" aria-label="${favorite?'즐겨찾기 해제':'즐겨찾기 추가'}" aria-pressed="${favorite}">${favorite?'♥':'♡'}</button>`:''}</div></div></div>`;
     $('revealParticles').innerHTML='';
     $('detailDialog').showModal();
     if(animate){
@@ -248,7 +245,7 @@
           if(!$('detailDialog').open)return;
           sound('reveal',r.id);$('detailContent').querySelector('.detail-card-wrap').classList.add('unveiled');$('detailContent').querySelector('.detail-text').classList.remove('pending');
           if(rank(r.id)>=3 && !motionReduced())particles(r);
-          detailReady=true;$('detailContinue').disabled=false;$('detailContinue').focus({preventScroll:true});
+          detailReady=true;$('detailContinue').disabled=false;$('enlargeCardButton').disabled=false;$('detailContinue').focus({preventScroll:true});
         },motionReduced()?20:480);
       },motionReduced()?20:special?(r.id==='SSR'?1250:900):250);
     }
@@ -258,7 +255,13 @@
     const wrap=$('detailContent').querySelector('.detail-card-wrap').getBoundingClientRect(),dialog=$('detailDialog').getBoundingClientRect();
     $('revealParticles').innerHTML=Array.from({length:count},(_,i)=>{const angle=i/count*Math.PI*2,dist=100+Math.random()*300,color=r.id==='SSR'?['#ffe8a9','#ffb3e4','#b9dfff','#ffffff'][i%4]:r.color;return `<i class="particle ${i%3===0?'sparkle':''}" style="left:${wrap.left+wrap.width/2-dialog.left}px;top:${wrap.top+wrap.height/2-dialog.top}px;--rarity:${color};--x:${Math.cos(angle)*dist}px;--y:${Math.sin(angle)*dist}px;animation-duration:${1.7+Math.random()*.8}s;animation-delay:${i%3*.22+Math.random()*.18}s"></i>`;}).join('');
   }
-  function closeDetail(){clearTimeout(detailTimer);$('detailDialog').close();$('revealParticles').innerHTML='';detailReady=true;}
+  function openCardZoom(){
+    if(!detailCard||!detailReady)return;
+    const card=detailCard,r=tier(card.rarity),locked=!state.owned[card.id];
+    $('cardZoomContent').innerHTML=`<div class="game-card tier-${r.id}${locked?' is-locked':''}" style="--rarity:${r.color}">${cardFace(card,{hd:true,locked})}</div>`;
+    $('cardZoomDialog').showModal();
+  }
+  function closeDetail(){clearTimeout(detailTimer);$('cardZoomDialog').close();$('detailDialog').close();$('revealParticles').innerHTML='';detailReady=true;}
   function renderCollection(){
     const codex=collectionMode==='codex';
     $('collectionEyebrow').textContent=codex?'EVERY STORY HAS A PLACE':'YOUR LITTLE TREASURES';
@@ -313,6 +316,7 @@
   $('drawGrid').addEventListener('click',e=>{const b=e.target.closest('[data-draw]');if(b)reveal(Number(b.dataset.draw));});
   $('collectionGrid').addEventListener('click',e=>{const b=e.target.closest('[data-card]');if(b){sound();openDetail(BY_ID[b.dataset.card]);}});
   $('detailContent').addEventListener('click',e=>{
+    if(e.target.closest('#enlargeCardButton'))openCardZoom();
     if(e.target.closest('#detailContinue')&&detailReady)closeDetail();
     if(e.target.closest('#favoriteButton')&&detailCard){const id=detailCard.id;state.favorites=state.favorites.includes(id)?state.favorites.filter(v=>v!==id):[...state.favorites,id];persist();const favored=state.favorites.includes(id);$('favoriteButton').textContent=favored?'♥':'♡';$('favoriteButton').setAttribute('aria-label',favored?'즐겨찾기 해제':'즐겨찾기 추가');$('favoriteButton').setAttribute('aria-pressed',String(favored));if(view==='inventory'||view==='codex')renderCollection();sound();}
   });
@@ -332,6 +336,8 @@
     d.addEventListener('click',e=>{if(e.target===d){const box=d.getBoundingClientRect();if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)d.id==='detailDialog'?closeDetail():d.close();}});
   });
   $('detailDialog').addEventListener('close',()=>{clearTimeout(detailTimer);$('revealParticles').innerHTML='';detailReady=true;});
+  $('closeCardZoom').addEventListener('click',()=>$('cardZoomDialog').close());
+  $('cardZoomDialog').addEventListener('close',()=>$('cardZoomContent').innerHTML='');
   $('fireflies').innerHTML=Array.from({length:25},(_,i)=>`<i class="firefly" style="left:${8+Math.random()*84}%;top:${15+Math.random()*75}%;animation-delay:${-Math.random()*10}s;animation-duration:${5+Math.random()*8}s;width:${i%4===0?4:2}px;height:${i%4===0?4:2}px"></i>`).join('');
   new ResizeObserver(sizeDrawGrid).observe($('drawGrid'));
   updateSettingsUI();updateCounts();

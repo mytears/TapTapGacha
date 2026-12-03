@@ -85,13 +85,15 @@ html, body { height: 100%; overscroll-behavior: none; }
 .draw-heading > p:last-child { font-size: 10px; line-height: 1.5; }
 /* Size all ten cards against the available width AND height; never scroll results. */
 .draw-grid { width: 100%; max-width: none; max-height: none; margin: 0; align-content: center; align-items: center; gap: 8px; padding: 8px 4px; overflow: hidden; }
-.draw-grid > .draw-slot.game-card { width: 100%; height: 100%; max-width: none; max-height: none; aspect-ratio: .7; grid-column: span 2; align-self: center; }
+.draw-grid > .draw-slot.game-card { width: 100%; height: 100%; max-width: none; max-height: none; aspect-ratio: .7; grid-row: span 2; align-self: center; }
 .draw-slot .card-info { left: 6px; right: 6px; bottom: 8px; }
 .draw-slot .card-name { font-size: clamp(9px, calc(var(--draw-card-width) * .13), 17px); line-height: 1.25; }
 .draw-slot .card-title, .draw-slot .card-stars, .draw-slot .card-type-icon { display: none; }
 .draw-slot .card-rarity { font-size: clamp(11px, calc(var(--draw-card-width) * .17), 19px); top: 5px; left: 5px; min-width: 0; padding: .15em .25em; }
 .draw-slot .card-new { top: 6px; right: 5px; font-size: 6px; padding: 2px 3px; }
 .guaranteed-label { top: 30px; left: 5px; font-size: 7px; padding: 2px 3px; }
+.compact-cards .card-new { display: none; }
+.compact-cards .guaranteed-label { top: 25px; left: 3px; font-size: 6px; padding: 1px 2px; }
 .draw-bottom { height: auto; min-height: 84px; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 8px 0 10px; border-top: 1px solid #d9c28b26; }
 #revealCounter { width: 100%; text-align: center; font-size: 11px; }
 .draw-bottom > div { width: 100%; gap: 10px; justify-content: center; }
@@ -102,7 +104,9 @@ html, body { height: 100%; overscroll-behavior: none; }
 .detail-dialog { width: min(456px, calc(100vw - 24px)); max-height: calc(100dvh - 24px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; border: 1px solid #d8bd8038; border-radius: 12px; background: #0b241ff5; scrollbar-width: thin; }
 .detail-dialog .dialog-close { position: sticky; display: block; top: 8px; margin: 8px 8px -44px auto; right: 8px; width: 40px; height: 40px; background: #0b241fd9; }
 .detail-layout { flex-direction: column; min-height: 0; gap: 24px; padding: 46px 24px 24px; overflow: hidden; }
-.detail-card-wrap { width: min(260px, 100%); height: auto; max-height: none; aspect-ratio: .7; }
+.detail-card-wrap { width: min(260px, 100%); height: auto; max-height: none; aspect-ratio: .7; padding: 0; text-align: left; cursor: zoom-in; }
+.detail-card-wrap:disabled { cursor: wait; }
+.detail-zoom-hint { margin-top: -12px; color: #b9c8b5; font-size: 10px; }
 .detail-card-wrap .card-name { font-size: 28px; }
 .detail-card-wrap .card-title { font-size: 12px; }
 .detail-text { width: 100%; text-align: center; }
@@ -115,6 +119,16 @@ html, body { height: 100%; overscroll-behavior: none; }
 .detail-actions { justify-content: center; margin-top: 20px; }
 .detail-actions .gold-button { flex: 1; min-height: 46px; }
 .favorite-button { width: 46px; height: 46px; }
+.card-zoom-dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; border: 0; padding: calc(16px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left)); background: #041310f7; overflow: hidden; }
+.card-zoom-dialog[open] { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+#cardZoomContent { display: flex; justify-content: center; align-items: center; flex: 1; min-height: 0; width: 100%; }
+#cardZoomContent .game-card { width: min(100%, calc((100dvh - 96px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * .7)); aspect-ratio: .7; flex-shrink: 0; cursor: default; }
+#cardZoomContent .card-info { left: 20px; right: 20px; bottom: 22px; }
+#cardZoomContent .card-name { font-size: clamp(24px, 5vw, 42px); }
+#cardZoomContent .card-title { font-size: 13px; }
+#cardZoomContent .card-rarity { top: 16px; left: 16px; font-size: 28px; }
+#cardZoomContent .game-card:hover, #cardZoomContent .game-card:hover .card-art { transform: none; }
+#closeCardZoom { width: min(280px, 100%); flex-shrink: 0; min-height: 48px; }
 .info-dialog { width: min(440px, calc(100vw - 24px)); max-height: calc(100dvh - 32px); padding: 32px 22px 24px; }
 .info-dialog .dialog-close { width: 40px; height: 40px; }
 #toast { max-width: calc(min(100vw, var(--game-width)) - 32px); bottom: calc(var(--nav-height) + 16px); text-align: center; }
@@ -138,6 +152,14 @@ html, body { height: 100%; overscroll-behavior: none; }
   .draw-heading > .eyebrow { display: none; }
 }
 @media (max-height: 680px) {
+  body.in-draw { --nav-height: calc(56px + env(safe-area-inset-bottom)); }
+  .in-draw .game-header { height: 52px; }
+  .in-draw .nav-button { padding: 6px 4px; gap: 3px; font-size: 10px; }
+  .in-draw .nav-icon, .in-draw .nav-icon svg { width: 19px; height: 19px; }
+  .draw-heading h2 { font-size: 20px; margin: 5px 0; }
+  .draw-heading > p:last-child { font-size: 9px; }
+  .draw-grid { gap: 6px; padding: 4px; }
+  .draw-bottom { min-height: 72px; padding: 4px 0; gap: 3px; }
   .summon-panel { padding-top: 16px; }
   .summon-panel > h2 { font-size: 27px; margin: 8px 0 6px; }
   .banner-art { height: 166px; }
@@ -165,5 +187,5 @@ html, body { height: 100%; overscroll-behavior: none; }
   .collection-grid { column-gap: 10px; }
   .collection-grid .card-name { font-size: 16px; }
   .collection-grid .card-title { font-size: 9px; }
-  .draw-heading h2 { font-size: 23px; }
+  .draw-heading h2 { font-size: 20px; }
 }
