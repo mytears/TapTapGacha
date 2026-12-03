@@ -33,11 +33,39 @@ dialog{padding:0;color:var(--ivory);border:1px solid #d8bd8055;background:#102c2
 .collection-grid .card-copy{font-size:11px;bottom:8px;right:8px}
 .collection-grid .card-stars{padding-right:29px;letter-spacing:1px}
 .card-veil{position:absolute;inset:0;background:rgba(0,0,0,.5);z-index:6;pointer-events:none}
+.collection-grid .card-veil{background:rgba(0,0,0,.72)}
 .is-locked .lock-label{z-index:7;color:#eee8d8;text-shadow:0 2px 7px #000}
 .is-locked .lock-label b{color:#e8d297b3}
 .is-locked:hover .card-art{transform:none}
+.draw-slot.tier-SR,.detail-card-wrap.tier-glow-SR{
+  --card-back-filter:grayscale(1) sepia(1) saturate(1.8) brightness(1.18);
+  --card-back-edge:#ffe4a2;
+  --card-back-glow:#ffbf52aa;
+}
+.draw-slot.tier-SSR,.detail-card-wrap.tier-glow-SSR{
+  --card-back-filter:grayscale(1) sepia(1) saturate(2.1) hue-rotate(235deg) brightness(1.35);
+  --card-back-edge:#efd6ff;
+  --card-back-glow:#bb78fff0;
+  --ssr-back-pulse:ssr-back-glow 2.4s ease-in-out infinite;
+}
+.card-back img{filter:var(--card-back-filter,none)}
+.draw-slot:not(.is-revealed):is(.tier-SR,.tier-SSR),
+.detail-card-wrap:is(.tier-glow-SR,.tier-glow-SSR) .card-back{
+  border-color:var(--card-back-edge);
+  box-shadow:0 0 0 1px var(--card-back-edge),0 0 9px var(--card-back-glow),0 0 21px var(--card-back-glow);
+}
+.draw-slot:not(.is-revealed):is(.tier-SR,.tier-SSR):before{border-color:var(--card-back-edge);opacity:.55}
 .draw-slot:disabled{opacity:1;cursor:wait}
 .draw-slot.is-charging{animation:card-shiver .1s linear infinite;box-shadow:0 0 28px var(--rarity)}
+.draw-slot.tier-SSR:not(.is-revealed),
+.tier-glow-SSR .detail-flipper:not(.is-flipped)>.card-back{animation:var(--ssr-back-pulse)}
+.draw-slot.tier-SSR.is-charging:not(.is-revealed){animation:card-shiver .1s linear infinite,var(--ssr-back-pulse)}
+@keyframes ssr-back-glow{
+  50%{
+    border-color:#fff4ff;
+    box-shadow:0 0 0 1px #f7e8ff,0 0 14px var(--card-back-glow),0 0 29px 3px var(--card-back-glow);
+  }
+}
 .draw-slot.reveal-burst{animation:slot-celebrate 1.8s ease-out}
 .draw-slot.reveal-burst:after{display:block;z-index:6;background:linear-gradient(115deg,transparent 10%,#fff7dcbf 48%,transparent 75%);animation:reveal-sheen 1s ease-out both}
 .detail-card-wrap{isolation:isolate;z-index:0}

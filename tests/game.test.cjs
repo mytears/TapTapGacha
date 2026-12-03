@@ -1,14 +1,14 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
 const {CARDS,RARITIES,PROFESSIONS,BY_ID,drawCard,drawTen,drawSummon}=require('../js/catalog.js');
-test('220 unique cards, 170 characters with 85 men and 85 women, 50 items',()=>{
-  assert.equal(CARDS.length,220);assert.equal(new Set(CARDS.map(c=>c.id)).size,220);
-  assert.equal(CARDS.filter(c=>c.type==='character').length,170);
+test('350 unique cards, 300 characters with 150 men and 150 women, 50 items',()=>{
+  assert.equal(CARDS.length,350);assert.equal(new Set(CARDS.map(c=>c.id)).size,350);
+  assert.equal(CARDS.filter(c=>c.type==='character').length,300);
   assert.equal(CARDS.filter(c=>c.type==='item').length,50);
-  assert.equal(CARDS.filter(c=>c.gender==='남성').length,85);
-  assert.equal(CARDS.filter(c=>c.gender==='여성').length,85);
-  assert.equal(new Set(CARDS.map(c=>c.name)).size,220);
-  assert.equal(new Set(CARDS.map(c=>c.art)).size,220);
+  assert.equal(CARDS.filter(c=>c.gender==='남성').length,150);
+  assert.equal(CARDS.filter(c=>c.gender==='여성').length,150);
+  assert.equal(new Set(CARDS.map(c=>c.name)).size,350);
+  assert.equal(new Set(CARDS.map(c=>c.art)).size,350);
   for(const c of CARDS){assert.ok(c.name&&c.title&&c.description.length>20&&c.art);assert.ok(RARITIES.some(r=>r.id===c.rarity));}
 });
 test('expansion adds 15 mature humans, 15 elderly humans and 20 elves',()=>{

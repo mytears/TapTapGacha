@@ -3,6 +3,14 @@
   const {CARDS,BY_ID,RARITIES,PROFESSIONS,drawSummon}=GachaCatalog;
   const CHARACTER_COUNT=CARDS.filter(c=>c.type==='character').length;
   const ITEM_COUNT=CARDS.filter(c=>c.type==='item').length;
+  const shuffledCards=[...CARDS];
+  let shuffleSeed=0x7ce1a943;
+  for(let index=shuffledCards.length-1;index>0;index--){
+    shuffleSeed=(Math.imul(shuffleSeed,1664525)+1013904223)>>>0;
+    const swapIndex=shuffleSeed%(index+1);
+    [shuffledCards[index],shuffledCards[swapIndex]]=[shuffledCards[swapIndex],shuffledCards[index]];
+  }
+  const displayOrder=Object.fromEntries(shuffledCards.map((card,index)=>[card.id,index]));
   const $=id=>document.getElementById(id);
   const icon=name=>`<svg aria-hidden="true"><use href="#icon-${name}"></use></svg>`;
   const tier=id=>RARITIES.find(r=>r.id===id);
@@ -31,7 +39,7 @@
     catch(error) {saveWarning='저장 기록을 읽지 못했습니다. 백업 파일이 있다면 설정에서 불러와 주세요.';return fresh();}
   }
   let state=load();
-  let view='summon', collectionMode='inventory',typeFilter='all',rarityFilter='all',sort='rarity',search='';
+  let view='summon', collectionMode='inventory',typeFilter='all',rarityFilter='all',sort='shuffle',search='';
   let busy=false,unread=0,toastTimer,detailTimer,detailReady=true,detailCard=null,audioContext;
   let storageFailed=false;
   let dealSequence=0,dealAnimations=[];
@@ -154,19 +162,22 @@
     if(motionReduced()||state.pending.some(entry=>entry.revealed))return;
     busy=true;$('revealAllButton').disabled=true;
     const grid=$('drawGrid'),bounds=grid.getBoundingClientRect(),slots=[...grid.children];
+    const gatherStart=120,gatherEnd=gatherStart+450,spreadStart=gatherEnd+500,duration=spreadStart+850;
     slots.forEach((slot,i)=>{
       slot.disabled=true;slot.style.zIndex=String(i+1);
       const rect=slot.getBoundingClientRect(),x=bounds.left+bounds.width/2-rect.left-rect.width/2,y=bounds.top+bounds.height/2-rect.top-rect.height/2;
+      const angle=2*Math.PI*i/slots.length-Math.PI/2;
+      const outerX=x+Math.cos(angle)*(bounds.width-rect.width)/2;
+      const outerY=y+Math.sin(angle)*(bounds.height-rect.height)/2;
+      const scattered=`translate(${outerX}px,${outerY}px) scale(.75) rotate(${Math.sin(angle*2)*16}deg)`;
       const stack=`translate(${x+(i-4.5)*1.6}px,${y+(i-4.5)*-1.4}px) scale(.8) rotate(${(i-4.5)*2}deg)`;
-      // All ten finish arriving at 300 ms, hold together for 1000 ms,
-      // then fan out with a small stagger over the remaining 850 ms.
       dealAnimations.push(slot.animate([
-        {transform:stack,opacity:0},
-        {transform:stack,opacity:0,offset:i*15/2150},
-        {transform:stack,opacity:1,offset:.14},
-        {transform:stack,opacity:1,offset:(1300+i*15)/2150,easing:'cubic-bezier(.22,.7,.26,1)'},
-        {transform:'translate(0,0) scale(1) rotate(0deg)',opacity:1}
-      ],{duration:2150,fill:'both'}));
+        {transform:scattered,offset:0},
+        {transform:scattered,offset:gatherStart/duration,easing:'cubic-bezier(.4,0,.2,1)'},
+        {transform:stack,offset:gatherEnd/duration},
+        {transform:stack,offset:(spreadStart+i*15)/duration,easing:'cubic-bezier(.22,.7,.26,1)'},
+        {transform:'translate(0,0) scale(1) rotate(0deg)',offset:1}
+      ],{duration,fill:'both'}));
     });
     try {await Promise.all(dealAnimations.map(animation=>animation.finished));}catch {/* A rerender cancels the previous deal. */}
     if(sequence!==dealSequence)return;
@@ -243,11 +254,18 @@
     const codex=collectionMode==='codex';
     $('collectionEyebrow').textContent=codex?'EVERY STORY HAS A PLACE':'YOUR LITTLE TREASURES';
     $('collectionTitle').textContent=codex?'숲의 카드 도감':'나의 인벤토리';
-    $('collectionSubtitle').textContent=codex?`${CHARACTER_COUNT}명의 동료와 ${ITEM_COUNT}가지 보물. 새봄의 엘프 20종이 찾아왔어요.`:'숲에서 만난 모든 인연을 이곳에.';
+    $('collectionSubtitle').textContent=codex?`${CHARACTER_COUNT}명의 동료와 ${ITEM_COUNT}가지 보물. 찬란한 인연 50종이 찾아왔어요.`:'숲에서 만난 모든 인연을 이곳에.';
     $('rarityFilters').innerHTML=`<button class="rarity-chip ${rarityFilter==='all'?'active':''}" data-rarity="all">전체 등급</button>`+RARITIES.map(r=>`<button class="rarity-chip ${rarityFilter===r.id?'active':''}" data-rarity="${r.id}" style="--rarity:${r.color}"><i class="rarity-dot"></i>${r.id} <span>${r.name}</span></button>`).join('');
     document.querySelectorAll('[data-type]').forEach(b=>b.classList.toggle('active',b.dataset.type===typeFilter));
     let list=CARDS.filter(c=>(codex||state.owned[c.id])&&(typeFilter==='all'||(typeFilter==='favorite'?state.favorites.includes(c.id):c.type===typeFilter))&&(rarityFilter==='all'||c.rarity===rarityFilter)&&(!search||`${c.name} ${c.title} ${PROFESSIONS[c.profession]?.name||''} ${c.faction} ${c.description} ${c.race||""} ${c.ageGroup||""} ${c.edition||""} ${(c.tags||[]).join(" ")}`.toLowerCase().includes(search)));
-    list.sort((a,b)=>sort==='name'?a.name.localeCompare(b.name,'ko'):sort==='recent'?(state.owned[b.id]?.last||0)-(state.owned[a.id]?.last||0)||a.id.localeCompare(b.id):sort==='count'?(state.owned[b.id]?.count||0)-(state.owned[a.id]?.count||0)||rank(b.rarity)-rank(a.rarity)||a.id.localeCompare(b.id):rank(b.rarity)-rank(a.rarity)||a.id.localeCompare(b.id));
+    list.sort((a,b)=>{
+      const shuffled=displayOrder[a.id]-displayOrder[b.id];
+      if(sort==='shuffle')return shuffled;
+      if(sort==='name')return a.name.localeCompare(b.name,'ko');
+      if(sort==='recent')return (state.owned[b.id]?.last||0)-(state.owned[a.id]?.last||0)||shuffled;
+      if(sort==='count')return (state.owned[b.id]?.count||0)-(state.owned[a.id]?.count||0)||rank(b.rarity)-rank(a.rarity)||shuffled;
+      return rank(b.rarity)-rank(a.rarity)||shuffled;
+    });
     $('collectionGrid').innerHTML=list.map(c=>`<button class="game-card tier-${c.rarity} ${!state.owned[c.id]?'is-locked':''}" style="--rarity:${tier(c.rarity).color}" data-card="${c.id}" aria-label="${tier(c.rarity).name} ${c.name}, ${state.owned[c.id]?`보유 ${state.owned[c.id].count}장`:'미발견'}">${cardFace(c,{copies:!!state.owned[c.id],locked:!state.owned[c.id]})}</button>`).join('');
     $('collectionGrid').hidden=!list.length;$('emptyState').hidden=!!list.length;
     const filtered=search||typeFilter!=='all'||rarityFilter!=='all';
