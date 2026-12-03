@@ -77,8 +77,10 @@ dialog{padding:0;color:var(--ivory);border:1px solid #d8bd8055;background:#102c2
 .detail-card-wrap .card-type-icon svg{width:25px;height:25px}
 .detail-card-wrap .card-new{top:62px}
 .detail-card-wrap .card-favorite{top:83px}
+.detail-card-wrap.unveiled.tier-glow-E{filter:drop-shadow(0 0 18px #c299ed44)}
 .detail-card-wrap.unveiled.tier-glow-SR{filter:drop-shadow(0 0 34px #f9c66688)}
 .detail-card-wrap.unveiled.tier-glow-SSR{filter:drop-shadow(-10px 0 30px #ffb1dc77) drop-shadow(10px 0 26px #a8dcff77)}
+.tier-glow-E:before{inset:-55%;background:repeating-conic-gradient(from 0deg,transparent 0deg 12deg,#c299ed44 12deg 14deg,transparent 14deg 24deg);animation-duration:26s;mask-image:radial-gradient(ellipse,#000 8%,transparent 62%)}
 .tier-glow-SR:before{background:repeating-conic-gradient(from 0deg,transparent 0deg 10deg,#ffe7ac88 10deg 12deg,transparent 12deg 20deg);animation-duration:18s;mask-image:radial-gradient(ellipse,#000 12%,transparent 68%)}
 .tier-glow-SSR:before{inset:-70%;background:repeating-conic-gradient(from 0deg,#ffe7ab00 0deg 8deg,#ffe7ab99 8deg 10deg,#e4adff00 10deg 18deg,#b4ddff88 18deg 20deg,transparent 20deg 30deg);animation-duration:12s;mask-image:radial-gradient(ellipse,#000 15%,transparent 66%)}
 .reveal-aura{display:none;position:absolute;width:175%;aspect-ratio:1;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:-1;opacity:0;transition:opacity .45s}
@@ -91,13 +93,17 @@ dialog{padding:0;color:var(--ivory);border:1px solid #d8bd8055;background:#102c2
 .aura-ring:after{content:'';position:absolute;inset:14%;border:1px solid #ffe4a899;transform:rotate(45deg)}
 .aura-ring.outer{inset:0;border-width:1px;border-style:dashed;animation-direction:reverse;animation-duration:40s}
 .aura-stars{position:absolute;inset:-4%;background:radial-gradient(circle at 50% 0%,#fff5ca 0 2px,transparent 4px),radial-gradient(circle at 15% 85%,#ffe4a2 0 3px,transparent 5px),radial-gradient(circle at 85% 85%,#ffe4a2 0 3px,transparent 5px),radial-gradient(circle at 0% 50%,#fff9df 0 2px,transparent 4px),radial-gradient(circle at 100% 50%,#fff9df 0 2px,transparent 4px);animation:orbit 22s linear infinite}
+.tier-glow-E .reveal-aura{display:block;width:165%}
+.unveiled.tier-glow-E .reveal-aura{opacity:.45;animation:none}
+.tier-glow-E .aura-ring{border-width:1px;border-color:#c299ed66;box-shadow:0 0 12px #b782e533,inset 0 0 12px #b782e522}
+.tier-glow-E .aura-ring:before,.tier-glow-E .aura-ring:after{border-color:#c299ed55}
+.tier-glow-E .aura-stars{display:none}
 .tier-glow-SSR .reveal-aura{width:190%}
 .tier-glow-SSR .aura-ring{border-color:#ffcef6;box-shadow:0 0 30px #f9baff66,inset 0 0 28px #9bdfff55}
 .tier-glow-SSR .aura-ring.outer{border-color:#c2eaff;animation-duration:22s}
 .tier-glow-SSR .aura-ring:after{border-color:#bfe5ff}
 .tier-glow-SSR .aura-stars{filter:drop-shadow(0 0 8px #f8dbff);animation-duration:14s}
 .particle.sparkle{width:11px;height:11px;border-radius:0;clip-path:polygon(50% 0,63% 37%,100% 50%,63% 63%,50% 100%,37% 63%,0 50%,37% 37%)}
-.particle.ambient{animation-iteration-count:infinite}
 #detailContent{position:relative;z-index:1}
 #revealParticles{z-index:2}
 .detail-actions{position:relative;z-index:3}

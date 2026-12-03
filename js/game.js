@@ -222,7 +222,6 @@
     $('detailContent').innerHTML=`<div class="detail-layout" style="--rarity:${r.color}"><div class="detail-card-wrap ${animate?'revealing':locked?'':'unveiled'} ${locked?'':'tier-glow-'+r.id}" style="--rarity:${r.color}"><div class="reveal-aura" aria-hidden="true"><i class="aura-ring"></i><i class="aura-ring outer"></i><i class="aura-stars"></i></div><div class="detail-shaker ${special?'is-charging':''}"><div class="detail-flipper ${animate?'':'still'}">${animate?cardBack():''}<div class="game-card tier-${r.id}${locked?' is-locked':''}" style="--rarity:${r.color}">${cardFace(card,{hd:true,locked})}</div></div></div></div><div class="detail-text ${animate?'pending':''}"><p class="detail-category">${card.type==='character'?card.faction:'TREASURES OF THE FOREST'}</p><span class="detail-rarity">${r.id} · ${r.name}</span><h2>${card.name}${isNew?'<span class="detail-new">NEW</span>':''}</h2><p class="detail-subtitle">${card.title}</p><p class="detail-description">${locked?'아직 만나지 못한 인연이에요. 소환으로 획득하면 온전한 모습과 이야기가 공개됩니다.':card.description}</p><div class="detail-meta"><span>${card.type==='character'?card.gender:card.category}</span><span>${owned?`보유 ${owned.count.toLocaleString('ko-KR')}장`:'아직 발견하지 못했어요'}</span></div><div class="detail-actions"><button class="gold-button" id="detailContinue" ${animate?'disabled':''}>닫기</button>${owned?`<button class="favorite-button" id="favoriteButton" aria-label="${favorite?'즐겨찾기 해제':'즐겨찾기 추가'}" aria-pressed="${favorite}">${favorite?'♥':'♡'}</button>`:''}</div></div></div>`;
     $('revealParticles').innerHTML='';
     $('detailDialog').showModal();
-    if(!animate&&!locked&&r.id==='E'&&!motionReduced())particles(r,true);
     if(animate){
       if(special){$('detailContent').querySelector('.detail-card-wrap').classList.add('charging');sound('charge',r.id);}
       detailTimer=setTimeout(()=>{
@@ -239,10 +238,10 @@
       },motionReduced()?20:special?(r.id==='SSR'?1250:900):250);
     }
   }
-  function particles(r,repeat=false){
+  function particles(r){
     const count=r.id==='SSR'?144:r.id==='SR'?96:48;
     const wrap=$('detailContent').querySelector('.detail-card-wrap').getBoundingClientRect(),dialog=$('detailDialog').getBoundingClientRect();
-    $('revealParticles').innerHTML=Array.from({length:count},(_,i)=>{const angle=i/count*Math.PI*2,dist=100+Math.random()*300,color=r.id==='SSR'?['#ffe8a9','#ffb3e4','#b9dfff','#ffffff'][i%4]:r.color;return `<i class="particle ${i%3===0?'sparkle':''}${repeat?' ambient':''}" style="left:${wrap.left+wrap.width/2-dialog.left}px;top:${wrap.top+wrap.height/2-dialog.top}px;--rarity:${color};--x:${Math.cos(angle)*dist}px;--y:${Math.sin(angle)*dist}px;animation-duration:${1.7+Math.random()*.8}s;animation-delay:${i%3*.22+Math.random()*.18}s"></i>`;}).join('');
+    $('revealParticles').innerHTML=Array.from({length:count},(_,i)=>{const angle=i/count*Math.PI*2,dist=100+Math.random()*300,color=r.id==='SSR'?['#ffe8a9','#ffb3e4','#b9dfff','#ffffff'][i%4]:r.color;return `<i class="particle ${i%3===0?'sparkle':''}" style="left:${wrap.left+wrap.width/2-dialog.left}px;top:${wrap.top+wrap.height/2-dialog.top}px;--rarity:${color};--x:${Math.cos(angle)*dist}px;--y:${Math.sin(angle)*dist}px;animation-duration:${1.7+Math.random()*.8}s;animation-delay:${i%3*.22+Math.random()*.18}s"></i>`;}).join('');
   }
   function closeDetail(){clearTimeout(detailTimer);$('detailDialog').close();$('revealParticles').innerHTML='';detailReady=true;}
   function renderCollection(){
