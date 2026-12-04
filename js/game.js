@@ -2,9 +2,6 @@
   'use strict';
   const {CARDS,BY_ID,RARITIES,PROFESSIONS,drawSummon}=GachaCatalog;
   const {compareCardOrder}=GachaCardOrder;
-  const CHARACTER_COUNT=CARDS.filter(c=>c.type==='character').length;
-  const ITEM_COUNT=CARDS.filter(c=>c.type==='item').length;
-  const MONSTER_COUNT=CARDS.filter(c=>c.type==='monster').length;
   const $=id=>document.getElementById(id);
   const icon=name=>`<svg aria-hidden="true"><use href="#icon-${name}"></use></svg>`;
   const tier=id=>RARITIES.find(r=>r.id===id);
@@ -92,9 +89,7 @@
     const unique=Object.keys(state.owned).length;
     $('guaranteeProgress').textContent=`SR확정 ${state.cardsSinceHigh}/100`;
     $('bonusProgress').textContent=`SR 확정까지 ${100-state.cardsSinceHigh}장 · SR·SSR 획득 시 초기화`;
-    $('progressText').textContent=`수집한 카드 ${unique} / ${CARDS.length}`;
-    $('progressFill').style.width=`${unique/CARDS.length*100}%`;
-    $('totalCopies').textContent=`누적 획득 ${state.total.toLocaleString('ko-KR')}장`;
+    $('progressText').textContent=`수집 ${unique} / ${CARDS.length}`;
     $('inventoryBadge').hidden=!unread;$('inventoryBadge').textContent=unread>99?'99+':unread;
     $('drawView').querySelector('.draw-autosave').innerHTML=icon(storageFailed?'cards':'check')+(storageFailed?'메모리에만 보관 중':'획득 즉시 자동 저장');
   }
@@ -197,7 +192,6 @@
     const finished=revealed===total;
     $('revealCounter').textContent=`${revealed} / ${total} 공개`;
     $('drawTitle').textContent=finished?'새로운 인연을 만났습니다':'운명의 문이 열렸습니다';
-    $('drawHint').textContent=finished?'카드를 누르면 자세히 볼 수 있어요.':state.pending?.some(e=>e.guaranteed)?'이번 소환에 SR 확정 카드가 포함되어 있어요.':'카드를 탭해 새로운 인연을 만나보세요';
     $('revealAllButton').hidden=finished;$('drawDoneButton').hidden=!finished;$('drawAgainButton').hidden=!finished;
     $('drawDoneButton').disabled=busy;$('drawAgainButton').disabled=busy;
   }
@@ -231,7 +225,7 @@
     clearTimeout(detailTimer);detailCard=card;detailReady=!animate;
     const r=tier(card.rarity),owned=state.owned[card.id],favorite=state.favorites.includes(card.id);
     const locked=!owned,special=animate&&rank(r.id)>=4&&!motionReduced();
-    $('detailContent').innerHTML=`<div class="detail-layout" style="--rarity:${r.color}"><button type="button" id="enlargeCardButton" aria-label="${card.name} 카드 크게 보기" ${animate?'disabled':''} class="detail-card-wrap ${animate?'revealing':locked?'':'unveiled'} ${locked?'':'tier-glow-'+r.id}" style="--rarity:${r.color}"><div class="reveal-aura" aria-hidden="true"><i class="aura-ring"></i><i class="aura-ring outer"></i><i class="aura-stars"></i></div><div class="detail-shaker ${special?'is-charging':''}"><div class="detail-flipper ${animate?'':'still'}">${animate?cardBack():''}<div class="game-card tier-${r.id}${locked?' is-locked':''}" style="--rarity:${r.color}">${cardFace(card,{hd:true,locked})}</div></div></div></button><p class="detail-zoom-hint">카드를 누르면 크게 볼 수 있어요</p><div class="detail-text ${animate?'pending':''}"><p class="detail-category">${card.type!=='item'?card.faction:'TREASURES OF THE FOREST'}</p><span class="detail-rarity">${r.id} · ${r.name}</span><h2>${card.name}${isNew?'<span class="detail-new">NEW</span>':''}</h2><p class="detail-subtitle">${card.title}</p><p class="detail-description">${locked?'아직 만나지 못한 인연이에요. 소환으로 획득하면 온전한 모습과 이야기가 공개됩니다.':card.description}</p><div class="detail-meta"><span>${card.type==='character'?card.gender:card.type==='monster'?card.species:card.category}</span><span>${owned?`보유 ${owned.count.toLocaleString('ko-KR')}장`:'아직 발견하지 못했어요'}</span></div><div class="detail-actions"><button class="gold-button" id="detailContinue" ${animate?'disabled':''}>닫기</button>${owned?`<button class="favorite-button" id="favoriteButton" aria-label="${favorite?'즐겨찾기 해제':'즐겨찾기 추가'}" aria-pressed="${favorite}">${favorite?'♥':'♡'}</button>`:''}</div></div></div>`;
+    $('detailContent').innerHTML=`<div class="detail-layout" style="--rarity:${r.color}"><button type="button" id="enlargeCardButton" aria-label="${card.name} 카드 크게 보기" ${animate?'disabled':''} class="detail-card-wrap ${animate?'revealing':locked?'':'unveiled'} ${locked?'':'tier-glow-'+r.id}" style="--rarity:${r.color}"><div class="reveal-aura" aria-hidden="true"><i class="aura-ring"></i><i class="aura-ring outer"></i><i class="aura-stars"></i></div><div class="detail-shaker ${special?'is-charging':''}"><div class="detail-flipper ${animate?'':'still'}">${animate?cardBack():''}<div class="game-card tier-${r.id}${locked?' is-locked':''}" style="--rarity:${r.color}">${cardFace(card,{hd:true,locked})}</div></div></div></button><p class="detail-zoom-hint">카드를 누르면 크게 볼 수 있어요</p><div class="detail-text ${animate?'pending':''}"><h2>${card.name}${isNew?'<span class="detail-new">NEW</span>':''}</h2><p class="detail-subtitle">${card.title}</p><p class="detail-description">${locked?'아직 만나지 못한 인연이에요. 소환으로 획득하면 온전한 모습과 이야기가 공개됩니다.':card.description}</p><div class="detail-meta"><span>${card.type==='character'?card.gender:card.type==='monster'?card.species:card.category}</span><span>${owned?`보유 ${owned.count.toLocaleString('ko-KR')}장`:'아직 발견하지 못했어요'}</span></div></div><div class="detail-actions"><button class="gold-button" id="detailContinue" ${animate?'disabled':''}>닫기</button>${owned?`<button class="favorite-button" id="favoriteButton" aria-label="${favorite?'즐겨찾기 해제':'즐겨찾기 추가'}" aria-pressed="${favorite}">${favorite?'♥':'♡'}</button>`:''}</div></div>`;
     $('revealParticles').innerHTML='';
     $('detailDialog').showModal();
     if(animate){
@@ -264,9 +258,7 @@
   function closeDetail(){clearTimeout(detailTimer);$('cardZoomDialog').close();$('detailDialog').close();$('revealParticles').innerHTML='';detailReady=true;}
   function renderCollection(){
     const codex=collectionMode==='codex';
-    $('collectionEyebrow').textContent=codex?'EVERY STORY HAS A PLACE':'YOUR LITTLE TREASURES';
-    $('collectionTitle').textContent=codex?'숲의 카드 도감':'나의 인벤토리';
-    $('collectionSubtitle').textContent=codex?`${CHARACTER_COUNT}명의 동료 · ${ITEM_COUNT}가지 보물 · ${MONSTER_COUNT}종의 몬스터.`:'숲에서 만난 모든 인연을 이곳에.';
+    $('collectionTitle').textContent=codex?'카드 도감':'인벤토리';
     const available=codex?CARDS:CARDS.filter(card=>state.owned[card.id]);
     $('characterTypeCount').textContent=`${available.filter(card=>card.type==='character').length}종`;
     $('itemTypeCount').textContent=`${available.filter(card=>card.type==='item').length}종`;
@@ -286,7 +278,8 @@
     const filtered=search||typeFilter!=='all'||rarityFilter!=='all';
     $('emptyState').querySelector('h3').textContent=filtered?'일치하는 카드가 없어요':'아직 만나지 못한 이야기';
     $('emptyState').querySelector('p').textContent=filtered?'다른 이름이나 등급으로 찾아보세요.':'첫 소환으로 나만의 컬렉션을 시작해 보세요.';
-    $('filteredCount').textContent=`${list.length}개의 카드`;updateCounts();
+    $('filteredCount').textContent=`${list.length}종 표시`;
+    $('filteredCount').hidden=!filtered;updateCounts();
   }
   function ratesTable(){
     return `<table class="rates-table"><thead><tr><th scope="col">등급</th><th scope="col">종류</th><th scope="col">획득 확률</th></tr></thead><tbody>${RARITIES.map(r=>`<tr><td><span class="rarity-badge" style="--rarity:${r.color}">${r.id}</span> ${r.name}</td><td>${CARDS.filter(c=>c.rarity===r.id).length}종</td><td>${r.probability}%</td></tr>`).join('')}</tbody></table><p class="rates-note">위 확률은 기본 추첨 확률입니다. SR·SSR 없이 100장을 연속으로 뽑으면 100번째 카드가 SR로 확정됩니다. SR·SSR을 획득하면 확정까지의 진행도가 즉시 초기화됩니다. 일반 추첨으로 나온 SR·SSR에는 확정 표시가 붙지 않습니다. 총 획득 수는 항상 10장이며, 같은 등급 안의 카드는 동일 확률입니다.</p>`;

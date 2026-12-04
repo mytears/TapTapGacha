@@ -3,3 +3,6 @@ node_modules/
 output/
 *.log
 dist/
+android/.gradle/
+android/local.properties
+android/**/build/

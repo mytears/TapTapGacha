@@ -8,6 +8,8 @@
   <title>탭탭가챠 · 달빛의 숲</title>
   <link rel="icon" type="image/svg+xml" href="assets/emblem.svg">
   <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/MaruBuri-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="portrait.css">
   <script defer src="js/catalog.js"></script>
@@ -47,15 +49,14 @@
       </div>
 
       <div id="collectionView" class="view collection-view" hidden>
-        <div class="collection-topline"><div><p class="eyebrow" id="collectionEyebrow">YOUR LITTLE TREASURES</p><h2 id="collectionTitle">나의 인벤토리</h2><p id="collectionSubtitle">숲에서 만난 모든 인연을 이곳에.</p></div><div class="collection-progress"><span id="progressText">수집한 카드 0 / 500</span><div class="progress-track"><div id="progressFill"></div></div><small id="totalCopies">누적 획득 0장</small></div></div>
+        <div class="collection-topline"><div class="collection-heading"><h2 id="collectionTitle">인벤토리</h2><span id="filteredCount" hidden></span></div><span class="collection-progress" id="progressText">수집 0 / 500</span></div>
         <div class="collection-toolbar"><div class="type-tabs" aria-label="카드 종류"><button class="active" data-type="all">전체</button><button data-type="character">캐릭터 <span id="characterTypeCount">0종</span></button><button data-type="item">아이템 <span id="itemTypeCount">0종</span></button><button data-type="monster">몬스터 <span id="monsterTypeCount">0종</span></button><button data-type="favorite" aria-label="즐겨찾기">♡ 즐겨찾기</button></div><div class="collection-controls"><label class="search-box"><span data-icon="search"></span><input id="searchInput" type="search" placeholder="이름·직업·종족 검색" aria-label="카드 이름 검색" maxlength="50"></label><select id="sortSelect" aria-label="카드 정렬"><option value="rarity">높은 등급순</option><option value="count">보유 개수 많은 순</option><option value="recent">최근 획득순</option><option value="name">이름순</option></select></div></div>
         <div class="rarity-filters" id="rarityFilters" aria-label="등급 필터"></div>
         <div class="collection-grid" id="collectionGrid"></div><div class="empty-state" id="emptyState" hidden><span data-icon="cards"></span><h3>아직 만나지 못한 이야기</h3><p>첫 소환으로 나만의 컬렉션을 시작해 보세요.</p><button class="outline-button" id="emptySummonButton">소환의 숲으로</button></div>
-        <div class="collection-bottom"><span id="filteredCount">0개의 카드</span><span>획득 기록은 이 브라우저에 자동 저장됩니다</span></div>
       </div>
 
       <div id="drawView" class="view draw-view" hidden>
-        <div class="draw-heading"><p class="eyebrow">A NEW CHAPTER UNFOLDS</p><h2 id="drawTitle">운명의 문이 열렸습니다</h2><p id="drawHint">카드를 탭해 새로운 인연을 만나보세요</p></div>
+        <div class="draw-heading"><h2 id="drawTitle">운명의 문이 열렸습니다</h2></div>
         <div id="drawGrid" class="draw-grid"></div>
         <div class="draw-bottom"><span id="revealCounter">0 / 10 공개</span><div><button id="revealAllButton" class="outline-button">한 번에 공개</button><button id="drawDoneButton" class="outline-button" hidden>숲으로 돌아가기</button><button id="drawAgainButton" class="gold-button" hidden><span data-icon="sparkles"></span>다시 10회 소환</button></div><span class="draw-autosave"><span data-icon="check"></span>획득 즉시 자동 저장</span></div>
       </div>

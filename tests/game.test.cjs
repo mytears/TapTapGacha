@@ -229,7 +229,7 @@ test('game shows pity progress, owned types without duplicates, exact rates, and
   assert.equal(elements.itemTypeCount.textContent,'1종');
   nav[2].listeners.click();
   assertDescending();
-  assert.equal(elements.collectionSubtitle.textContent,'300명의 동료 · 100가지 보물 · 100종의 몬스터.');
+  assert.equal(elements.collectionTitle.textContent,'카드 도감');
   assert.equal(elements.characterTypeCount.textContent,'300종');
   assert.equal(elements.itemTypeCount.textContent,'100종');
   nav[1].listeners.click();

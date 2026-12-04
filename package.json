@@ -7,6 +7,7 @@
     "start": "node scripts/serve.cjs",
     "check": "node --check js/catalog.js && node --check js/card-order.js && node --check js/game.js && node --check sw.js && node --test tests/game.test.cjs",
     "build": "node scripts/build.cjs",
+    "build:apk": "node scripts/build-apk.cjs",
     "verify-art": "node scripts/verify-art.cjs",
     "optimize-art": "node scripts/optimize-art.cjs"
   },
