@@ -32,15 +32,13 @@ dialog{padding:0;color:var(--ivory);border:1px solid #d8bd8055;background:#102c2
 .is-locked .lock-label{z-index:7;color:#eee8d8;text-shadow:0 2px 7px #000}
 .is-locked .lock-label b{color:#e8d297b3}
 .is-locked:hover .card-art{transform:none}
-.draw-slot.tier-SR,.detail-card-wrap.tier-glow-SR{
-  --card-back-filter:grayscale(1) sepia(1) saturate(2.1) hue-rotate(235deg) brightness(1.35);
-  --card-back-edge:#efd6ff;
-  --card-back-glow:#bb78fff0;
-}
+.draw-slot.tier-SR,.detail-card-wrap.tier-glow-SR,
 .draw-slot.tier-SSR,.detail-card-wrap.tier-glow-SSR{
   --card-back-filter:grayscale(1) sepia(1) saturate(1.8) brightness(1.18);
   --card-back-edge:#ffe4a2;
   --card-back-glow:#ffbf52aa;
+}
+.draw-slot.tier-SSR,.detail-card-wrap.tier-glow-SSR{
   --ssr-back-pulse:ssr-back-glow 2.4s ease-in-out infinite;
 }
 .card-back img{filter:var(--card-back-filter,none)}
