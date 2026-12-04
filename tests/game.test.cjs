@@ -49,7 +49,7 @@ test('existing card identifiers remain available for previous saves',()=>{
   for(let i=1;i<=50;i++)assert.ok(CARDS.some(c=>c.id===`i${String(i).padStart(3,'0')}`));
 });
 test('declared rarity probabilities sum to 100 and boundary draws match',()=>{
-  assert.deepEqual(RARITIES.map(r=>r.probability),[39,33,22,5,.75,.25]);
+  assert.deepEqual(RARITIES.map(r=>r.probability),[39,33,21,5,1.5,.5]);
   assert.equal(RARITIES.reduce((s,r)=>s+r.probability,0),100);
   let start=0;
   for(const r of RARITIES){for(const roll of [start/100,(start+r.probability-.000001)/100]){let index=0;const random=()=>index++===0?roll:0;assert.equal(drawCard(random).rarity,r.id);}start+=r.probability;}
@@ -91,11 +91,11 @@ test('100 consecutive low cards guarantee SR, restarting after every guarantee',
 });
 
 test('natural SR and SSR reset progress and never receive a guarantee label, including at pity',()=>{
-  for(const roll of [.995,.999]){
+  for(const [roll,rarity] of [[.99,'SR'],[.999,'SSR']]){
     for(const start of [0,90,99]){
       const rolls=[roll,0,...Array(18).fill(0)];
       const result=drawSummon(start,()=>rolls.shift());
-      assert.equal(result.cards[0].rarity,roll===.995?'SR':'SSR');
+      assert.equal(result.cards[0].rarity,rarity);
       assert.equal(result.guaranteedIndex,-1);
       assert.equal(result.cardsSinceHigh,9);
       assert.ok(result.cards.slice(1).every(c=>c.rarity==='C'));
@@ -120,7 +120,7 @@ test('pity uses card order within a batch and counts cards following the guarant
 });
 
 test('natural high card in the middle postpones pity for another 100 cards',()=>{
-  const rolls=[...Array(8).fill(0),.995,0,...Array(10).fill(0)];
+  const rolls=[...Array(8).fill(0),.99,0,...Array(10).fill(0)];
   const first=drawSummon(90,()=>rolls.shift());
   assert.equal(first.guaranteedIndex,-1);
   assert.equal(first.cardsSinceHigh,5);
@@ -136,10 +136,10 @@ test('natural high card in the middle postpones pity for another 100 cards',()=>
 });
 
 test('all natural high cards stay unchanged without a guarantee',()=>{
-  for(const roll of [.995,.999]){
+  for(const [roll,rarity] of [[.99,'SR'],[.999,'SSR']]){
     const result=drawSummon(99,()=>roll);
     assert.equal(result.cards.length,10);
-    assert.ok(result.cards.every(c=>c.rarity===(roll===.995?'SR':'SSR')));
+    assert.ok(result.cards.every(c=>c.rarity===rarity));
     assert.equal(result.guaranteedIndex,-1);
     assert.equal(result.cardsSinceHigh,0);
   }
@@ -233,8 +233,9 @@ test('game shows pity progress, owned types without duplicates, exact rates, and
   nav[1].listeners.click();
   assert.equal(elements.characterTypeCount.textContent,'2종');
   elements.settingsButton.listeners.click();
-  assert.match(elements.infoContent.innerHTML,/>0\.75%</);
-  assert.match(elements.infoContent.innerHTML,/>0\.25%</);
+  assert.match(elements.infoContent.innerHTML,/>21%</);
+  assert.match(elements.infoContent.innerHTML,/>1\.5%</);
+  assert.match(elements.infoContent.innerHTML,/>0\.5%</);
   assert.doesNotMatch(elements.infoContent.innerHTML,/exportButton|importButton|importFile|내보내기|불러오기/);
 });
 
@@ -257,7 +258,7 @@ test('game persists pity and pending guarantee across reload without drawing aga
 });
 
 test('game leaves natural highs unlabelled and starts old saves at a fresh pity count',()=>{
-  for(const roll of [.995,.999]){
+  for(const roll of [.99,.999]){
     const game=bootGame(savedGame(),roll);
     game.elements.drawAgainButton.listeners.click();
     assert.equal(game.saved().cardsSinceHigh,0);

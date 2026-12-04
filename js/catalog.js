@@ -3,10 +3,10 @@
   const RARITIES = [
     { id:'C', name:'커먼', english:'COMMON', color:'#a9b4aa', probability:39, stars:1 },
     { id:'N', name:'노멀', english:'NORMAL', color:'#88c897', probability:33, stars:2 },
-    { id:'R', name:'레어', english:'RARE', color:'#72bdf2', probability:22, stars:3 },
+    { id:'R', name:'레어', english:'RARE', color:'#72bdf2', probability:21, stars:3 },
     { id:'E', name:'에픽', english:'EPIC', color:'#c299ed', probability:5, stars:4 },
-    { id:'SR', name:'슈퍼레어', english:'SUPER RARE', color:'#f2c575', probability:0.75, stars:5 },
-    { id:'SSR', name:'슈퍼슈퍼레어', english:'SUPER SUPER RARE', color:'#ffb3ce', probability:0.25, stars:6 }
+    { id:'SR', name:'슈퍼레어', english:'SUPER RARE', color:'#f2c575', probability:1.5, stars:5 },
+    { id:'SSR', name:'슈퍼슈퍼레어', english:'SUPER SUPER RARE', color:'#ffb3ce', probability:0.5, stars:6 }
   ];
   const factions = [
     ['새벽 기사단', [
