@@ -3069,7 +3069,7 @@
       "age": 38,
       "faction": "새로운 여정",
       "profession": "cook",
-      "rarity": "SR",
+      "rarity": "E",
       "description": "긴 광산 교대가 끝나는 시간에 맞춰 국을 끓인다. 가장 작은 그릇에도 푸짐한 건더기를 담아 준다.",
       "type": "character",
       "art": "assets/cards/c249.webp",

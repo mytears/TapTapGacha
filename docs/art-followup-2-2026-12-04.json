@@ -1,0 +1,410 @@
+{
+  "tool": "built-in image_gen",
+  "requestedIds": [
+    "c076",
+    "c079",
+    "c089",
+    "c101",
+    "c104",
+    "c108",
+    "c115",
+    "c128",
+    "c136",
+    "c146",
+    "c148",
+    "c169",
+    "c174",
+    "c195",
+    "c210",
+    "c221",
+    "c223",
+    "c235",
+    "c236",
+    "c244",
+    "c248",
+    "c249",
+    "c251",
+    "c264",
+    "c266",
+    "c267",
+    "c273",
+    "c284",
+    "c289",
+    "c290",
+    "c291",
+    "c300",
+    "m004",
+    "m022",
+    "m028",
+    "m034",
+    "m036",
+    "m054",
+    "m066",
+    "m085",
+    "m096"
+  ],
+  "edits": [
+    {
+      "id": "c076",
+      "request": "오른손 손가락을 자연스럽게 수정",
+      "details": "Correct ONLY her raised anatomical RIGHT hand at upper image LEFT which holds the thin ribbon wand above her head. Redraw this one grip naturally: four fingers gently curled around the wand, one thumb opposing the fingers, clear natural wrist alignment, five digits total, no extra fingertips. Preserve the pose and the other open hand at image right completely.",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c076.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Correct ONLY her raised anatomical RIGHT hand at upper image LEFT which holds the thin ribbon wand above her head. Redraw this one grip naturally: four fingers gently curled around the wand, one thumb opposing the fingers, clear natural wrist alignment, five digits total, no extra fingertips. Preserve the pose and the other open hand at image right completely.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-89e354ef-9c8c-402b-8fb1-f72ca9793f53.png",
+      "review": "approved"
+    },
+    {
+      "id": "c079",
+      "request": "오른손목 꺾임 수정",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-778fb0c4-5c05-46de-82b9-574838b31a48.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Correct ONLY the lowered anatomical RIGHT arm and hand at IMAGE LEFT. Remove the skirt-pinching gesture that bends the wrist backwards. Let the right forearm hang naturally beside her hip with a straight relaxed wrist, and the right hand in a loose relaxed curl close to her thigh, palm facing inward toward her dress. Five fingers total, thumb naturally tucked to the inner side and mostly concealed, no backward wrist bend, no outstretched fingers. Preserve the LEFT hand holding the fan, exact face, white hair, rose ornaments, dress, overall turning dance pose and background. The skirt can flow freely without being pinched.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-778fb0c4-5c05-46de-82b9-574838b31a48.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-df4c72ab-fa46-4bce-a5cc-58d805df089d.png",
+      "review": "approved"
+    },
+    {
+      "id": "c089",
+      "request": "창을 세우고 잡은 손을 다시 수정",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-93075467-2be6-4f76-9d98-3526a108eee3.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Replace the diagonal spear and its grip completely. A single long blue/gold spear is now held perfectly VERTICAL beside the knight at IMAGE LEFT. Its pointed silver-gold blade, socket, shaft and lower end form one absolutely straight rigid axis, no bent or offset sections. Her anatomical RIGHT arm lowers naturally with a gently bent elbow; the RIGHT gloved hand grips the vertical shaft at waist/chest height with four fingers wrapped around it and one thumb opposing, natural wrist, no twisted palm. Move this hand as needed for an effortless secure grip. Remove all remnants of the old diagonal spear across the body. Keep her exact face, silver hair, white-teal-gold armor, other arm, dragon and sunset valley scenery.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-93075467-2be6-4f76-9d98-3526a108eee3.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-3b7a0f3d-8bef-4d3f-9b54-15d157114f40.png",
+      "review": "approved"
+    },
+    {
+      "id": "c101",
+      "request": "왼손은 방패 뒤에 가리고 도끼를 더 크게",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-9b0d07e6-6a6e-4622-bd2c-3cfd2c1e2425.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Revise this peaceful standing adult medieval instructor's equipment. His LEFT forearm holds an internal strap on the BACK of the round shield. The shield completely occludes that left hand from the viewer: the visible shield perimeter is uninterrupted, with the hand fully behind it. The right hand at image left comfortably holds a slightly larger, well-constructed practical medieval tool axe pointing downward. Use a straight continuous wooden haft with a proper metal axe head fitted through a sturdy socket near the lower end, approximately 1.5 times the current head size. Clear familiar axe silhouette, secure natural right-hand grip. Keep exactly the existing face, hair, blue cloak, clothes, gentle standing pose and bright village training ground. No action scene.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-9b0d07e6-6a6e-4622-bd2c-3cfd2c1e2425.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-94619ae1-609b-4b94-adee-e0d4943c815f.png",
+      "review": "approved"
+    },
+    {
+      "id": "c104",
+      "request": "지도의 뒷면이 보이도록 변경",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-11b8359b-b788-4557-856f-b57d625a8784.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Change ONLY the visible face of the parchment map. The viewer must see the BLANK BACK SIDE of the map: warm cream/tan aged parchment with subtle paper texture and faint natural wrinkles, absolutely NO printed geography, mountains, rivers, compass rose, border illustration, text, symbols or bleed-through. The actual illustrated front faces the man's body and is not visible. Keep the exact coherent rectangular sheet shape, both hand grips, pose, face, clothing and mountains unchanged.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-11b8359b-b788-4557-856f-b57d625a8784.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-4294dd34-d131-4aec-96c4-79332ff40a8b.png",
+      "review": "approved"
+    },
+    {
+      "id": "c108",
+      "request": "일반적인 머리카락 추가",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c108.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Change ONLY his bald hair region: give this mature middle-aged man a full natural head of short neatly side-parted dark brown hair, subtle gray at temples, covering the entire bald crown and top. A normal adult hairline, no bald patch and no receding horseshoe shape. Match the existing hand-drawn rendering. Preserve his exact face, spectacles, moustache/goatee, both hands, writing pose, clothes, account book and study.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-27476d0d-01f7-4b02-8b76-39f6e399a40a.png",
+      "review": "approved"
+    },
+    {
+      "id": "c115",
+      "request": "손이 두 개만 보이는 새로운 포즈",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c115.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Completely redraw the pose of this same mature burgundy-and-gray-haired female noble agent. She is seated upright at a slight three-quarter angle on an elegant wooden chair beside the study desk, looking toward the viewer. Her anatomical RIGHT hand rests naturally palm-down on a folded map in her lap, her LEFT forearm rests on the chair armrest with its hand loosely curled. Exactly TWO arms and TWO hands, straightforward shoulder-elbow-wrist paths, no hand behind back. The closed burgundy parasol leans unattended against the far side of the chair. Keep the mature face, elaborate pinned hair, emerald jewelry, teal/gold gown, warm window study background. Woman fills the frame as before, mid-thigh-up composition; no distant shot.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-ee384a09-3424-4403-bd97-dd0570cfd514.png",
+      "review": "approved"
+    },
+    {
+      "id": "c128",
+      "request": "왼손을 보이지 않게 변경",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c128.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Remove the upper/far anatomical LEFT hand and its forearm currently playing the upper harp strings at chest height. Her left arm is now resting entirely behind the harp soundbox and her torso, with NO left fingers or left hand visible anywhere. Preserve the lower/near RIGHT arm and its hand playing the lower strings exactly as they are. Reconstruct the harp strings and background where the removed upper hand was. Keep her face, hair, clothing, harp and entire composition unchanged.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-138e120d-9164-46df-b728-d1567f940772.png",
+      "review": "approved"
+    },
+    {
+      "id": "c136",
+      "request": "전체 포즈를 변경",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-c8d3d9d1-66cc-4760-82b6-f040967599fc.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Completely change the pose of this same olive-skinned dark-haired male elf traveler. Show him from the FRONT in three-quarter view, standing calmly on the mossy stream bank with both legs straight and naturally separated, no raised knee, no stepping across water, no looking backward. His backpack is worn normally on both shoulders. His anatomical RIGHT hand holds the open compass low at waist height with a relaxed cupped grip. His anatomical LEFT hand loosely grips a backpack shoulder strap at the upper chest. Keep hands compact with normal digits. Keep his face, subtle beard, pointed ears, green-gray cloak, leather explorer clothes, pack with rolled blanket, forest and waterfall atmosphere. Knee-up portrait filling frame, not a distant full-body shot.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-c8d3d9d1-66cc-4760-82b6-f040967599fc.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-4637143d-28f9-4fb2-8106-471847989f8c.png",
+      "review": "approved"
+    },
+    {
+      "id": "c146",
+      "request": "반지를 집은 손모양 수정",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c146.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Redraw ONLY her raised anatomical LEFT hand holding the ring at image right, and adjust its wrist minimally. Use a natural delicate pinch grip: thumb pad and index fingertip meet at the LOWER edge of the gold ring, so the ring stands upright above the fingertips and the purple gemstone is at top. The other three fingers curl together gently into the palm, not reaching around the ring. Five digits total. Show the back of her LEFT hand, with the thumb on the inner image-left side and index above it; no palm crease or reversed thumb. Natural finger lengths and relaxed wrist. Preserve the ring design, her face, pose, clothes and the other hand on the cloth.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-c14b9494-eaac-4ec5-8c1b-3aff7db586b7.png",
+      "review": "approved"
+    },
+    {
+      "id": "c148",
+      "request": "엄지를 손 안쪽으로 접어 넣기",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-471aa547-8ad7-47a9-81a6-b5d33f6025c0.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Change ONLY the lantern-gripping right hand at image left. The user specifically wants the thumb tucked INSIDE the grip, not resting on the outside. Fold the thumb into the palm against the upper metal ring, then curl the four fingers over it so the thumb tip is fully hidden behind the curled fingers. The visible fist shows four softly rounded knuckles and NO protruding thumb or thumbnail on either side. Maintain a firm physically connected grip around the lantern ring. Keep everything else unchanged, including lantern, other hand, face and pose.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-471aa547-8ad7-47a9-81a6-b5d33f6025c0.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-485eb4a9-b266-4229-be1b-6139e8bad0e2.png",
+      "review": "approved"
+    },
+    {
+      "id": "c169",
+      "request": "칼자루와 칼날을 일직선으로 수정",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c169.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Correct ONLY the sword at her anatomical left hip on image right. Redraw pommel, black-wrapped grip, central gold guard, straight blade and scabbard if visible as one properly constructed sword on one single straight near-vertical centerline. The gold pommel must sit directly on the same axis as the blade's center ridge below the guard. No offset, kink or tilted hilt. Keep her gauntleted hand naturally resting on this correctly aligned grip and guard. Preserve her exact pose, armor, face, hair, green cape and castle background.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-1a8bb525-8fe7-4127-8351-181ccb090600.png",
+      "review": "approved"
+    },
+    {
+      "id": "c174",
+      "request": "전체 포즈 변경",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-b4a26990-2fe4-49cb-837e-3364aff0fc3d.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. COMPLETELY REPLACE the ladder-climbing pose. This same cheerful ginger-haired freckled young male bell-tower mechanic now stands firmly on the bell tower balcony floor, three-quarter frontal view. His RIGHT hand at image left holds a medium iron wrench lowered beside his waist, naturally curled fingers and thumb. His LEFT hand rests relaxed palm-down on the top of a waist-high wooden toolbox on image right, fingertips together, clear back of left hand, thumb on inner side. Both arms BELOW chest height, no raised arm and no hand on a crank. Keep his face, short ginger hair, golden-brown vest, rolled linen sleeves, bracers and tool belt. Big bronze bell and brass mechanism behind him, sunlit arched tower view. Head-to-knee framing, character equally large and appealing.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-b4a26990-2fe4-49cb-837e-3364aff0fc3d.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-075a8d0d-d202-4bcf-b109-5fe7b7dfcbfb.png",
+      "review": "approved"
+    },
+    {
+      "id": "c195",
+      "request": "전신 비율을 자연스럽게 다시 그림",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c195.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Redraw this same dark-curly-haired mural artist's full body with elegant natural adult proportions, around 7.5 heads tall, longer correctly proportioned thighs and shins, appropriate pelvis and torso length. Both legs belong clearly to the hips, knees and ankles align, two boots stand securely on the scaffold, one foot slightly behind the other. No tiptoe stretching or compressed short legs. He still paints the mural at shoulder/head height with a brush in his right hand and holds the palette with his left. Preserve his face, headscarf, burgundy-and-gold outfit and sunny castle mural scene. Keep full body filling the frame, same simple illustrated facial style; avoid distant composition.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-d7c0884a-5bbb-47f2-aad6-4d6b692c7b35.png",
+      "review": "approved"
+    },
+    {
+      "id": "c210",
+      "request": "나무를 만지지 않는 완전히 다른 앉은 포즈",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-bc81f09f-39c5-4f5a-996c-c71a5340f450.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. COMPLETELY REPLACE the standing tree-bandaging pose. This same tan-skinned young male elf healer now sits comfortably on a broad moss-covered stone at the base of the bandaged tree. Torso three-quarter facing the viewer, one knee slightly raised and the other foot planted naturally, two legs readable. An open leather herb satchel rests across his lap. His RIGHT hand places a small bundle of herbs into the satchel using a natural compact grip; his LEFT hand rests loosely on the bag rim, fingers together, thumb hidden by the rim. Both elbows low beside the torso. NO hand touches the tree, no extended arm, no overhead hand. Keep his exact face, shaved-side curly dark hair, gold eyes, green-gold outfit and leather medicine belt. Same luminous forest-city environment, tree bandage only in background. Seated knee-up composition, character fills the portrait.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-bc81f09f-39c5-4f5a-996c-c71a5340f450.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-57613461-e92a-419d-9288-27adb019dd20.png",
+      "review": "approved"
+    },
+    {
+      "id": "c221",
+      "request": "풍향계 전체를 수직으로 곧게 변경",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-6b283711-ebb6-4fac-b697-e5e22977ee30.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Fix the weather vane by changing it to a perfectly UPRIGHT VERTICAL object at image right. Redraw the entire golden support pole as one rigid straight vertical cylinder, from its base on the stone pier through both glove grips to the exact center of the circular direction ornament and up to the rooster perch. Every shaft segment shares exactly the same x-coordinate, no diagonal, no bend, no kink. A straight horizontal arrow crosses the upright center at a right angle. Adjust both hands slightly to grasp this one vertical pole securely. Keep the black-haired woman, her face, clothes, overall stair-climbing pose and castle scene. The rooster/arrow/circle remain recognizable, positioned in the upper-right sky, not covering her face.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-6b283711-ebb6-4fac-b697-e5e22977ee30.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-198946a8-d3d5-41e3-992e-c3128704f669.png",
+      "review": "approved"
+    },
+    {
+      "id": "c223",
+      "request": "사다리를 없애고 책상에 앉은 포즈로 변경",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c223.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Completely replace the ladder/bookshelf-climbing pose. This same silver-haired purple-eyed female scholar now sits normally on a wooden chair at a sturdy wooden writing desk in the library. Three-quarter view, upright relaxed torso, both legs under desk, no crouching or raised knees. An open book lies flat on the desk. Her anatomical RIGHT hand holds a SINGLE white feather quill with ONE nib touching the page; her LEFT hand rests naturally palm-down on the other page, normal five-digit hands. Keep her exact face, braided silver hair with gold-purple ornaments, white blouse, navy-purple gold-trim scholarly outfit and warm castle-library lighting. Bookshelves are simple vertical shelves in the background, entirely separate from furniture. REMOVE ALL ladders, rungs and climbing structures. Character large, waist-up seated portrait, not a distant room view.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-83251a0c-38d9-418f-b777-b79a1d65e9f6.png",
+      "review": "approved"
+    },
+    {
+      "id": "c235",
+      "request": "턱을 괸 왼손 손가락 수정",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c235.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Correct ONLY the LEFT hand beneath her chin at image right. Replace the splayed awkward fingers with a relaxed small closed fist supporting the chin on the index knuckle. Four fingers curled together naturally into the palm, a short thumb rests discreetly alongside the curled index, no long dangling fingertips or extra digits. Correct left wrist connection to existing forearm. Keep the elbow resting on knee, other hand stirring the bowl, face, body pose, outfit and scene unchanged.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-666ca3a8-c4f8-4482-8af6-c453ff52adea.png",
+      "review": "approved"
+    },
+    {
+      "id": "c236",
+      "request": "배 갑판에서 수선하는 새로운 포즈",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-1a93dd4c-aa89-4f84-81b5-188fbc91f5c1.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. COMPLETELY change the composition and pose of the same curly-brown-haired female sailor/seamstress. She is sitting safely on a low wooden stool on the SHIP DECK, facing three-quarter toward camera. Both feet rest naturally on deck, knees apart slightly. A neatly folded piece of cream sailcloth rests across her lap. Her RIGHT hand holds a sewing needle just above the fabric at waist level. Her LEFT hand presses the fabric flat on her lap, palm down, back of left glove visible, fingers together, thumb correctly on inner side. BOTH arms lowered. No overhead hand, no hanging sail being held up, no mast-balancing, no rope ladder. Preserve her face, blue headscarf, curls, white-and-gold blouse, leather vest, gray trousers, sewing tools and sailor identity. Sunlit ship railing and blue sea behind. Seated head-to-knees portrait with character filling frame.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-1a93dd4c-aa89-4f84-81b5-188fbc91f5c1.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-3a8b39ce-5a50-482f-96f1-873c3d742b7d.png",
+      "review": "approved"
+    },
+    {
+      "id": "c244",
+      "request": "석궁의 뒤쪽까지 완전한 형태로 수정",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c244.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Reconstruct the ornate crossbow as a COMPLETE practical medieval crossbow, preserving black wood and gold/white ornamentation. It needs a long continuous straight wooden tiller/stock: the front bow assembly at image right, bolt track along the top, trigger mechanism beneath the center, and a clearly visible substantial rear shoulder stock extending toward IMAGE LEFT behind the trigger to a finished butt. The rear stock must not disappear into a hand or terminate at the trigger. Keep entire crossbow visible within the frame, slightly scale it down or reposition hands if necessary. Both curved bow limbs join the front, one coherent taut string, straight loaded bolt pointing right, correct physical attachments. Keep the same woman's face, cropped silver hair, white-gold outfit, seated pose and castle scene. Hands naturally support and inspect it.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-693ac44c-2685-42bc-b182-031fb3eaec43.png",
+      "review": "approved"
+    },
+    {
+      "id": "c248",
+      "request": "양동이를 들고 이동하는 새로운 포즈",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-3b316e21-6bf9-459f-934e-866a81ed2daa.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. COMPLETELY replace the ladder pose of the same red-haired freckled female dwarf firefighter. She is striding along a stone castle street in three-quarter view, carrying the wooden water bucket LOW in front of her waist with BOTH hands gripping separate sides of its arched rope handle. Compact natural grips, clearly two arms below chest level, no overhead hand. Her short sturdy adult dwarf proportions are preserved, one leg forward and the other behind with natural knees and boots. Preserve the two ginger hair buns, expressive confident face, red vest, blue patterned scarf and leather gear. Burning castle and sparks behind, water splashes from bucket. Remove all ladders. Knee-up framing, character large, active but natural movement.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-3b316e21-6bf9-459f-934e-866a81ed2daa.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-1427b71a-15b2-4a74-a53c-e0d7fa883563.png",
+      "review": "approved"
+    },
+    {
+      "id": "c249",
+      "request": "화덕 앞에서 요리하는 새로운 포즈",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-455774af-5077-42b5-abe8-66ed5c013f53.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. COMPLETELY replace the overhead frying-pan pose. The same cheerful adult female dwarf cook now stands normally beside a waist-high stone stove. Her RIGHT hand stirs a pot of hearty stew on the stove using a wooden spoon, elbow lowered and natural simple grip. Her LEFT hand holds a neatly folded kitchen towel low beside her waist with a compact relaxed grip, fingers mostly covered by towel. No raised pan, no shared two-hand handle, no kneeling, no airborne vegetables. Preserve her exact smiling face, close-cropped hair and side tattoo, gold hoop earrings, red patterned vest, blue scarf, linen sleeves, leather belt and sturdy short adult dwarf physique. Warm stone kitchen and mountain-castle background, character large, head-to-knee framing. No text or rarity label.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-455774af-5077-42b5-abe8-66ed5c013f53.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-86c1bc75-38d4-4b1c-ab5c-1eb8876671d5.png",
+      "review": "approved"
+    },
+    {
+      "id": "c251",
+      "request": "몸의 비율을 균형 있게 다시 그림",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c251.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Redraw the same handsome black-haired male phoenix standard-bearer with balanced attractive adult proportions, around 7.5 heads tall, normal head-to-shoulder scale, equal natural arm lengths, long well-proportioned legs, correct pelvis and knees. Replace extreme foreshortened airborne leap with a strong grounded heroic stance: right hand holds the straight banner pole upright beside the body, left hand relaxed at the belt, one boot on a low stone step and other planted normally. No oversized forward boot, compressed torso or shortened thigh. Keep his exact handsome face, black hair with red accent, red/gold phoenix armor, fur-trim cape and flowing red phoenix banner, golden sunset castle valley. Horse may remain partially visible behind at image left, not underneath him. Large nearly full-body portrait, no distant character.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-961ac950-da2b-4e4e-b04d-0e415676885b.png",
+      "review": "approved"
+    },
+    {
+      "id": "c264",
+      "request": "활을 사용하지 않는 포즈로 변경",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c264.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Completely remove bow, arrow, bowstring and quiver, and change this same short-haired scarred male scout's pose. He leans his left shoulder lightly against a broken stone arch, torso three-quarter facing viewer. His anatomical RIGHT hand holds a small closed brass spyglass LOW beside his hip with a natural compact grip; his LEFT hand rests palm-down on the nearby waist-high stone ledge with relaxed fingers. Both arms lowered, no archery gesture. Keep his stern face, close-cropped hair, trimmed beard, green cape, fur trim, red-brown leather outfit and golden sunset ruined-castle valley. Character fills portrait, framed head to knees, natural adult anatomy.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-7bcbc36f-ee33-4937-b207-44a34cc759f1.png",
+      "review": "approved"
+    },
+    {
+      "id": "c266",
+      "request": "머리 몸통 팔 다리 비율을 균형 있게 재구성",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-124c66a6-a364-4825-8d76-6141b57cedcc.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Redraw this same ADULT woman knight with carefully balanced and elegant human body proportions and a new relaxed upright standing pose at EYE LEVEL. About 7 to 7.5 heads tall, natural head size, normal shoulder width, torso and pelvis of believable length, thighs and shins of balanced length. Both feet on the platform, weight comfortably on one leg, other knee only gently relaxed, no extreme foreshortening. Her anatomical RIGHT hand holds the ornate straight sword LOWERED beside her right leg with the point down, elbow relaxed, sword in one clear continuous axis. Her LEFT hand rests naturally on her waist, compact and anatomically correct. Preserve adult face, black ponytail, joyful expression, red gold and ivory armor, festive flowing ribbons and castle setting. Fully clothed, both legs covered by ivory trousers and armored boots. Keep subject large, full body visible, no oversized head, shortened torso or unnaturally stretched legs. Consistent established fantasy card rendering, simple face and skin detail.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-124c66a6-a364-4825-8d76-6141b57cedcc.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-b6b0d7e7-710e-4832-aded-0f3cf508527f.png",
+      "review": "approved"
+    },
+    {
+      "id": "c267",
+      "request": "오른손 손가락 자연스럽게 수정",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c267.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Fix ONLY the anatomical RIGHT hand beside her cheek/ear at image left. Redraw it as a relaxed small loosely closed fist gently supporting the side of her jaw on the index knuckle. Four fingers curled together naturally, short thumb tucked alongside index and mostly hidden, no multiple hooked dangling fingertips, exactly five digits. Natural wrist connection with forearm and bracelet. The blue earring hangs freely beside the hand, not pierced through fingers. Preserve her other hand holding the astrolabe, seated pose, face, silver hair, navy gown and moonlit observatory.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-02cd82e3-7ccd-4629-b9c8-425782ab5b7a.png",
+      "review": "approved"
+    },
+    {
+      "id": "c273",
+      "request": "활줄 제거",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c273.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Remove EVERY visible bowstring from this illustration, including the thin cord segments from both bow tips toward the drawing hand and any diagonal string crossing the clothes or background. The bow is now a fantasy unstrung bow: absolutely NO bowstring or cord between its limbs, and no string at the drawn arrow's rear. Preserve the solid ornate blue/gold bow, the single straight arrow with visible arrowhead and feather fletching, both existing hands, red-haired woman's exact crouching pose, face, clothes, snowy branch and castle scene. Fill only the removed thin-string areas seamlessly. Do not add new strings or change the pose.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-a38fa7dc-a0d8-4276-8d90-75eabc315925.png",
+      "review": "approved"
+    },
+    {
+      "id": "c284",
+      "request": "전신 비율을 멋있게 다시 그림",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c284.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Redraw this same handsome silver-haired green-eyed male elf courtier's BODY with elegant balanced adult proportions, about 7.5 heads tall, broader natural shoulder-to-head ratio, normal torso length and two long clearly proportioned legs. He is walking down the white stone stairs at a relaxed pace, one boot on a lower step and the other visibly on the step behind. Keep his welcoming right-hand gesture but make it modest and natural rather than oversized by perspective; left hand gathers the cape at hip. No compressed legs, no oversized head or hand, no hidden single-leg silhouette. Keep exact facial identity, long silver braid, green/gold cape and vest, white trousers, brown boots and sunny white castle gardens. Full figure fills portrait, no distant shot.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-229594ff-8b49-4ea3-bffd-9435f4347c84.png",
+      "review": "approved"
+    },
+    {
+      "id": "c289",
+      "request": "활줄 제거",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c289.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Remove ALL of the thin bowstring from this illustration: the diagonal cord running between the two ornate green-gold bow tips across the man's trousers and background must disappear completely. The bow is intentionally an unstrung fantasy bow, with NO cord or thread between its limbs. Preserve the ornate solid bow itself, the single straight arrow with visible metal arrowhead and rear fletching, both hands, man's face, hair, outfit, standing pose and waterfall-castle background. Only erase the bowstring and seamlessly restore the areas behind it; do not alter the arrow shaft or create new strings.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-373bedba-04e8-4e26-82c7-f114060cc26d.png",
+      "review": "approved"
+    },
+    {
+      "id": "c290",
+      "request": "다리가 보이지 않는 상반신 구도",
+      "input": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-50dbb3c2-95e4-4f83-8efd-8b69b9348863.png",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Completely recompose this same adult male elf astronomer as a WAIST-UP portrait. Frame ends at his waist: his entire lower body is outside the picture, so there are NO legs, knees, boots or feet visible. Preserve the face, long dark ponytail, glasses, green and gold clothes and beautiful sunlit observatory. He is standing naturally beside the astronomical instrument, one raised hand adjusting its golden ring at upper right, other hand resting lightly on a wooden rail near waist level. The ladder may show only a small upper portion at the side, with its lower part entirely outside the frame. Character is large in frame. Balanced ordinary anatomy, two natural hands. This is a substantial upper-body recomposition, not the previous climbing pose.",
+      "previousSource": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-50dbb3c2-95e4-4f83-8efd-8b69b9348863.png",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-911ef6ed-525f-44bf-a551-8112e5d54b45.png",
+      "review": "approved"
+    },
+    {
+      "id": "c291",
+      "request": "손 위치 변경 및 곧은 창으로 수정",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c291.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Redraw the entire double-ended rose-gold spear as one perfectly straight rigid VERTICAL pole at IMAGE RIGHT, from the lower point near ground to the upper pointed blade. All shaft segments, sockets and both blade centers share exactly one straight axis. Change hand placement: her anatomical LEFT hand now grips the vertical shaft naturally at shoulder/chest height, with a compact five-digit grip. Her RIGHT hand is no longer on the spear and rests relaxed at her hip with fingers together. Do not leave any diagonal shaft across her torso or old spear fragments. Preserve her face, black/gold braided hair, rose ornaments, white/rose armor, walking stance and castle garden scene. Spear is beside her body and never passes through it.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-21d4cb2e-216a-476f-b379-0b0f7040c8ec.png",
+      "review": "approved"
+    },
+    {
+      "id": "c300",
+      "request": "왼손 손가락 수정",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\c300.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Correct ONLY her anatomical LEFT hand resting on the lower area of the star chart at image right. Redraw it relaxed and palm-down on the chart, back of the hand visible, FOUR long fingers held together with natural small gaps and distinct tips, one short thumb on the inner side toward her torso. Exactly five digits, normal knuckles, no extra finger or oddly bent joints, wrist follows the existing forearm naturally. Preserve the other hand holding the stylus, her exact face, long braided hair, outfit, pose, ladder and observatory scene.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-264fe73c-20d7-44b9-92b1-2053754ce6cd.png",
+      "review": "approved"
+    },
+    {
+      "id": "m004",
+      "request": "주먹을 없애고 전체 자세 변경",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\m004.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. COMPLETELY change the pose of this same lean yellow-green goblin thief. He is now in a low crouch beside a wooden roadside chest, torso three-quarter turned toward viewer, suspicious scowling face looking sideways. The stolen loot sack sits on the ground beside him, with the same gold cup and pearls visible. His RIGHT hand grips the sack's gathered fabric at waist height. His LEFT hand is OPEN and rests on the top edge of the wooden chest, five short natural goblin digits, normal wrist; no clenched left fist. Both legs clearly bent in a stable crouch. Keep red bandana, red-brown vest, patched trousers, boots, pointed ears and sharp little teeth. No sword or other weapon. Preserve the simpler clean cel-shaded monster-card illustration style, not detailed skin, same sunny medieval roadside. Goblin fills the portrait.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-306a4403-53c4-4c65-b312-8aa0d70c9570.png",
+      "review": "approved"
+    },
+    {
+      "id": "m022",
+      "request": "새로운 포즈",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\m022.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Completely change this same olive-green male orc archer's pose. He now stands in three-quarter frontal view on the grassy ridge, shoulders level, looking alertly off to image left with the same stern tusked face. His LEFT hand holds the wooden bow lowered vertically beside his left hip, bow not drawn; his RIGHT hand adjusts the quiver strap near his chest in a simple natural grip. No arrow nocked, no drawn bowstring, no raised knee or archery aiming posture. Keep braided dark ponytail, fur cloak, brown leather outfit, quiver and warm rolling grassland scene. Both arms natural and separate, five digits per hand, clean simple cel-shading and modest facial detail. Head-to-knees composition, character large.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-8e0bd473-1a00-4745-83a4-9c4ed1726140.png",
+      "review": "approved"
+    },
+    {
+      "id": "m028",
+      "request": "새로운 포즈",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\m028.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Completely change this same green-hooded skeletal archer's pose. He is seated sideways on a low ruined castle battlement, torso turned toward viewer, both feet hanging naturally on the near side. The wooden bow rests diagonally across his lap and is held securely by the LEFT skeletal hand near the center. The RIGHT skeletal hand holds one arrow upright beside his shoulder as if checking it, not aiming or drawing. Each skeletal hand has five well-separated anatomically coherent digits. Preserve sinister angular skull, hood, green-gold ragged cloak, leather bracers, trousers, boots and quiver. Keep sunny stone castle setting, clean cel-shaded fantasy monster style. Large medium-full seated portrait, no tiny distant figure.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-40170155-c3e6-4131-a83e-588b6ac52a29.png",
+      "review": "approved"
+    },
+    {
+      "id": "m034",
+      "request": "전체 자세 변경",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\m034.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Completely change the pose of this same red-skinned horned male imp. Show him hovering just above a tiled roof in a three-quarter SIDE view, body leaning diagonally forward as if preparing to land. BOTH bat wings spread behind his shoulders, his RIGHT arm bent close to his torso and LEFT arm reaching downward with a relaxed open clawed hand, five coherent digits. Two legs trail beneath and behind him with natural knees and pointed clawed feet, not folded in the old crouch. One long arrow-tipped tail clearly originates behind the pelvis and curves behind the body. Keep his sharp angry yellow eyes, red hair, dark horns, brown shorts, imp proportions and simple smooth cel-shading. Sunny medieval town, character fills frame and remains menacing, no extra limbs.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-37ea811e-9ef9-4abf-9502-3d9f036477cc.png",
+      "review": "approved"
+    },
+    {
+      "id": "m036",
+      "request": "양손 손가락을 각각 다섯 개로 수정",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\m036.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Correct BOTH hands precisely. The raised palm supporting the turquoise flame must have exactly FIVE digits: FOUR long fingers (index, middle, ring, little) cupped gently upward plus ONE short opposing thumb. Make all four long finger silhouettes individually readable; currently one is missing. The lower hand gripping the wooden staff must also have exactly FIVE digits: FOUR fingers curled around the shaft, with only four knuckle/fingertip groups, plus ONE opposing thumb, remove the extra sixth finger. Natural normal wrist joints, simple clean orc anatomy, no fused digits. Preserve staff, flame, face, gray hair, tusks, robes, pose and standing-stone background.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-b27a3041-9466-4da1-af6d-72002f64eb95.png",
+      "review": "approved"
+    },
+    {
+      "id": "m054",
+      "request": "오른손과 가지의 어색한 연결 수정",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\m054.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Correct ONLY the tree monster's RIGHT forearm and hand reaching toward upper image LEFT. Give it one clearly articulated wooden forearm, a distinct narrower wrist, and one recognizable wooden palm ending in five separated claw-like wooden digits. The fingers must NOT merge into the long decorative thorn branch or vine above/behind the arm. Move the hand slightly downward if needed and leave visible sky/foliage gaps separating every finger tip from all surrounding branches. Thorn vines can wrap the forearm but stop before the wrist; they are not extra fingers. Keep its angry glowing eyes, leafy head, rest of body, perched pose, other hand, fence and bright forest setting. Preserve simple clean monster cel shading.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-a19ccf32-c732-461c-a8ef-d59d4b8f817e.png",
+      "review": "approved"
+    },
+    {
+      "id": "m066",
+      "request": "배를 몸 뒤쪽에 부착",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\m066.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Fix this giant yellow-black wasp monster's body anatomy. Show a clearer three-quarter SIDE view: head at front image left, large thorax behind head at center, narrow waist emerging from the REAR of the thorax, and the striped abdomen attached BEHIND the thorax toward image right, not hanging from the underside or any leg joint. The abdomen's base is partly occluded by the rear thorax so the rear attachment is obvious, and the stinger points backward/downward from its far end. SIX legs attach only to the underside of the thorax; no leg emerges from the abdomen and no abdomen emerges from a leg. Four translucent wings attach to the thorax's upper back. Keep same angry eyes, mandibles, antennae, bold black-yellow coloring and simple clean illustration style. Same village/forest background, large close hovering monster.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-b2ac432a-aa09-4ba7-8b8c-67a7f8ac911b.png",
+      "review": "approved"
+    },
+    {
+      "id": "m085",
+      "request": "전체 자세 변경",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\m085.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Completely change the pose and viewing angle of this same red-haired male centaur. The horse body is now SIDE-ON facing image LEFT, standing steadily with all FOUR hooves on the path, normal equine leg structure, no gallop, no rearing or oversized foreshortened front legs. His human torso twists slightly toward the viewer, stern fierce face looking toward camera. His RIGHT hand holds his straight spear vertically beside the front of his body at waist height, a compact normal grip. His LEFT hand rests relaxed on his leather waist belt, palm inward with fingers mostly hidden. Keep his red ponytail and beard, brown leather vest, muscular build, chestnut horse coat, red tail and white lower legs. Same sunny meadow-road setting, full centaur fills portrait, clean simple cel-shaded monster illustration.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-94c9ea2c-77a5-48cc-958a-c2f56b321475.png",
+      "review": "approved"
+    },
+    {
+      "id": "m096",
+      "request": "왼손 쇠사슬이 몸 뒤로 이어지도록 수정",
+      "input": "C:\\Users\\User\\Desktop\\@pro.ject\\@@Git\\TapTapGacha\\assets\\cards\\m096.webp",
+      "prompt": "Use case: precise-object-edit. Input image is the existing game card EDIT TARGET. Preserve its exact polished hand-drawn fantasy illustration style, simple anime facial rendering, identity, face, hair, outfit, color palette, lighting and background. Change only the specifically requested anatomy or object below, except where a whole pose is explicitly requested. One full-bleed opaque portrait at 1024x1536, no card frame, no UI, no labels, text or watermark. Edit ONLY the chain held by the RAISED LEFT hand at upper image RIGHT. Reroute that chain so it leaves the raised fist toward the BACK of the character, curves behind the raised arm and shoulder, and then disappears naturally BEHIND his torso with clear foreground occlusion. It must look like continuous connected metal links traveling behind the body, not a chain lying diagonally across his chest or passing through the arm. Remove the old front-of-chest chain segment and restore the red torso cleanly. Preserve the lower RIGHT hand and its separate foreground chain exactly, also both cuffs, pose, horns, face, clothing, and sunset bell-tower setting. Same simple cel-shaded style.",
+      "source": "C:\\Users\\User\\.codex\\generated_images\\01a239fc-91a9-7563-8508-f7f5f87efc6d\\exec-0346f25b-f224-4d47-b5cf-20223ec1017f.png",
+      "review": "approved"
+    }
+  ],
+  "rarityChange": {
+    "id": "c249",
+    "from": "SR",
+    "to": "E"
+  },
+  "validation": {
+    "validatedAt": "2026-12-04T04:45:16.354Z",
+    "reviewedCards": 41,
+    "imageFiles": 123,
+    "pngMatchesGeneratedSources": true,
+    "hdDimensions": "1024x1536",
+    "thumbnailDimensions": "320x480",
+    "c249Rarity": "E",
+    "testsPassed": 22,
+    "verifiedHD": 450,
+    "verifiedThumbnails": 450,
+    "buildFiles": 913,
+    "buildMB": 194.3
+  }
+}
