@@ -1,0 +1,209 @@
+{
+  "style": "Use case: illustration-story / stylized fantasy game card. Create an entirely NEW original illustration, not a retouch. The two supplied images are STYLE REFERENCES ONLY: match their polished hand-drawn anime fantasy card rendering, clean expressive illustrated faces, restrained skin shading with no pores, rich harmonious color, luminous painterly environments, crisp elegant garment detail and cinematic depth. Do NOT copy either reference character, outfit, pose or background. Render the NEW described character with unique face, appropriate apparent age, hairstyle and role. Age conveyed with hair, facial structure and a few clean stylized lines, never photorealistic or caricatured wrinkles. Role-appropriate clothing, attractive tasteful design, ordinary people need not look like overpowered heroes. One character LARGE in the composition, at least 75% of image height, readable silhouette, correct anatomy and coherent props. Hands each one thumb and four fingers, graceful natural relaxed joints, no duplicate limbs or impossible wrists. Avoid generic frontal reaching palm. Full-bleed opaque portrait 1024x1536, no card border, no text, labels, logos, watermark or UI. New scene: ",
+  "styleReferences": [
+    "assets/cards/c013.webp",
+    "assets/cards/c020.webp"
+  ],
+  "characters": [
+    {
+      "id": "c101",
+      "brief": "Stocky human male veteran training instructor, age58, short salt-and-pepper hair, clean-shaven square face, leather vest with muted blue accents over linen. Braced sideways in practice yard, LEFT forearm holds round scuffed wooden shield raised to chest while RIGHT fist holds short blunt training baton pointing safely down and away from legs. Knee-up low three-quarter camera, warm morning castle arch and training posts, patient half-smile."
+    },
+    {
+      "id": "c102",
+      "brief": "Broad muscular dark-brown-skinned human male blacksmith52, bald, salt-pepper beard, fully clothed navy wool tunic and leather apron. Seated sideways on forge stool taking a break, holding a small ceramic tea cup carefully in his huge near hand, other hand on his knee. Tongs, horseshoe and hammer rest on workbench separately. Waist-up intimate workshop, orange forge glow balanced cool window, calm smile."
+    },
+    {
+      "id": "c103",
+      "brief": "Round cheerful human male merchant46, curled dark moustache, swept brown hair, burgundy coat and cream waistcoat, modest embroidered brass clasp. Leaning forward over market counter, using RIGHT hand to lower one small weight onto brass balance pan, LEFT hand rests flat on ledger far apart. Three-quarter high viewpoint, colorful caravan awning, sacks of spice, sunlight, waist-up."
+    },
+    {
+      "id": "c104",
+      "brief": "Lanky human male cartographer57, dark-grey goatee, swept grey hair, small monocle, teal travelcoat and leather satchel. Sitting sideways on a mountain milepost with one knee raised, unfolds a large map with separated hands at bottom corners, studies horizon in profile. Wide diagonal map composition, head to shins fills frame, distant stone aqueduct and mountain pass at amber sunrise."
+    },
+    {
+      "id": "c105",
+      "brief": "Rugged human male veteran commander59, short iron-grey hair, small neatly trimmed grey beard, dented steel armor with faded red cape. Standing in castle doorway, BOTH hands naturally rest on separate sides of waist belt, sword securely SHEATHED at side. Low three-quarter angle head to knees, head turned toward distant soldiers offscreen, resolute calm expression, cold dawn rim light and warm torchlight."
+    },
+    {
+      "id": "c106",
+      "brief": "Lean tanned human male ferryman49, short brown-grey hair, wool cap, rolled sleeves blue shirt, brown vest. He pulls on a single thick ferry rope with two separated fists at waist level, torso leaning diagonally backwards with effort, elbows clearly distinct, rope passes in FRONT never through body. Hip-up side view, boat rail, misty river, old stone bridge, dawn blue-gold light."
+    },
+    {
+      "id": "c107",
+      "brief": "Olive-skinned human male traveling bard54, curly grey hair and moustache, aubergine vest cream shirt orange scarf. Sitting on tavern table corner with ankles crossed, plucking a modest lute resting diagonally on his thigh. One hand on neck other over soundboard, joyful singing face turned slightly upward. Knee-up composition, glowing windows, dangling dried herbs, tasteful warm golden atmosphere."
+    },
+    {
+      "id": "c108",
+      "brief": "Round human male accountant45, bald crown short dark side hair, round spectacles, forest-green formal coat over cream shirt. Standing bent slightly over high palace counting desk, RIGHT hand writes with one quill on open ledger, LEFT holds its page flat below, hands spaced apart. Slight top-down three-quarter view head to hips, abacus and coins on table, blue stained-glass sunlight."
+    },
+    {
+      "id": "c109",
+      "brief": "Stout human female baker55, brown-grey hair in bun, flour-dusted sage dress with white apron and warm amber shawl. Walking through bakery doorway carrying a rectangular wooden bread tray at waist level with BOTH hands gripping opposite edges. Three-quarter view head to lower skirt, warm smile, golden oven glow, bread racks and village window, crisp illustrated face."
+    },
+    {
+      "id": "c110",
+      "brief": "Strong human female duchess-general58, grey undercut swept to one side, charcoal armor and crimson mantle. At a campaign table, leaned forward with LEFT hand braced on table and RIGHT holding a single wooden chess-like tower piece above a miniature fortress map. Distinct separated arms. Three-quarter side view head to mid-thigh, tall fortress windows and cool morning, alert composed face."
+    },
+    {
+      "id": "c111",
+      "brief": "Sturdy tanned human female mountain porter48, short grey-brown hair, practical ochre jacket and green scarf, big properly strapped canvas backpack. Stepping UP onto a rock ledge, forward knee bent, near hand grips short walking pole planted to side, far hand adjusts shoulder strap. Low sideways angle head to boots close and large, windy mountain pass and wildflowers, cheerful determined face."
+    },
+    {
+      "id": "c112",
+      "brief": "Dark-skinned human female healer50, rust-red headwrap, terracotta and ivory layered robes, round calm face. Seated at clinic workbench in profile, grinding herbs in mortar with RIGHT hand holding pestle vertically, LEFT hand steadies mortar at its side. Separate natural hands. Waist-up, herb jars and arched window behind, soft mint and golden reflected light, peaceful industrious pose."
+    },
+    {
+      "id": "c113",
+      "brief": "Burly human female master blacksmith59, grey braid, blue workshirt leather apron, her RIGHT forearm and hand are a functional brass-and-steel PROSTHESIS. Sideways waist-up view in workshop: mechanical RIGHT hand holds tongs securing an iron buckle on anvil, natural LEFT hand grips one hammer resting lowered on near side. No swinging weapon, no extra hands. Orange forge blue-window light, proud face."
+    },
+    {
+      "id": "c114",
+      "brief": "Sharp-faced human female alchemist56, grey-black bob, delicate half-moon spectacles, plum coat and sage scarf. Seated upright at botanical desk, holds a single emerald-glass vial in RIGHT hand at eye height and tilts head to inspect, LEFT hand rests on closed notebook at waist. Three-quarter view head to hips, greenhouse arch, botanical glassware, green glow and warm late-afternoon light."
+    },
+    {
+      "id": "c115",
+      "brief": "Curvy human female spymaster53, elaborate burgundy-grey pinned hair, teal travelgown with tasteful gold seams. Standing side-on in elegant salon, glancing over shoulder with knowing restrained smile. Closed parasol tucked securely under LEFT elbow, RIGHT hand slides a folded map into belt pouch. Three-quarter rear-side angle but face clear, head to knees fills frame, lattice-window shadows."
+    },
+    {
+      "id": "c116",
+      "brief": "Small elderly human male gardener82, wispy white hair and short white beard, simple moss-green coat and rolled sleeves. Squatting with both feet planted in cottage garden, planting a seedling into a terracotta pot; one hand supports soil beside plant, other steadies pot rim, natural separated hands. Gentle smile, slightly overhead close viewpoint, entire bent body large, sunlit roses and ivy."
+    },
+    {
+      "id": "c117",
+      "brief": "Broad stout elderly human male retired sailor76, bald crown, enormous soft white moustache, navy wool coat brass buttons. Standing in lighthouse spiral stair doorway, LEFT hand rests on wooden rail, RIGHT hand carries warm brass lantern low beside hip. Three-quarter head to knees, looking out to storm clearing over blue sea, strong warm/cool contrast, friendly weathered stylized face."
+    },
+    {
+      "id": "c118",
+      "brief": "Thin elderly human male scholar87, long white braid and narrow white beard, spectacles, ochre and dark teal scholar robes. Seated sideways at library desk with a stone inscription tablet flat on table, LEFT hand supports chin gently with compact fist, RIGHT hand traces one carved abstract symbol with index finger. Waist-up contemplative composition, shelves and sunbeams, no readable text."
+    },
+    {
+      "id": "c119",
+      "brief": "Dark-skinned elderly human male astronomer91, long silver beard, white turban, indigo robe with fine star embroidery. At observatory balcony he lifts a brass astrolabe with RIGHT hand by top ring, LEFT hand adjusts lower turning disc, hands visibly separated. Face in three-quarter profile looking UP at instrument, head to hip, deep blue dawn stars and warm brass light."
+    },
+    {
+      "id": "c120",
+      "brief": "Human male elderly knight85, dignified short white beard and swept white hair, polished silver armor with blue cloak. Seated at courtyard stone bench, BOTH gauntleted hands resting naturally on separate thighs, luminous ceremonial sword remains entirely in scabbard leaning against bench to one side. Knee-up composition, dignified relaxed posture, blooming white tree and warm sun."
+    },
+    {
+      "id": "c121",
+      "brief": "Round elderly human male innkeeper78, bald, white moustache, cheerful red-brown apron and cream shirt. Leaning sideways to stir a large stew pot with RIGHT hand holding one long wooden ladle, LEFT hand grips a folded cloth at his waist, arms separate. Waist-up view over pot, lively smile, cozy copper pots and stone hearth, warm golden light."
+    },
+    {
+      "id": "c122",
+      "brief": "Tiny frail elderly human male clockmaker94, white eyebrows and sparse hair, goggles pushed up forehead, dark teal vest and tan apron. Hunched slightly at workbench, RIGHT hand holds delicate tweezers placing a brass wing onto clockwork bird resting on bench, LEFT hand lies safely flat beside bird. Close three-quarter waist-up, gentle focused face, gears and round sunlit window."
+    },
+    {
+      "id": "c123",
+      "brief": "Plump elderly human female herbalist80, white bun, rose-brown dress green shawl. In cottage doorway turned toward viewer, carrying a woven basket of herbs in crook of LEFT elbow, RIGHT hand holds modest carved cane planted beside her. Head to lower skirt large, kind knowing smile, climbing roses, late-afternoon warm woodland colors."
+    },
+    {
+      "id": "c124",
+      "brief": "Stout tanned elderly human female sea captain73, grey braid, navy longcoat with brass trim and cream scarf. Standing on dock with one boot on low bollard, LEFT hand rests on raised knee while RIGHT hand holds small brass sextant at chest height examining it. Three-quarter low knee-up composition, ship rigging and turquoise harbor, strong daylight, confident mature face."
+    },
+    {
+      "id": "c125",
+      "brief": "Angular elderly human female witch88, flowing white hair, deep plum layered robe and pointed soft hat. Seated SIDEWAYS on stone garden wall with both boots visible, crooked thorn staff rests diagonally across lap, one hand around staff center other cups a small glowing seed near chest. Large head-to-shins framing, moonlit briar roses and moths, gentle mysterious half-smile."
+    },
+    {
+      "id": "c126",
+      "brief": "Soft-faced elderly human female village reader84, white hair pinned loosely, pince-nez, dusty blue dress and ivory cardigan. Sitting in cushioned chair in profile, reading an unfolded letter held by both lower corners, hands separated, face turned slightly toward warm window. Close head-to-knees composition, small reading-room shelves and potted flowers, tender smile, no readable text."
+    },
+    {
+      "id": "c127",
+      "brief": "Tiny elderly human female storyteller96, white wispy hair, ochre and russet layered shawls. Seated on huge oak root with carved cane leaning safely against tree, RIGHT hand gesturing close to chest with fingers naturally relaxed, LEFT palm resting on own knee. Head to boots fills portrait, expressive kindly eyes, twilight fireflies and woodland village beyond."
+    },
+    {
+      "id": "c128",
+      "brief": "Dark-skinned elderly human female harpist77, short silver curls, terracotta gown with modest gold embroidery. Standing beside a small floor harp under courtyard arcade, body in elegant profile, two hands at distinctly different heights gently pluck strings, both arms anatomically clear. Head to mid-calf, graceful adult face looking down, sunset pink-gold light and flowering vines."
+    },
+    {
+      "id": "c129",
+      "brief": "Bony elderly human female sword appraiser90, white braids, charcoal high-neck work coat. Seated at workshop table inspecting a short straight blade LYING flat on a folded cloth; RIGHT hand holds round magnifying lens, LEFT hand rests on closed notebook away from blade. Head-to-waist oblique angle, alert stylized face, forge window blue sunlight and amber metal accents."
+    },
+    {
+      "id": "c130",
+      "brief": "Dignified elderly human queen89, thin white hair in elegant bun, small gold crown, ivory gown with emerald mantle. Standing at palace winter-garden window, LEFT hand rests relaxed on marble sill, RIGHT hand grips elegant jeweled walking cane beside hip. Head to lower skirt large, gentle serious expression in three-quarter profile, snow outside and vivid potted citrus, gold late-day light."
+    },
+    {
+      "id": "c131",
+      "brief": "Young adult male elf, apparent age28, dark brown skin, long pointed ears, black curls with shaved sides, moss-green travelcloak cream tunic leather satchel. Kneeling on one knee on forest trail, studying a rolled-open map balanced across raised thigh, RIGHT hand holds map edge, LEFT hand adjusts compass resting on map. No held bow or arrows. Three-quarter view head to knees fills frame, sunlit woodland bridge, curious alert face."
+    },
+    {
+      "id": "c132",
+      "brief": "Broad male elf apparent age45, copper skin, thick red curls, pointed ears, oak-green padded guardian armor with leaf motifs. Leaning one shoulder against ancient tree, LEFT forearm holds round wooden shield low beside hip, RIGHT hand resting loosely on belt. Three-quarter close head-to-knees view, sturdy relaxed protector, sun rays and floating leaves, simple natural hands."
+    },
+    {
+      "id": "c133",
+      "brief": "Rugged male elf apparent age60, grey-brown hair tied back, stubble, small cheek scar, olive travelcloak. Crouched sideways on mossy ledge observing tracks, one hand rests on bent knee, other lightly lifts fern frond. An UNSTRUNG bow strapped securely to backpack, absolutely no bowstring. Head-to-boots close framing, cool misty forest and amber rim light, mature calm face."
+    },
+    {
+      "id": "c134",
+      "brief": "Elderly male elf apparent age85, receding silver hair in braid, sage robe and cream scarf, subtle age lines. Standing beside wounded ancient tree, RIGHT palm gently presses healing cloth to trunk at shoulder height, LEFT hand supports small bowl of luminous sap at waist. Arms separated, side profile composition head to knees, golden-green grove, small simple magical glow."
+    },
+    {
+      "id": "c135",
+      "brief": "Elder male elf archmage apparent age75, long white braids, leaf-pattern silver-green ceremonial robe. Seated on broad stone step under arch, branch staff held vertically in LEFT hand beside body, RIGHT hand resting on closed book on lap. Head to boots fills most frame, straight elegant posture, eyes toward rising sun, blue dawn grove and golden dust, dignified clean-line age rendering."
+    },
+    {
+      "id": "c136",
+      "brief": "Young adult male elf apparent age35, olive skin, shaggy black hair, compact athletic build, grey-green short cloak and practical boots. Balanced with one boot on a stepping stone midstream, torso turned back to camera; RIGHT hand holds small compass at chest, LEFT hand grasps backpack strap. Head to shins close composition, water splashes and sunlit fern rocks, lively focused face."
+    },
+    {
+      "id": "c137",
+      "brief": "Middle-aged male elf messenger apparent age50, charcoal-violet skin, short silver mohawk, long ears, dark navy fitted travelcoat with muted copper clasps. Running up stone bridge steps in SIDE view, one bent arm secures scroll tube at ribs, other naturally swings behind with compact fist. Knee-up diagonal action framing, twilight violet sky and warm lantern arches, no weapons."
+    },
+    {
+      "id": "c138",
+      "brief": "Young adult male elf snow ranger apparent age38, medium-brown skin and short white curls, ivory-fur-trimmed blue coat. Sitting on fallen snowy log, leaning forward to tighten right boot strap with both hands spaced on opposite sides of buckle. Icewood bow UNSTRUNG and propped against tree behind. Head to boots fills frame, crisp pale-blue snow forest warm face rimlight, relaxed earnest expression."
+    },
+    {
+      "id": "c139",
+      "brief": "Mature male sea elf apparent age68, bronze skin, white braid, long pointed ears, teal seafarer coat with tasteful coral clasps. Standing waist-deep on a shallow rocky tidal ledge, one hand grips upright coralwood trident well to side of body, other hand shades brow as he watches horizon. Large head-to-thigh composition, turbulent turquoise surf and orange sunrise, natural coherent wrists."
+    },
+    {
+      "id": "c140",
+      "brief": "Ancient male elf king apparent age95, long silver-white hair, branch crown, moss-and-ivory mantle. Leaning forward slightly from carved wood throne, RIGHT hand on throne arm, LEFT gently holds living wooden staff beside throne. Three-quarter low head-to-knees view, calm very old face with few stylized age lines, luminous world-tree interior and golden pollen, regal but natural."
+    },
+    {
+      "id": "c141",
+      "brief": "Young adult female elf gardener apparent age30, sturdy build, short red bob, freckles and long pointed ears, green dress cream apron. Standing in nursery leaning over potting bench, RIGHT hand tips little scoop of soil into planter, LEFT steadies its rim. Three-quarter waist-up view, lively smile, sunlit saplings and hanging baskets, role-appropriate simple outfit beautiful illustrated detail."
+    },
+    {
+      "id": "c142",
+      "brief": "Young adult female sea elf guide apparent age40, sea-blue skin, short black wavy hair, pearl earrings, teal travel tunic cream sash. Seated sideways on tide-pool rock, legs angled toward lower right, LEFT hand holds a small brass compass resting on her thigh, RIGHT hand points with one index finger toward distant harbor. Head-to-shins large composition, sparkling clear turquoise water, bright summer sun."
+    },
+    {
+      "id": "c143",
+      "brief": "Mature female elf woodland guardian apparent age55, brown skin, muscular arms, short grey hair, fitted wooden-leather forest armor. Kneeling on one knee beside small sapling, RIGHT hand gently straightens protective wooden support stake, LEFT hand rests on own raised knee. Plain spear planted straight safely BEHIND at side. Large three-quarter head-to-knee composition, recovering forest shafts of light, determined tender face."
+    },
+    {
+      "id": "c144",
+      "brief": "Elderly female elf dew alchemist apparent age80, thin white hair in knot, tiny spectacles, ivory-sage robes. Standing in greenhouse in profile, LEFT hand steadies leaf at chest height, RIGHT hand holds a little empty glass vial under its tip collecting dew. Both hands separated clear fingers, head-to-hip framing, early blue dawn and warm sun through curved glass, calm expressive aged anime face."
+    },
+    {
+      "id": "c145",
+      "brief": "Mature female elf tea master apparent age60, plump olive-skinned, short grey curls, russet and green robe. Seated at low woodland tea table, RIGHT hand pours from small ceramic teapot into grounded cup, LEFT hand rests on folded napkin at table edge. Three-quarter high viewpoint waist-up, serene smile, leafy window and warm afternoon steam, natural grip and gravity."
+    },
+    {
+      "id": "c146",
+      "brief": "Young adult female elf jeweler apparent age38, ink-blue skin, cropped white hair, delicate round glasses, violet blouse and dark apron. Seated at jewelry bench, holding a silver ring with thumb and index finger of LEFT hand near eye height, RIGHT hand holds small polishing cloth low on table. Head-to-waist three-quarter profile, violet workshop gem reflections and warm lamp, precise natural hands."
+    },
+    {
+      "id": "c147",
+      "brief": "Mature female elf armorsmith apparent age62, stocky tan skin, grey braid, copper-brown work apron and deep green shirt. Standing sideways at forge bench, LEFT hand holds a bronze leaf gauntlet resting on work surface, RIGHT hand holds small riveting hammer lowered beside thigh. Head-to-knees large, confident half-smile, copper forge light balanced blue window, no giant weapon."
+    },
+    {
+      "id": "c148",
+      "brief": "Elderly female elf prophet apparent age85, dark brown skin, loose silver curls, flowing midnight-blue robe and moon pendant. Slowly walking toward viewer in three-quarter diagonal stance, RIGHT hand carries a round moon lantern close beside waist, LEFT hand gently gathers robe skirt. Head-to-lower-skirt close composition, moonlit luminous grove and soft motes, wise kind aged face, natural walking anatomy."
+    },
+    {
+      "id": "c149",
+      "brief": "Elderly female elf sword dancer apparent age75, angular face, silver bob, flowing white-slate robes, visible supportive knee brace. Graceful sideways practice stance, front knee mildly bent, RIGHT hand holds short straight practice sword lowered diagonally outward away from legs, LEFT hand rests lightly on waist sash. Head-to-shins large, snowy courtyard with red maple, restrained calm strength and beautiful cloth motion."
+    },
+    {
+      "id": "c150",
+      "brief": "Ancient female elf queen apparent age100, warm bronze skin, silver braids, delicate branch crown, ivory-emerald ceremonial dress. Seated in profile on world-tree root seat, head turns softly toward viewer, BOTH hands gently cradle opposite sides of small terracotta pot with living seedling resting on lap. Large head-to-knees portrait, warm sunrise through giant leaves, dignified visibly elderly face with restrained simple shading."
+    }
+  ]
+}
