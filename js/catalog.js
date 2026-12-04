@@ -6109,6 +6109,858 @@
     "creatureGroup": "beast"
   }
 ];
+  const expandedItems = [
+  {
+    "id": "i051",
+    "name": "해진 밀짚모자",
+    "title": "잡동사니",
+    "category": "잡동사니",
+    "description": "밭일을 마친 농부가 나뭇가지에 걸어 둔 모자. 구멍 사이로 작은 햇살이 내려앉는다.",
+    "rarity": "C",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "잡동사니"
+    ],
+    "art": "assets/cards/i051.webp"
+  },
+  {
+    "id": "i052",
+    "name": "닳은 숫돌",
+    "title": "잡동사니",
+    "category": "잡동사니",
+    "description": "수많은 날을 다듬으며 가운데가 움푹 파였다. 물을 적시면 오래된 쇳가루가 반짝인다.",
+    "rarity": "C",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "잡동사니"
+    ],
+    "art": "assets/cards/i052.webp"
+  },
+  {
+    "id": "i053",
+    "name": "헤진 실패",
+    "title": "잡동사니",
+    "category": "잡동사니",
+    "description": "빛바랜 붉은 실이 몇 바퀴 남아 있다. 풀린 끝을 따라가면 누군가의 바느질 자국이 보인다.",
+    "rarity": "C",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "잡동사니"
+    ],
+    "art": "assets/cards/i053.webp"
+  },
+  {
+    "id": "i054",
+    "name": "찌그러진 양철 접시",
+    "title": "잡동사니",
+    "category": "잡동사니",
+    "description": "긴 여행 끝에 가장자리가 조금 찌그러졌다. 따뜻한 식사를 담으면 여전히 제 몫을 한다.",
+    "rarity": "C",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "잡동사니"
+    ],
+    "art": "assets/cards/i054.webp"
+  },
+  {
+    "id": "i055",
+    "name": "금 간 나무 빗",
+    "title": "잡동사니",
+    "category": "잡동사니",
+    "description": "손잡이에 작은 금이 간 나무 빗. 매끈하게 닳은 표면에 오랜 아침의 흔적이 남아 있다.",
+    "rarity": "C",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "잡동사니"
+    ],
+    "art": "assets/cards/i055.webp"
+  },
+  {
+    "id": "i056",
+    "name": "낡은 말편자",
+    "title": "잡동사니",
+    "category": "잡동사니",
+    "description": "흙길을 오래 달린 말의 편자. 문 위에 걸어 두면 작은 행운이 찾아온다고 한다.",
+    "rarity": "C",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "잡동사니"
+    ],
+    "art": "assets/cards/i056.webp"
+  },
+  {
+    "id": "i057",
+    "name": "해진 가죽 허리띠",
+    "title": "잡동사니",
+    "category": "잡동사니",
+    "description": "버클 옆에 손으로 꿰맨 자국이 남았다. 낡았어도 짐을 붙드는 힘만큼은 든든하다.",
+    "rarity": "C",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "잡동사니"
+    ],
+    "art": "assets/cards/i057.webp"
+  },
+  {
+    "id": "i058",
+    "name": "재 묻은 부지깽이",
+    "title": "잡동사니",
+    "category": "잡동사니",
+    "description": "벽난로에서 장작을 뒤집던 쇠막대. 끝에 묻은 재에서는 희미한 나무 향이 난다.",
+    "rarity": "C",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "잡동사니"
+    ],
+    "art": "assets/cards/i058.webp"
+  },
+  {
+    "id": "i059",
+    "name": "작은 점토 호루라기",
+    "title": "잡동사니",
+    "category": "잡동사니",
+    "description": "새 모양으로 빚은 소박한 호루라기. 불면 숲속 참새도 잠깐 고개를 기울인다.",
+    "rarity": "C",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "잡동사니"
+    ],
+    "art": "assets/cards/i059.webp"
+  },
+  {
+    "id": "i060",
+    "name": "닳은 나무 팽이",
+    "title": "잡동사니",
+    "category": "잡동사니",
+    "description": "색칠한 줄무늬가 군데군데 벗겨졌다. 평평한 돌 위에서는 아직도 오래도록 돌아간다.",
+    "rarity": "C",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "잡동사니"
+    ],
+    "art": "assets/cards/i060.webp"
+  },
+  {
+    "id": "i061",
+    "name": "약초 꾸러미",
+    "title": "여행 물품",
+    "category": "여행 물품",
+    "description": "향이 다른 약초들을 말려 끈으로 묶었다. 여행자의 피로를 달래 줄 차 한 잔이 된다.",
+    "rarity": "N",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "여행 물품"
+    ],
+    "art": "assets/cards/i061.webp"
+  },
+  {
+    "id": "i062",
+    "name": "여행자의 수통",
+    "title": "여행 물품",
+    "category": "여행 물품",
+    "description": "튼튼한 가죽으로 감싼 둥근 수통. 시원한 샘물을 채우면 긴 오르막도 견딜 만하다.",
+    "rarity": "N",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "여행 물품"
+    ],
+    "art": "assets/cards/i062.webp"
+  },
+  {
+    "id": "i063",
+    "name": "꿀 밀랍초",
+    "title": "생활 도구",
+    "category": "생활 도구",
+    "description": "벌집에서 얻은 밀랍으로 만든 초. 작은 불꽃과 달콤한 향이 낯선 밤을 편안하게 한다.",
+    "rarity": "N",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "생활 도구"
+    ],
+    "art": "assets/cards/i063.webp"
+  },
+  {
+    "id": "i064",
+    "name": "대장장이의 집게",
+    "title": "공예 도구",
+    "category": "공예 도구",
+    "description": "갓 달군 쇠를 단단히 잡는 긴 집게. 손잡이에는 대장장이의 오래된 작업 흔적이 남았다.",
+    "rarity": "N",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "공예 도구"
+    ],
+    "art": "assets/cards/i064.webp"
+  },
+  {
+    "id": "i065",
+    "name": "사냥꾼의 장화솔",
+    "title": "생활 도구",
+    "category": "생활 도구",
+    "description": "뻣뻣한 솔이 장화 밑의 진흙을 털어 낸다. 작은 손질이 다음 숲길을 한결 가볍게 한다.",
+    "rarity": "N",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "생활 도구"
+    ],
+    "art": "assets/cards/i065.webp"
+  },
+  {
+    "id": "i066",
+    "name": "수선사의 바늘집",
+    "title": "공예 도구",
+    "category": "공예 도구",
+    "description": "뼈로 만든 바늘집에 실과 바늘을 담았다. 찢어진 망토도 이 도구만 있으면 다시 입을 수 있다.",
+    "rarity": "N",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "공예 도구"
+    ],
+    "art": "assets/cards/i066.webp"
+  },
+  {
+    "id": "i067",
+    "name": "도공의 물레 주걱",
+    "title": "공예 도구",
+    "category": "공예 도구",
+    "description": "그릇의 벽을 매끈하게 다듬는 나무 도구. 끝에 마른 점토가 얇게 남아 있다.",
+    "rarity": "N",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "공예 도구"
+    ],
+    "art": "assets/cards/i067.webp"
+  },
+  {
+    "id": "i068",
+    "name": "훈제 치즈",
+    "title": "식량",
+    "category": "식량",
+    "description": "단단하게 숙성한 치즈에 나무 연기 향을 입혔다. 얇게 잘라 먹으면 한 조각으로도 든든하다.",
+    "rarity": "N",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "식량"
+    ],
+    "art": "assets/cards/i068.webp"
+  },
+  {
+    "id": "i069",
+    "name": "여행용 솥",
+    "title": "야영 도구",
+    "category": "야영 도구",
+    "description": "작은 모닥불 위에 걸기 좋은 철제 솥. 숲에서 구한 재료만으로도 따뜻한 수프가 된다.",
+    "rarity": "N",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "야영 도구"
+    ],
+    "art": "assets/cards/i069.webp"
+  },
+  {
+    "id": "i070",
+    "name": "상인의 손저울",
+    "title": "거래 도구",
+    "category": "거래 도구",
+    "description": "작은 추와 두 접시로 무게를 잰다. 정직한 거래가 끝나면 저울도 수평으로 멈춘다.",
+    "rarity": "N",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "거래 도구"
+    ],
+    "art": "assets/cards/i070.webp"
+  },
+  {
+    "id": "i071",
+    "name": "은빛 사냥뿔",
+    "title": "탐험 도구",
+    "category": "탐험 도구",
+    "description": "숲 너머까지 맑은 소리를 보내는 뿔피리. 길을 잃은 동료에게 돌아갈 방향을 알려 준다.",
+    "rarity": "R",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "탐험 도구"
+    ],
+    "art": "assets/cards/i071.webp"
+  },
+  {
+    "id": "i072",
+    "name": "청동 망원경",
+    "title": "탐험 도구",
+    "category": "탐험 도구",
+    "description": "겹쳐진 관을 펼치면 먼 성벽도 가까이 보인다. 렌즈에는 푸른 하늘빛이 고여 있다.",
+    "rarity": "R",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "탐험 도구"
+    ],
+    "art": "assets/cards/i072.webp"
+  },
+  {
+    "id": "i073",
+    "name": "루비 인장",
+    "title": "귀중품",
+    "category": "귀중품",
+    "description": "붉은 보석 손잡이 아래에 문장이 새겨졌다. 눌러 찍은 밀랍은 약속의 무게를 오래 간직한다.",
+    "rarity": "R",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "귀중품"
+    ],
+    "art": "assets/cards/i073.webp"
+  },
+  {
+    "id": "i074",
+    "name": "수정 잉크병",
+    "title": "마법 도구",
+    "category": "마법 도구",
+    "description": "밤하늘처럼 짙은 잉크가 병 안에서 반짝인다. 마르면 글씨 끝에 작은 별빛이 남는다.",
+    "rarity": "R",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "마법 도구"
+    ],
+    "art": "assets/cards/i074.webp"
+  },
+  {
+    "id": "i075",
+    "name": "성벽 파수꾼의 투구",
+    "title": "방어구",
+    "category": "방어구",
+    "description": "바람과 비를 견딘 철제 투구. 이마의 은빛 장식은 오래 지킨 성문을 닮았다.",
+    "rarity": "R",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "방어구"
+    ],
+    "art": "assets/cards/i075.webp"
+  },
+  {
+    "id": "i076",
+    "name": "서리꽃 브로치",
+    "title": "장신구",
+    "category": "장신구",
+    "description": "얇은 은판 위에 푸른 꽃이 피어 있다. 여름 햇살 아래에서도 서늘한 빛을 잃지 않는다.",
+    "rarity": "R",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "장신구"
+    ],
+    "art": "assets/cards/i076.webp"
+  },
+  {
+    "id": "i077",
+    "name": "달무늬 손도끼",
+    "title": "무기",
+    "category": "무기",
+    "description": "은빛 날에 초승달 무늬가 새겨져 있다. 손에 맞춘 자루가 묵직한 도끼의 균형을 잡는다.",
+    "rarity": "R",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "무기"
+    ],
+    "art": "assets/cards/i077.webp"
+  },
+  {
+    "id": "i078",
+    "name": "산호 목걸이",
+    "title": "장신구",
+    "category": "장신구",
+    "description": "작은 산호 가지를 은줄에 엮었다. 숲속에서도 먼 바다의 푸른 기운이 느껴진다.",
+    "rarity": "R",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "장신구"
+    ],
+    "art": "assets/cards/i078.webp"
+  },
+  {
+    "id": "i079",
+    "name": "비취 절구",
+    "title": "연금 도구",
+    "category": "연금 도구",
+    "description": "단단한 비취로 깎은 절구와 공이. 약초를 찧을 때마다 맑고 낮은 소리가 울린다.",
+    "rarity": "R",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "연금 도구"
+    ],
+    "art": "assets/cards/i079.webp"
+  },
+  {
+    "id": "i080",
+    "name": "룬 세공 망치",
+    "title": "공예 도구",
+    "category": "공예 도구",
+    "description": "작은 문양을 새기기 좋은 세공 망치. 힘을 주면 머리의 은빛 무늬가 희미하게 밝아진다.",
+    "rarity": "R",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "공예 도구"
+    ],
+    "art": "assets/cards/i080.webp"
+  },
+  {
+    "id": "i081",
+    "name": "안개를 담은 향로",
+    "title": "마법 장비",
+    "category": "마법 장비",
+    "description": "뚜껑 사이로 은빛 안개가 가늘게 흐른다. 향을 피우면 어수선한 생각이 천천히 가라앉는다.",
+    "rarity": "E",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "마법 장비"
+    ],
+    "art": "assets/cards/i081.webp"
+  },
+  {
+    "id": "i082",
+    "name": "숲의 기억 거울",
+    "title": "마법 유물",
+    "category": "마법 유물",
+    "description": "거울에는 지나간 계절의 숲이 비친다. 봄날의 꽃잎 하나가 유리 안쪽에 오래 머문다.",
+    "rarity": "E",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "마법 유물"
+    ],
+    "art": "assets/cards/i082.webp"
+  },
+  {
+    "id": "i083",
+    "name": "파도의 소라피리",
+    "title": "마법 악기",
+    "category": "마법 악기",
+    "description": "푸른 조개껍데기에서 파도 같은 울림이 난다. 소리를 들은 이의 마음에도 잔잔한 물결이 번진다.",
+    "rarity": "E",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "마법 악기"
+    ],
+    "art": "assets/cards/i083.webp"
+  },
+  {
+    "id": "i084",
+    "name": "천둥의 전투망치",
+    "title": "마법 무기",
+    "category": "마법 무기",
+    "description": "짙은 금속 머리 안에서 작은 번개가 뛰어논다. 폭풍이 다가오면 푸른 문양이 먼저 빛난다.",
+    "rarity": "E",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "마법 무기"
+    ],
+    "art": "assets/cards/i084.webp"
+  },
+  {
+    "id": "i085",
+    "name": "밤안개 망토",
+    "title": "마법 의복",
+    "category": "마법 의복",
+    "description": "짙은 남색 천 위로 은빛 안개가 흐른다. 옷자락이 흔들리면 작은 별무늬가 잠깐 드러난다.",
+    "rarity": "E",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "마법 의복"
+    ],
+    "art": "assets/cards/i085.webp"
+  },
+  {
+    "id": "i086",
+    "name": "여명의 장화",
+    "title": "마법 방어구",
+    "category": "마법 방어구",
+    "description": "새벽빛을 담은 금실이 발목을 감싼다. 긴 여정의 첫걸음을 가볍게 해 주는 한 켤레다.",
+    "rarity": "E",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "마법 방어구"
+    ],
+    "art": "assets/cards/i086.webp"
+  },
+  {
+    "id": "i087",
+    "name": "봄비의 물뿌리개",
+    "title": "마법 도구",
+    "category": "마법 도구",
+    "description": "물을 기울이면 작은 무지개가 함께 흐른다. 시든 잎도 이 비를 맞으면 천천히 고개를 든다.",
+    "rarity": "E",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "마법 도구"
+    ],
+    "art": "assets/cards/i087.webp"
+  },
+  {
+    "id": "i088",
+    "name": "은월의 낫",
+    "title": "마법 도구",
+    "category": "마법 도구",
+    "description": "달빛처럼 얇고 밝은 날이 이삭을 스친다. 밤에 거둔 곡식에서는 은은한 풀 향이 난다.",
+    "rarity": "E",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "마법 도구"
+    ],
+    "art": "assets/cards/i088.webp"
+  },
+  {
+    "id": "i089",
+    "name": "수호자의 철퇴",
+    "title": "마법 무기",
+    "category": "마법 무기",
+    "description": "단단한 청동 머리에 수호 문양이 둘러져 있다. 위험이 가까워지면 손잡이의 보석이 밝아진다.",
+    "rarity": "E",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "마법 무기"
+    ],
+    "art": "assets/cards/i089.webp"
+  },
+  {
+    "id": "i090",
+    "name": "별무늬 비단 부채",
+    "title": "마법 장신구",
+    "category": "마법 장신구",
+    "description": "비단을 펼치면 작은 별자리가 이어진다. 부채 끝에서 불어오는 바람은 맑은 밤처럼 시원하다.",
+    "rarity": "E",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "마법 장신구"
+    ],
+    "art": "assets/cards/i090.webp"
+  },
+  {
+    "id": "i091",
+    "name": "봉인의 황금 자물쇠",
+    "title": "전설 유물",
+    "category": "전설 유물",
+    "description": "오래된 맹세가 황금 고리 안에 잠들어 있다. 올바른 약속을 지닌 이에게만 잠금이 풀린다.",
+    "rarity": "SR",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "전설 유물"
+    ],
+    "art": "assets/cards/i091.webp"
+  },
+  {
+    "id": "i092",
+    "name": "백야의 깃발",
+    "title": "전설 성물",
+    "category": "전설 성물",
+    "description": "해가 지지 않는 땅에서 가져온 흰 깃발. 어둠 속에서도 금빛 문장이 길을 밝혀 준다.",
+    "rarity": "SR",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "전설 성물"
+    ],
+    "art": "assets/cards/i092.webp"
+  },
+  {
+    "id": "i093",
+    "name": "심해왕의 삼지창",
+    "title": "전설 무기",
+    "category": "전설 무기",
+    "description": "깊은 바다의 푸른 빛이 세 갈래 날에 모인다. 땅 위에서도 고요한 해류가 자루를 감돈다.",
+    "rarity": "SR",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "전설 무기"
+    ],
+    "art": "assets/cards/i093.webp"
+  },
+  {
+    "id": "i094",
+    "name": "새벽을 부르는 종",
+    "title": "전설 성물",
+    "category": "전설 성물",
+    "description": "오랫동안 닫힌 성소에서 발견된 작은 종. 한 번 울리면 먼 숲의 새들이 함께 깨어난다.",
+    "rarity": "SR",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "전설 성물"
+    ],
+    "art": "assets/cards/i094.webp"
+  },
+  {
+    "id": "i095",
+    "name": "서약의 천칭",
+    "title": "전설 유물",
+    "category": "전설 유물",
+    "description": "두 접시에 마음의 약속을 달아 보는 천칭. 진심이 담긴 맹세 앞에서는 보석추가 환하게 빛난다.",
+    "rarity": "SR",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "전설 유물"
+    ],
+    "art": "assets/cards/i095.webp"
+  },
+  {
+    "id": "i096",
+    "name": "별바람의 류트",
+    "title": "전설 악기",
+    "category": "전설 악기",
+    "description": "나무 울림통 안에 밤바람의 노래가 담겨 있다. 줄을 튕기면 은빛 음표 같은 빛이 흩어진다.",
+    "rarity": "SR",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "전설 악기"
+    ],
+    "art": "assets/cards/i096.webp"
+  },
+  {
+    "id": "i097",
+    "name": "천공의 아스트롤라베",
+    "title": "신화 유물",
+    "category": "신화 유물",
+    "description": "아직 이름 붙지 않은 별의 길을 읽는 장치. 황금 원반이 돌아갈 때마다 밤하늘이 새롭게 펼쳐진다.",
+    "rarity": "SSR",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "신화 유물"
+    ],
+    "art": "assets/cards/i097.webp"
+  },
+  {
+    "id": "i098",
+    "name": "사계의 향수병",
+    "title": "신화 보물",
+    "category": "신화 보물",
+    "description": "네 계절의 향기가 한 병 안에 머문다. 마개를 열면 가장 그리운 계절의 바람이 불어온다.",
+    "rarity": "SSR",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "신화 보물"
+    ],
+    "art": "assets/cards/i098.webp"
+  },
+  {
+    "id": "i099",
+    "name": "창세의 붓",
+    "title": "신화 유물",
+    "category": "신화 유물",
+    "description": "아무 색도 묻히지 않은 붓끝에서 빛이 흐른다. 허공에 그은 한 획이 새로운 풍경의 씨앗이 된다.",
+    "rarity": "SSR",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "신화 유물"
+    ],
+    "art": "assets/cards/i099.webp"
+  },
+  {
+    "id": "i100",
+    "name": "무한의 문고리",
+    "title": "신화 유물",
+    "category": "신화 유물",
+    "description": "사라진 문에서 떨어져 나온 둥근 문고리. 금빛 고리를 들면 저편에서 낯선 바람이 스며든다.",
+    "rarity": "SSR",
+    "type": "item",
+    "faction": "숲 너머의 보물",
+    "edition": "숲 너머의 보물",
+    "tags": [
+      "아이템",
+      "숲 너머의 보물",
+      "신화 유물"
+    ],
+    "art": "assets/cards/i100.webp"
+  }
+];
   const PROFESSIONS = {
     mage:{name:'마법사',icon:'mage'}, archer:{name:'궁수',icon:'archer'},
     warrior:{name:'전사',icon:'warrior'}, cook:{name:'요리사',icon:'cook'},
@@ -6133,7 +6985,7 @@
     other:[6,11,16,31,81,82,86,91,92,97,116,141]
   };
   const professionById = Object.fromEntries(Object.entries(professionGroups).flatMap(([profession,ids])=>ids.map(id=>[`c${String(id).padStart(3,'0')}`,profession])));
-  const CARDS = [...characters,...expandedCharacters,...youngElves,...variedCharacters,...widerWorldCharacters,...radiantCharacters].map(card=>({...card,profession:card.profession||professionById[card.id]||'other'})).concat(items,monsters,expandedMonsters);
+  const CARDS = [...characters,...expandedCharacters,...youngElves,...variedCharacters,...widerWorldCharacters,...radiantCharacters].map(card=>({...card,profession:card.profession||professionById[card.id]||'other'})).concat(items,expandedItems,monsters,expandedMonsters);
   const BY_ID = Object.fromEntries(CARDS.map(card=>[card.id,card]));
   const random = () => { if(root.crypto?.getRandomValues) { const x=new Uint32Array(1); root.crypto.getRandomValues(x); return x[0]/4294967296; } return Math.random(); };
   function drawCard(rng=random) {
