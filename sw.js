@@ -1,4 +1,4 @@
-const CACHE='taptap-gacha-v43-compact-collection';
+const CACHE='taptap-gacha-v44-monster-redraw';
 const CORE=['./','index.html','styles.css','portrait.css','js/catalog.js','js/card-order.js','js/game.js','assets/emblem.svg','assets/card-back.svg','assets/icon-192.png','assets/icon-512.png','assets/forest.webp','manifest.webmanifest'];
 CORE.push(...['MaruBuri-Regular.woff2','MaruBuri-SemiBold.woff2','MaruBuri-Bold.woff2','PretendardVariable.woff2'].map(name=>`assets/fonts/${name}`));
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));});
